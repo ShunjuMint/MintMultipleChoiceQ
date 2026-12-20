@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mint Quiz｜5択問題演習</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7f6;color:#193731;font:15px/1.7 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dde6e2}nav,main{max-width:1000px;margin:auto;padding:0 24px}nav,.row,.between,.logo{display:flex;align-items:center;gap:10px;flex-wrap:wrap}nav{height:74px}.logo{margin-right:auto;font:bold 23px system-ui;letter-spacing:-.8px}main{padding-top:38px;padding-bottom:80px}.between{justify-content:space-between}button,input,select,textarea{font:inherit;color:inherit;border:1px solid #d3dfda;background:white;border-radius:10px;padding:9px 14px;max-width:100%}button,select{cursor:pointer}button{font-weight:600;font-size:14px}button:hover{border-color:#15816b;background:#f0faf6}nav button{border:none;color:#60736f;padding:8px 14px}nav .on,.tag{color:#096752;background:#e1f4ec}.primary{background:#08755f;color:white;border-color:transparent;padding:11px 25px}.primary:hover{background:#075746}button:disabled{opacity:.45;cursor:default}h1{font-size:26px;margin:0 0 20px}h2{font-size:19px;line-height:1.8;margin:22px 0;white-space:pre-wrap}small,.muted{color:#5c726c;font-size:13px}.panel{padding:28px 32px;background:white;border:1px solid #dde6e2;border-radius:18px;box-shadow:0 4px 12px #19373104;margin:18px 0}.tag{font-size:13px;border-radius:7px;padding:4px 10px;font-weight:600}.grid{display:grid;grid-template-columns:minmax(0,1fr) 225px;gap:20px}aside .panel{padding:20px}.bar{height:6px;border-radius:5px;background:#e7efec;margin:15px 0 22px;overflow:hidden}.bar div{height:100%;background:#13a281}.choice{width:100%;display:flex;align-items:baseline;text-align:left;gap:14px;margin:10px 0;padding:13px 16px;font-weight:500;font-size:16px;border-radius:12px;white-space:pre-wrap}.letter{background:#f0f4f3;border-radius:8px;min-width:30px;line-height:30px;text-align:center;font:bold 14px/30px system-ui;color:#58716a}.chosen,.yes{border-color:#0c9376;background:#edfaf4}.chosen .letter,.yes .letter{background:#08755f;color:white}.no{border-color:#cc6754;background:#fff4ef}.choice:disabled{opacity:1}.explain{font-size:14px;display:block;margin-top:7px;font-weight:400}.right{color:#06705a}.wrong{color:#af422e}.dots{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0}.dots span{width:30px;text-align:center;border-radius:7px;background:#edf2f1;line-height:30px;font-size:13px}.dots .now{outline:2px solid #13876e}.dots .ok{background:#c4efde}.dots .bad{background:#ffdacf}hr{border:0;border-top:1px solid #e2ebe7;margin:18px 0}label{display:block;margin:12px 0 5px}textarea,input:not([type=radio]){width:100%}textarea{resize:vertical}main *{overflow-wrap:anywhere;min-width:0}#notice{color:#905023}dialog{border:0;border-radius:18px;width:min(600px,94%);padding:24px;color:inherit}dialog::backdrop{background:#112d2755}.foot{margin-top:22px}.grow{flex:1}.entry{padding:16px 0;border-bottom:1px solid #e2ebe7}.num{font-size:26px}.action{position:sticky;bottom:-24px;padding:14px 0;background:white}
+@media(max-width:740px){nav,main{padding-left:14px;padding-right:14px}main{padding-top:20px}nav{height:62px;gap:2px}nav button{padding:8px}.logo{font-size:18px;gap:6px}.grid{display:block}.panel{padding:18px 15px;margin:14px 0}h1{font-size:22px;margin-bottom:12px}h2{font-size:17px;margin:15px 0}.choice{padding:10px;gap:10px}.row{gap:7px}select,button{padding:8px 10px}aside .panel{margin-top:12px}.entry .grow{flex-basis:100%}}
+</style>
+<header><nav><div class="logo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#08755f"/><path d="M7 22V10l9 9 9-9v12" stroke="white" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="16" cy="9" r="2.4" fill="#99efc9"/></svg>Mint Quiz</div><button id="learn" class="on">問題演習</button><button id="manage">問題管理</button></nav></header>
+<main><div id="notice" role="status"></div><div id="app">問題を読み込んでいます…</div></main>
+<dialog id="editor"></dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), app=$('app'), editor=$('editor');
+const esc=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const key='mintquiz:'+location.pathname;
+let db={categories:[],questions:[]},historyMap=new Map(),cat='',mode='all',list=[],marks=[],pos=0,pick=-1,filter='';
+function validate(d){
+ const str=s=>typeof s==='string'&&s.trim();
+ if(!Array.isArray(d?.categories)||!d.categories.every(str)||new Set(d.categories).size!==d.categories.length||!Array.isArray(d.questions))throw Error('categories と questions の配列、カテゴリ名の重複を確認してください。');
+ let ids=new Set();
+ d.questions.forEach((q,i)=>{
+ if(!str(q?.id)||ids.has(q.id)||!d.categories.includes(q.category)||!str(q.prompt)||!Array.isArray(q.choices)||q.choices.length!==5||!q.choices.every(c=>str(c?.text)&&str(c.explanation)&&typeof c.correct==='boolean')||q.choices.filter(c=>c.correct).length!==1)throw Error((i+1)+'問目のID、カテゴリ、設問、5つの選択肢と解説、正解が1つかを確認してください。');
+ ids.add(q.id)
+ });return d
+}
+function save(k,v){try{localStorage.setItem(key+k,JSON.stringify(v))}catch{$('notice').textContent='端末に保存できません。問題管理からJSONを書き出してください。'}}
+function options(value,all=true){return (all?'<option value="">全カテゴリ</option>':'')+db.categories.map(c=>'<option '+(c===value?'selected':'')+'>'+esc(c)+'</option>').join('')}
+function nav(study){$('learn').className=study?'on':'';$('manage').className=study?'':'on'}
+function start(){
+ list=db.questions.filter(q=>(!cat||cat===q.category)&&(mode!=='review'||historyMap.get(q.id)===false));
+ if(mode==='random')for(let i=list.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]]}
+ marks=[];pos=0;pick=-1;study()
+}
+function study(){
+ nav(true);
+ const q=list[pos],done=marks.length>pos,n=list.length,score=marks.filter(Boolean).length;
+ const wrong=db.questions.filter(x=>(!cat||cat===x.category)&&historyMap.get(x.id)===false).length;
+ app.innerHTML=`<div class="between"><h1 style="margin:0">問題演習</h1><div class="row"><select aria-label="カテゴリ" id="cat">${options(cat)}</select><select aria-label="出題方法" id="mode"><option value="all">登録順</option><option value="random">ランダム</option><option value="review">誤答の復習（${wrong}）</option></select></div></div>
+ <div class="grid"><section class="panel">${q?`<div class="between"><b>第 ${pos+1} 問 <small> / ${n} 問</small></b><span class="tag">${esc(q.category)}</span></div>
+ <h2>${esc(q.prompt)}</h2>
+ ${done?'<strong role="status" class="'+(marks[pos]?'right">正解です':'wrong">不正解です')+'　正解は '+ 'ABCDE'[q.choices.findIndex(c=>c.correct)]+'</strong>':''}
+ ${q.choices.map((c,i)=>`<button class="choice ${done?(c.correct?'yes':pick===i?'no':''):pick===i?'chosen':''}" data-i="${i}" aria-pressed="${i===pick}" ${done?'disabled':''}><span class="letter">${'ABCDE'[i]}</span><span>${esc(c.text)}${done?`<span class="explain"><b class="${c.correct?'right':'wrong'}">${c.correct?'○ 正しい':'× 誤り'}${pick===i?'（あなたの回答）':''}</b><br>${esc(c.explanation)}</span>`:''}</span></button>`).join('')}
+ <div class="between foot"><small>${done?'選択肢ごとの解説を表示中':'1つ選んでください'}</small><button class="primary" id="answer" ${pick<0?'disabled':''}>${done?(pos===n-1?'結果を見る':'次の問題へ'):'解答する'}</button></div>`:
+ `<h2>${n?'演習結果　'+score+' / '+n+' 問正解':mode==='review'?'復習する誤答はありません':'このカテゴリにはまだ問題がありません'}</h2><div class="row"><button id="again">最初から解く</button>${wrong?'<button class="primary" id="retry">誤答を復習</button>':''}<button id="add">問題管理へ</button></div>`}</section>
+ <aside><div class="panel"><b>今回の進捗</b><div class="foot"><b class="num">${marks.length}</b> / ${n} 問</div><div class="bar"><div style="width:${n?100*marks.length/n:0}%"></div></div><div class="between"><span class="right">正解</span><b>${score} 問</b></div><div class="between"><span class="wrong">不正解</span><b>${marks.length-score} 問</b></div><hr><div class="dots">${list.map((_,i)=>'<span class="'+(i===pos?'now ':'')+(i<marks.length?marks[i]?'ok':'bad':'')+'">'+(i+1)+'</span>').join('')}</div><small>誤答の復習には、最後に間違えた問題が残ります。</small></div></aside></div>`;
+ $('mode').value=mode;$('mode').onchange=e=>{mode=e.target.value;start()};$('cat').onchange=e=>{cat=e.target.value;start()};
+ if(!q){$('again').onclick=()=>{mode='all';start()};$('add').onclick=management;if($('retry'))$('retry').onclick=()=>{mode='review';start()};return}
+ app.querySelectorAll('.choice').forEach(b=>b.onclick=()=>{pick=+b.dataset.i;study()});
+ $('answer').onclick=()=>{if(done){pos++;pick=-1}else{let ok=q.choices[pick].correct;marks.push(ok);historyMap.set(q.id,ok);save('history',[...historyMap])}study();window.scrollTo(0,0)}
+}
+function changed(){
+ save('data',db);cat='';mode='all';if(!db.categories.includes(filter))filter='';
+ start();management()
+}
+function management(){
+ nav(false);
+ app.innerHTML=`<h1>問題管理</h1><section class="panel"><div class="between"><b>問題データ</b><div class="row"><button id="import">JSONを読み込む</button><input hidden id="file" type="file" accept=".json,application/json"><button id="export">JSONを書き出す</button><button id="restore">サイト版に戻す</button></div></div><p class="muted">編集内容はこのブラウザに保存されます。サイトに反映するには、書き出した questions.json を GitHub で差し替えてください。成績は書き出しに含まれません。</p></section>
+ <section class="panel"><div class="between"><b>カテゴリ（${db.categories.length}）</b><button id="newCat">＋ カテゴリを追加</button></div>
+ ${db.categories.map((c,i)=>`<div class="row entry"><div class="grow">${esc(c)}　<small>${db.questions.filter(q=>q.category===c).length} 問</small></div><button data-rename="${i}">名前を変更</button><button data-remove="${i}">削除</button></div>`).join('')}</section>
+ <section class="panel"><div class="between"><b>問題一覧</b><div class="row"><select id="filter" aria-label="一覧のカテゴリ">${options(filter)}</select><button id="newQ" class="primary">＋ 問題を追加</button></div></div>
+ ${db.questions.map((q,i)=>filter&&filter!==q.category?'':`<div class="row entry"><div class="grow"><span class="tag">${esc(q.category)}</span><div>${esc(q.prompt)}</div></div><button data-edit="${i}">編集</button><button data-delete="${i}">削除</button></div>`).join('')}</section>`;
+ $('filter').onchange=e=>{filter=e.target.value;management()};
+ $('newCat').onclick=()=>category();$('newQ').onclick=()=>db.categories.length?edit():alert('先にカテゴリを追加してください。');
+ app.querySelectorAll('[data-rename]').forEach(b=>b.onclick=()=>category(+b.dataset.rename));
+ app.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{let i=+b.dataset.remove,c=db.categories[i];if(db.questions.some(q=>q.category===c))return alert('このカテゴリの問題をほかのカテゴリへ移動してから削除してください。');if(confirm(c+' を削除しますか？')){db.categories.splice(i,1);changed()}});
+ app.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>edit(+b.dataset.edit));
+ app.querySelectorAll('[data-delete]').forEach(b=>b.onclick=()=>{if(confirm('この問題を削除しますか？')){historyMap.delete(db.questions.splice(+b.dataset.delete,1)[0].id);save('history',[...historyMap]);changed()}});
+ $('export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(db,null,2)],{type:'application/json'}));a.download='questions.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)};
+ $('import').onclick=()=>$('file').click();
+ $('file').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let data=validate(JSON.parse((await f.text()).replace(/^\uFEFF/,'')));if(confirm(data.categories.length+'カテゴリ、'+data.questions.length+'問で端末の問題を置き換えますか？')){db=data;changed()}}catch(err){alert('読み込めません。'+err.message)}e.target.value=''};
+ $('restore').onclick=async()=>{if(confirm('端末の編集内容を破棄し、サイトのJSONに戻しますか？'))try{let data=await remote();localStorage.removeItem(key+'data');db=data;filter=cat='';mode='all';start();management()}catch(err){alert(err.message)}}
+}
+function category(i){
+ const old=db.categories[i],name=prompt('カテゴリ名',old||'')?.trim();
+ if(!name||name===old)return;
+ if(db.categories.includes(name))return alert('同じ名前のカテゴリがあります。');
+ if(old){db.categories[i]=name;db.questions.forEach(q=>{if(q.category===old)q.category=name});if(filter===old)filter=name}
+ else db.categories.push(name);changed()
+}
+function edit(i){
+ const q=db.questions[i];
+ editor.innerHTML=`<form><b>${q?'問題を編集':'問題を追加'}</b><label>カテゴリ　<select id="group">${options(q?.category||filter,false)}</select></label><label>問題文<textarea required id="promptText" rows="3">${esc(q?.prompt||'')}</textarea></label><small>正解を1つ指定し、すべての選択肢に解説を入力してください。</small>
+ ${[0,1,2,3,4].map(j=>`<hr><label><b>${'ABCDE'[j]}</b>　<input type="radio" name="correct" required id="c${j}" ${q?.choices[j].correct?'checked':''}> 正解にする</label><input required id="t${j}" placeholder="選択肢" value="${esc(q?.choices[j].text||'')}"><label><textarea required id="e${j}" placeholder="この選択肢の解説">${esc(q?.choices[j].explanation||'')}</textarea></label>`).join('')}
+ <div class="between action"><button type="button" id="cancel">キャンセル</button><button class="primary">保存</button></div></form>`;
+ $('cancel').onclick=()=>editor.close();
+ editor.querySelector('form').onsubmit=e=>{e.preventDefault();let item={id:q?.id||crypto.randomUUID(),category:$('group').value,prompt:$('promptText').value.trim(),choices:[0,1,2,3,4].map(j=>({text:$('t'+j).value.trim(),correct:$('c'+j).checked,explanation:$('e'+j).value.trim()}))};
+ if(!item.prompt||item.choices.some(c=>!c.text||!c.explanation))return alert('空白だけの入力欄があります。');
+ if(q){db.questions[i]=item;historyMap.delete(item.id);save('history',[...historyMap])}else db.questions.push(item);
+ if(filter)filter=item.category;editor.close();changed()};
+ editor.showModal();editor.scrollTop=0
+}
+async function remote(){let r=await fetch('questions.json',{cache:'no-cache'});if(!r.ok)throw Error('questions.json を取得できません。');return validate(await r.json())}
+async function init(){
+ try{historyMap=new Map(JSON.parse(localStorage.getItem(key+'history')||'[]'))}catch{}
+ try{let local;try{local=localStorage.getItem(key+'data')}catch{}
+ db=local?validate(JSON.parse(local)):await remote()}catch(e){$('notice').textContent='読み込みエラー。'+e.message+' 問題管理からJSONを読み込めます。'}
+ $('learn').onclick=study;$('manage').onclick=management;start()
+}
+init()
+</script>
+</html>
