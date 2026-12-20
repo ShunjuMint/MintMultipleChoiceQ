@@ -12562,6 +12562,2086 @@
       "answer": false,
       "explanation": "エレヌマブは受容体に、フレマネズマブはCGRP自体に結合する。抗体によるシグナル遮断を神経終末での放出抑制と混同しない。",
       "overview": "CGRPが放出された後でも、受容体との結合を妨げれば信号は伝わりにくくなる。"
+    },
+    {
+      "id": "phb-l05-01-1",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.3–7 関連（補足知識を含む）",
+      "prompt": "病理標本で神経細胞の内部に線維状の凝集物を認めた。微小管の安定化に関わるタンパク質に由来する主成分はどれか。",
+      "overview": "微小管に結合するタウは異常なリン酸化に伴って凝集する。細胞内という位置でも老人斑と区別できる。",
+      "choices": [
+        {
+          "text": "アミロイドβ（Aβ）",
+          "correct": false,
+          "explanation": "細胞外に蓄積し、老人斑の主成分となる。"
+        },
+        {
+          "text": "アミロイド前駆体タンパク質（APP）",
+          "correct": false,
+          "explanation": "膜を貫通するタンパク質で、切断を経てAβが生じる。"
+        },
+        {
+          "text": "ApoE4",
+          "correct": false,
+          "explanation": "APOE ε4に対応するタンパク質の型で、発症リスクに関係する。"
+        },
+        {
+          "text": "アセチルコリン",
+          "correct": false,
+          "explanation": "記憶や学習に関わる伝達物質で、コリン仮説ではその不足が問題になる。"
+        },
+        {
+          "text": "過剰リン酸化タウ",
+          "correct": true,
+          "explanation": "神経細胞内で凝集し、神経原線維変化を形成する。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-01-2",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.3–7 関連（補足知識を含む）",
+      "prompt": "【　】内に誤りがある。正しい語句に置き換えよ。\nβセクレターゼとγセクレターゼが【αシヌクレイン】を順に切断すると、Aβが生じる。",
+      "overview": "APPの一部が切り出されてAβになる。切断前の分子と蓄積する断片を分ける。",
+      "choices": [
+        {
+          "text": "アミロイドβ（Aβ）",
+          "correct": false,
+          "explanation": "細胞外に蓄積し、老人斑の主成分となる。"
+        },
+        {
+          "text": "ApoE4",
+          "correct": false,
+          "explanation": "APOE ε4に対応するタンパク質の型で、発症リスクに関係する。"
+        },
+        {
+          "text": "過剰リン酸化タウ",
+          "correct": false,
+          "explanation": "神経細胞内で凝集し、神経原線維変化を形成する。"
+        },
+        {
+          "text": "アミロイド前駆体タンパク質（APP）",
+          "correct": true,
+          "explanation": "膜を貫通するタンパク質で、切断を経てAβが生じる。"
+        },
+        {
+          "text": "アセチルコリン",
+          "correct": false,
+          "explanation": "記憶や学習に関わる伝達物質で、コリン仮説ではその不足が問題になる。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-01-3",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.3–7 関連（補足知識を含む）",
+      "prompt": "老人斑または神経原線維変化の主成分に該当するものをすべて選べ。",
+      "overview": "細胞外の老人斑にはAβ、細胞内の神経原線維変化には過剰リン酸化タウが対応する。",
+      "choices": [
+        {
+          "text": "ApoE4",
+          "correct": false,
+          "explanation": "APOE ε4に対応するタンパク質の型で、発症リスクに関係する。"
+        },
+        {
+          "text": "過剰リン酸化タウ",
+          "correct": true,
+          "explanation": "神経細胞内で凝集し、神経原線維変化を形成する。"
+        },
+        {
+          "text": "アセチルコリン",
+          "correct": false,
+          "explanation": "記憶や学習に関わる伝達物質で、コリン仮説ではその不足が問題になる。"
+        },
+        {
+          "text": "アミロイド前駆体タンパク質（APP）",
+          "correct": false,
+          "explanation": "膜を貫通するタンパク質で、切断を経てAβが生じる。"
+        },
+        {
+          "text": "アミロイドβ（Aβ）",
+          "correct": true,
+          "explanation": "細胞外に蓄積し、老人斑の主成分となる。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l05-01-4",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.3–7 関連（補足知識を含む）",
+      "prompt": "APOE ε4を持つことは、アルツハイマー病の確定診断に相当する。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "ε4は発症リスクを高める因子で、保有していても発症しない人がいる。",
+      "overview": "リスクを予測する情報と、現在の病態を確認する情報は役割が異なる。"
+    },
+    {
+      "id": "phb-l05-01-5",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.3–7 関連（補足知識を含む）",
+      "prompt": "アミロイドカスケード仮説では、臨床症状が明らかになる前からAβの蓄積が始まりうる。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "Aβの蓄積を、神経細胞死や症状の出現より上流に置く仮説である。",
+      "overview": "記憶形成に関わる海馬などの障害が進むと、新しい出来事を覚えにくくなる。"
+    },
+    {
+      "id": "phb-l05-02-1",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.5–7 関連（補足知識を含む）",
+      "prompt": "APPの切断により、Aβとなるはずの配列が途中で分断された。この切断を行った酵素はどれか。",
+      "overview": "Aβの両端を切れば全長が残るが、配列の中を切れば連続したAβを取り出せない。",
+      "choices": [
+        {
+          "text": "Aβ₁₋₄₀",
+          "correct": false,
+          "explanation": "通常、Aβ₁₋₄₂より多く産生される40残基のペプチドである。"
+        },
+        {
+          "text": "βセクレターゼ",
+          "correct": false,
+          "explanation": "BACE1が代表例で、AβのN末端側を切断する。"
+        },
+        {
+          "text": "γセクレターゼ",
+          "correct": false,
+          "explanation": "プレセニリンを触媒成分に含み、膜内切断でAβのC末端を決める。"
+        },
+        {
+          "text": "αセクレターゼ",
+          "correct": true,
+          "explanation": "Aβ配列の内部を切るため、完全な長さのAβの生成を妨げる。"
+        },
+        {
+          "text": "Aβ₁₋₄₂",
+          "correct": false,
+          "explanation": "40残基型より凝集しやすい42残基のペプチドである。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-02-2",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.5–7 関連（補足知識を含む）",
+      "prompt": "産生量は比較的少ないが、C末端側に残基が多く、凝集しやすい分子種はどれか。",
+      "overview": "40残基型と42残基型を比べると、多く作られるのは前者、凝集しやすいのは後者である。",
+      "choices": [
+        {
+          "text": "βセクレターゼ",
+          "correct": false,
+          "explanation": "BACE1が代表例で、AβのN末端側を切断する。"
+        },
+        {
+          "text": "γセクレターゼ",
+          "correct": false,
+          "explanation": "プレセニリンを触媒成分に含み、膜内切断でAβのC末端を決める。"
+        },
+        {
+          "text": "αセクレターゼ",
+          "correct": false,
+          "explanation": "Aβ配列の内部を切るため、完全な長さのAβの生成を妨げる。"
+        },
+        {
+          "text": "Aβ₁₋₄₀",
+          "correct": false,
+          "explanation": "通常、Aβ₁₋₄₂より多く産生される40残基のペプチドである。"
+        },
+        {
+          "text": "Aβ₁₋₄₂",
+          "correct": true,
+          "explanation": "40残基型より凝集しやすい42残基のペプチドである。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-02-3",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.5–7 関連（補足知識を含む）",
+      "prompt": "APPからAβを生じるアミロイド形成経路で、切断を担う酵素をすべて選べ。",
+      "overview": "まずβ切断で膜に残る断片ができ、次にγ切断でAβが遊離する。",
+      "choices": [
+        {
+          "text": "Aβ₁₋₄₀",
+          "correct": false,
+          "explanation": "通常、Aβ₁₋₄₂より多く産生される40残基のペプチドである。"
+        },
+        {
+          "text": "Aβ₁₋₄₂",
+          "correct": false,
+          "explanation": "40残基型より凝集しやすい42残基のペプチドである。"
+        },
+        {
+          "text": "βセクレターゼ",
+          "correct": true,
+          "explanation": "BACE1が代表例で、AβのN末端側を切断する。"
+        },
+        {
+          "text": "γセクレターゼ",
+          "correct": true,
+          "explanation": "プレセニリンを触媒成分に含み、膜内切断でAβのC末端を決める。"
+        },
+        {
+          "text": "αセクレターゼ",
+          "correct": false,
+          "explanation": "Aβ配列の内部を切るため、完全な長さのAβの生成を妨げる。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l05-02-4",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.5–7 関連（補足知識を含む）",
+      "prompt": "プレセニリン1は、γセクレターゼ複合体の触媒機能を担いうる。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "膜内での切断反応を担う成分である。",
+      "overview": "β切断を担うBACE1と、γ切断を担う複合体を対にして区別する。"
+    },
+    {
+      "id": "phb-l05-02-5",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.5–7 関連（補足知識を含む）",
+      "prompt": "Aβの単量体が凝集してプロトフィブリルを形成する段階では、シナプス障害は起こり得ない。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "可溶性のオリゴマーやプロトフィブリルもシナプス機能を障害しうる。",
+      "overview": "可溶性凝集体が抗体薬の標的となる理由にも関係する。"
+    },
+    {
+      "id": "phb-l05-03-1",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.8–10 関連（補足知識を含む）",
+      "prompt": "アルツハイマー型認知症で活性低下がみられ、アセチルコリン（ACh）の合成量低下に直結する酵素はどれか。",
+      "overview": "合成にはアセチル基をコリンに移す反応が必要である。合成能が低下した状態を分解阻害で補うのがコリン仮説に基づく治療である。",
+      "choices": [
+        {
+          "text": "コリントランスポーター",
+          "correct": false,
+          "explanation": "コリンを神経終末内へ取り込み、合成の材料を供給する。"
+        },
+        {
+          "text": "ブチリルコリンエステラーゼ（BuChE）",
+          "correct": false,
+          "explanation": "AChを加水分解でき、リバスチグミンの標的にもなる。"
+        },
+        {
+          "text": "ニコチン性アセチルコリン受容体",
+          "correct": false,
+          "explanation": "AChが結合すると陽イオンを通す受容体で、酵素活性による分解は担わない。"
+        },
+        {
+          "text": "コリンアセチルトランスフェラーゼ（ChAT）",
+          "correct": true,
+          "explanation": "コリンとアセチルCoAからAChを合成する。"
+        },
+        {
+          "text": "アセチルコリンエステラーゼ（AChE）",
+          "correct": false,
+          "explanation": "シナプス間隙のAChを酢酸とコリンに加水分解する。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-03-2",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.8–10 関連（補足知識を含む）",
+      "prompt": "ドネペジルが主に阻害し、放出済みのAChの作用時間を延ばす標的はどれか。",
+      "overview": "AChの分解を遅くすると、残存する神経から放出されたAChが受容体に作用できる時間が延びる。",
+      "choices": [
+        {
+          "text": "ニコチン性アセチルコリン受容体",
+          "correct": false,
+          "explanation": "AChが結合すると陽イオンを通す受容体で、酵素活性による分解は担わない。"
+        },
+        {
+          "text": "ブチリルコリンエステラーゼ（BuChE）",
+          "correct": false,
+          "explanation": "AChを加水分解でき、リバスチグミンの標的にもなる。"
+        },
+        {
+          "text": "アセチルコリンエステラーゼ（AChE）",
+          "correct": true,
+          "explanation": "シナプス間隙のAChを酢酸とコリンに加水分解する。"
+        },
+        {
+          "text": "コリントランスポーター",
+          "correct": false,
+          "explanation": "コリンを神経終末内へ取り込み、合成の材料を供給する。"
+        },
+        {
+          "text": "コリンアセチルトランスフェラーゼ（ChAT）",
+          "correct": false,
+          "explanation": "コリンとアセチルCoAからAChを合成する。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-03-3",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.8–10 関連（補足知識を含む）",
+      "prompt": "リバスチグミンによって活性が阻害されるコリンエステラーゼをすべて選べ。",
+      "overview": "リバスチグミンにはAChEとBuChEの双方を阻害する特徴がある。合成酵素を阻害するとAChは逆に減少する。",
+      "choices": [
+        {
+          "text": "ニコチン性アセチルコリン受容体",
+          "correct": false,
+          "explanation": "AChが結合すると陽イオンを通す受容体で、酵素活性による分解は担わない。"
+        },
+        {
+          "text": "コリンアセチルトランスフェラーゼ（ChAT）",
+          "correct": false,
+          "explanation": "コリンとアセチルCoAからAChを合成する。"
+        },
+        {
+          "text": "コリントランスポーター",
+          "correct": false,
+          "explanation": "コリンを神経終末内へ取り込み、合成の材料を供給する。"
+        },
+        {
+          "text": "アセチルコリンエステラーゼ（AChE）",
+          "correct": true,
+          "explanation": "シナプス間隙のAChを酢酸とコリンに加水分解する。"
+        },
+        {
+          "text": "ブチリルコリンエステラーゼ（BuChE）",
+          "correct": true,
+          "explanation": "AChを加水分解でき、リバスチグミンの標的にもなる。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l05-03-4",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.8–10 関連（補足知識を含む）",
+      "prompt": "ドネペジルによるACh濃度の上昇は、コリンの神経終末への再取り込みを阻害するためである。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "主作用はAChE阻害による分解の抑制である。",
+      "overview": "コリンの取り込みを妨げると、合成に必要な材料が不足する方向に働く。"
+    },
+    {
+      "id": "phb-l05-03-5",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.8–10 関連（補足知識を含む）",
+      "prompt": "中枢のコリン作動性神経の脱落とChAT活性の低下は、コリン仮説と整合する。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "AChを作る神経と合成能力が減れば、伝達に使えるAChが不足する。",
+      "overview": "AChE阻害薬は残存する神経伝達の効率を高める対症薬である。"
+    },
+    {
+      "id": "phb-l05-04-1",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.10–12 関連（補足知識を含む）",
+      "prompt": "AChE阻害に加え、講義でニコチン性受容体のアロステリック増強作用が示されたフェナントレンアルカロイドはどれか。",
+      "overview": "APL作用とは別の部位への結合を介して受容体の応答を増強する作用をいう。講義ではガランタミンの特徴として扱われた。",
+      "choices": [
+        {
+          "text": "メマンチン",
+          "correct": false,
+          "explanation": "NMDA受容体チャネルを遮断し、中等度・高度で用いられる。"
+        },
+        {
+          "text": "リバスチグミン",
+          "correct": false,
+          "explanation": "カルバメート系でAChEとBuChEを阻害する貼付薬である。"
+        },
+        {
+          "text": "ガランタミン",
+          "correct": true,
+          "explanation": "AChEを阻害し、講義ではニコチン性受容体へのAPL作用も示されている。"
+        },
+        {
+          "text": "ドネペジル",
+          "correct": false,
+          "explanation": "ピペリジン系のAChE阻害薬。国内で軽度から高度までが対象となる。"
+        },
+        {
+          "text": "レカネマブ",
+          "correct": false,
+          "explanation": "可溶性Aβ凝集体を標的とする抗体薬である。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-04-2",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.10–12 関連（補足知識を含む）",
+      "prompt": "皮膚に貼付する製剤で、ブチリルコリンエステラーゼの阻害も示す薬はどれか。",
+      "overview": "剤形と標的を組にする。貼付剤であり、二種類のコリンエステラーゼを阻害するのはリバスチグミンである。",
+      "choices": [
+        {
+          "text": "レカネマブ",
+          "correct": false,
+          "explanation": "可溶性Aβ凝集体を標的とする抗体薬である。"
+        },
+        {
+          "text": "ドネペジル",
+          "correct": false,
+          "explanation": "ピペリジン系のAChE阻害薬。国内で軽度から高度までが対象となる。"
+        },
+        {
+          "text": "ガランタミン",
+          "correct": false,
+          "explanation": "AChEを阻害し、講義ではニコチン性受容体へのAPL作用も示されている。"
+        },
+        {
+          "text": "リバスチグミン",
+          "correct": true,
+          "explanation": "カルバメート系でAChEとBuChEを阻害する貼付薬である。"
+        },
+        {
+          "text": "メマンチン",
+          "correct": false,
+          "explanation": "NMDA受容体チャネルを遮断し、中等度・高度で用いられる。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-04-3",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.10–12 関連（補足知識を含む）",
+      "prompt": "主な作用機序にAChE阻害を含まない薬をすべて選べ。",
+      "overview": "AChE阻害薬を除くと、NMDA受容体を遮断するメマンチンとAβを標的にするレカネマブが残る。",
+      "choices": [
+        {
+          "text": "ドネペジル",
+          "correct": false,
+          "explanation": "ピペリジン系のAChE阻害薬。国内で軽度から高度までが対象となる。"
+        },
+        {
+          "text": "メマンチン",
+          "correct": true,
+          "explanation": "NMDA受容体チャネルを遮断し、中等度・高度で用いられる。"
+        },
+        {
+          "text": "リバスチグミン",
+          "correct": false,
+          "explanation": "カルバメート系でAChEとBuChEを阻害する貼付薬である。"
+        },
+        {
+          "text": "レカネマブ",
+          "correct": true,
+          "explanation": "可溶性Aβ凝集体を標的とする抗体薬である。"
+        },
+        {
+          "text": "ガランタミン",
+          "correct": false,
+          "explanation": "AChEを阻害し、講義ではニコチン性受容体へのAPL作用も示されている。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l05-04-4",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.10–12 関連（補足知識を含む）",
+      "prompt": "ドネペジルで悪心や下痢が起こることは、末梢におけるコリン作動性作用の増強から説明できる。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "消化管でもAChの作用が強まり、運動や分泌が促進されうる。",
+      "overview": "心臓では迷走神経の作用が強まり、徐脈が起こることもある。"
+    },
+    {
+      "id": "phb-l05-04-5",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.10–12 関連（補足知識を含む）",
+      "prompt": "ガランタミンとリバスチグミンは、いずれも講義で1日2回の経口投与とされた。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "講義で1日2回の内服とされたのはガランタミンで、リバスチグミンは1日1回貼り替える貼付剤である。",
+      "overview": "同じAChE阻害薬でも投与経路や頻度には違いがある。"
+    },
+    {
+      "id": "phb-l05-05-1",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.10–13 関連（補足知識を含む）",
+      "prompt": "グルタミン酸による持続的な受容体刺激に伴うシナプティックノイズを抑えるアマンタジン誘導体はどれか。",
+      "overview": "NMDA受容体チャネルが過剰に開くと背景のCa²⁺流入が増える。メマンチンはこの過剰な信号を抑える。",
+      "choices": [
+        {
+          "text": "ドナネマブ",
+          "correct": false,
+          "explanation": "Aβ蓄積が確認されたアルツハイマー病による軽度認知障害または軽度認知症が対象となる抗体薬である。"
+        },
+        {
+          "text": "ドネペジル",
+          "correct": false,
+          "explanation": "AChE阻害薬のうち、軽度から高度までに適応がある。"
+        },
+        {
+          "text": "リバスチグミン",
+          "correct": false,
+          "explanation": "国内で対象となるアルツハイマー型認知症の重症度は軽度・中等度である。"
+        },
+        {
+          "text": "メマンチン",
+          "correct": true,
+          "explanation": "アマンタジン誘導体で、過剰なNMDA受容体の活性化に伴うCa²⁺流入を抑える。"
+        },
+        {
+          "text": "ガランタミン",
+          "correct": false,
+          "explanation": "軽度・中等度に用いる経口AChE阻害薬である。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-05-2",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.10–13 関連（補足知識を含む）",
+      "prompt": "軽度から高度のアルツハイマー型認知症まで、すべての段階を適応範囲に含むピペリジン系薬はどれか。",
+      "overview": "軽度にも高度にも使われるという条件を重ねる。高度まで対象となるAChE阻害薬はドネペジルである。",
+      "choices": [
+        {
+          "text": "ドネペジル",
+          "correct": true,
+          "explanation": "AChE阻害薬のうち、軽度から高度までに適応がある。"
+        },
+        {
+          "text": "メマンチン",
+          "correct": false,
+          "explanation": "アマンタジン誘導体で、過剰なNMDA受容体の活性化に伴うCa²⁺流入を抑える。"
+        },
+        {
+          "text": "ガランタミン",
+          "correct": false,
+          "explanation": "軽度・中等度に用いる経口AChE阻害薬である。"
+        },
+        {
+          "text": "リバスチグミン",
+          "correct": false,
+          "explanation": "国内で対象となるアルツハイマー型認知症の重症度は軽度・中等度である。"
+        },
+        {
+          "text": "ドナネマブ",
+          "correct": false,
+          "explanation": "Aβ蓄積が確認されたアルツハイマー病による軽度認知障害または軽度認知症が対象となる抗体薬である。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-05-3",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.10–13 関連（補足知識を含む）",
+      "prompt": "国内で中等度のアルツハイマー型認知症に適応をもつ薬をすべて選べ。",
+      "overview": "中等度では軽度から使えるAChE阻害薬と、中等度から使えるメマンチンの適応範囲が重なる。抗Aβ抗体はより早い病期が対象となる。",
+      "choices": [
+        {
+          "text": "ドネペジル",
+          "correct": true,
+          "explanation": "AChE阻害薬のうち、軽度から高度までに適応がある。"
+        },
+        {
+          "text": "メマンチン",
+          "correct": true,
+          "explanation": "アマンタジン誘導体で、過剰なNMDA受容体の活性化に伴うCa²⁺流入を抑える。"
+        },
+        {
+          "text": "ドナネマブ",
+          "correct": false,
+          "explanation": "Aβ蓄積が確認されたアルツハイマー病による軽度認知障害または軽度認知症が対象となる抗体薬である。"
+        },
+        {
+          "text": "ガランタミン",
+          "correct": true,
+          "explanation": "軽度・中等度に用いる経口AChE阻害薬である。"
+        },
+        {
+          "text": "リバスチグミン",
+          "correct": true,
+          "explanation": "国内で対象となるアルツハイマー型認知症の重症度は軽度・中等度である。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l05-05-4",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.10–13 関連（補足知識を含む）",
+      "prompt": "メマンチンはAChE阻害薬と同じ酵素上で競合するため、ドネペジルとは併用できない。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "メマンチンの標的はNMDA受容体であり、ドネペジルとの併用が可能である。",
+      "overview": "AChの不足を補う作用と過剰なグルタミン酸信号を抑える作用を分ける。"
+    },
+    {
+      "id": "phb-l05-05-5",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.10–13 関連（補足知識を含む）",
+      "prompt": "アルツハイマー型認知症で過剰なグルタミン酸刺激が続くと、神経細胞内へのCa²⁺流入が障害につながりうる。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "NMDA受容体はCa²⁺を通すため、その過剰な活性化は細胞内Ca²⁺負荷を高める。",
+      "overview": "生理的なグルタミン酸伝達は学習や記憶にも関わる。刺激の強さと持続が問題になる。"
+    },
+    {
+      "id": "phb-l05-06-1",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.13 関連（補足知識を含む）",
+      "prompt": "N末端側の第3残基がピログルタミル化されたAβを抗原として認識する薬はどれか。",
+      "overview": "N3pGという表記はAβの化学修飾を示す。凝集の大きさを示すプロトフィブリルとは着目点が違う。",
+      "choices": [
+        {
+          "text": "メマンチン",
+          "correct": false,
+          "explanation": "グルタミン酸のNMDA受容体に作用する低分子薬である。"
+        },
+        {
+          "text": "ドナネマブ",
+          "correct": true,
+          "explanation": "老人斑に含まれるピログルタミル化Aβ（N3pG Aβ）を認識する。"
+        },
+        {
+          "text": "レカネマブ",
+          "correct": false,
+          "explanation": "可溶性Aβ凝集体、特にプロトフィブリルに高い親和性を示す。"
+        },
+        {
+          "text": "ガランタミン",
+          "correct": false,
+          "explanation": "コリン作動性伝達を増強する低分子薬である。"
+        },
+        {
+          "text": "ドネペジル",
+          "correct": false,
+          "explanation": "AChの分解酵素を阻害して認知症症状の進行を抑える。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-06-2",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.13 関連（補足知識を含む）",
+      "prompt": "ヒト化抗ヒト可溶性アミロイドβ凝集体モノクローナル抗体に該当するのはどれか。",
+      "overview": "可溶性凝集体という表現が識別点になる。レカネマブは線維形成の途中にあるプロトフィブリルを強く認識する。",
+      "choices": [
+        {
+          "text": "ガランタミン",
+          "correct": false,
+          "explanation": "コリン作動性伝達を増強する低分子薬である。"
+        },
+        {
+          "text": "レカネマブ",
+          "correct": true,
+          "explanation": "可溶性Aβ凝集体、特にプロトフィブリルに高い親和性を示す。"
+        },
+        {
+          "text": "ドナネマブ",
+          "correct": false,
+          "explanation": "老人斑に含まれるピログルタミル化Aβ（N3pG Aβ）を認識する。"
+        },
+        {
+          "text": "ドネペジル",
+          "correct": false,
+          "explanation": "AChの分解酵素を阻害して認知症症状の進行を抑える。"
+        },
+        {
+          "text": "メマンチン",
+          "correct": false,
+          "explanation": "グルタミン酸のNMDA受容体に作用する低分子薬である。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-06-3",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.13 関連（補足知識を含む）",
+      "prompt": "投与対象の判断に脳内Aβ蓄積の確認が必要で、投与に伴うARIAに注意する薬をすべて選べ。",
+      "overview": "抗Aβ抗体の対象はアルツハイマー病による軽度認知障害または軽度認知症である。標的の存在と病期の両方を確認する。",
+      "choices": [
+        {
+          "text": "レカネマブ",
+          "correct": true,
+          "explanation": "可溶性Aβ凝集体、特にプロトフィブリルに高い親和性を示す。"
+        },
+        {
+          "text": "ガランタミン",
+          "correct": false,
+          "explanation": "コリン作動性伝達を増強する低分子薬である。"
+        },
+        {
+          "text": "メマンチン",
+          "correct": false,
+          "explanation": "グルタミン酸のNMDA受容体に作用する低分子薬である。"
+        },
+        {
+          "text": "ドナネマブ",
+          "correct": true,
+          "explanation": "老人斑に含まれるピログルタミル化Aβ（N3pG Aβ）を認識する。"
+        },
+        {
+          "text": "ドネペジル",
+          "correct": false,
+          "explanation": "AChの分解酵素を阻害して認知症症状の進行を抑える。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l05-06-4",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.13 関連（補足知識を含む）",
+      "prompt": "抗Aβ抗体投与中のMRIで新たな微小出血や脳浮腫を認めた場合、アミロイド関連画像異常を考慮する。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "ARIAには浮腫や滲出液貯留を伴うARIA-Eと、微小出血などを伴うARIA-Hがある。",
+      "overview": "症状がなくても画像上の変化が見つかることがあり、MRIでの確認が重要になる。"
+    },
+    {
+      "id": "phb-l05-06-5",
+      "category": "薬理学B",
+      "subcategory": "アルツハイマー型認知症治療薬",
+      "source": "薬理学B 第5回 配布資料 p.13 関連（補足知識を含む）",
+      "prompt": "アミロイドPETでAβ蓄積が確認されれば、高度の認知症でもレカネマブの適応条件を満たす。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "Aβ蓄積の確認だけでは足りず、高度認知症は対象病期に含まれない。",
+      "overview": "軽度認知障害と軽度認知症は異なる段階だが、どちらもアルツハイマー病による場合に対象となりうる。"
+    },
+    {
+      "id": "phb-l05-07-1",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.15–17 関連（補足知識を含む）",
+      "prompt": "高血圧歴のある患者で、脳深部の穿通枝の閉塞による小さな梗塞が確認された。最も合致する病型はどれか。",
+      "overview": "高血圧は出血にも関わるため、決め手は血管の閉塞とその太さである。穿通枝の小梗塞はラクナ梗塞に合う。",
+      "choices": [
+        {
+          "text": "脳内出血",
+          "correct": false,
+          "explanation": "脳実質内に血液が漏れて血腫を生じる。"
+        },
+        {
+          "text": "ラクナ梗塞",
+          "correct": true,
+          "explanation": "脳深部を養う細い穿通枝の閉塞による小梗塞である。"
+        },
+        {
+          "text": "心原性脳塞栓症",
+          "correct": false,
+          "explanation": "心臓内で形成された血栓などが脳動脈を閉塞する。"
+        },
+        {
+          "text": "アテローム血栓性脳梗塞",
+          "correct": false,
+          "explanation": "比較的太い動脈の粥状硬化を背景に血栓が形成される。"
+        },
+        {
+          "text": "くも膜下出血",
+          "correct": false,
+          "explanation": "くも膜と軟膜の間に血液が広がる。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-07-2",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.15–17 関連（補足知識を含む）",
+      "prompt": "心房細動に伴い左心耳内に形成された血栓が移動し、脳動脈を閉塞した。該当する病型はどれか。",
+      "overview": "閉塞した場所と血栓が生じた場所を分ける。心臓から運ばれた塞栓による梗塞は心原性に分類する。",
+      "choices": [
+        {
+          "text": "ラクナ梗塞",
+          "correct": false,
+          "explanation": "脳深部を養う細い穿通枝の閉塞による小梗塞である。"
+        },
+        {
+          "text": "心原性脳塞栓症",
+          "correct": true,
+          "explanation": "心臓内で形成された血栓などが脳動脈を閉塞する。"
+        },
+        {
+          "text": "アテローム血栓性脳梗塞",
+          "correct": false,
+          "explanation": "比較的太い動脈の粥状硬化を背景に血栓が形成される。"
+        },
+        {
+          "text": "脳内出血",
+          "correct": false,
+          "explanation": "脳実質内に血液が漏れて血腫を生じる。"
+        },
+        {
+          "text": "くも膜下出血",
+          "correct": false,
+          "explanation": "くも膜と軟膜の間に血液が広がる。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-07-3",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.15–17 関連（補足知識を含む）",
+      "prompt": "講義で慢性期の再発予防に抗血小板薬を用いる代表的な非心原性脳梗塞として挙げられたものをすべて選べ。",
+      "overview": "動脈病変を背景とする非心原性梗塞では血小板凝集を抑える。心房細動に由来する塞栓の予防では抗凝固が中心になる。",
+      "choices": [
+        {
+          "text": "脳内出血",
+          "correct": false,
+          "explanation": "脳実質内に血液が漏れて血腫を生じる。"
+        },
+        {
+          "text": "ラクナ梗塞",
+          "correct": true,
+          "explanation": "脳深部を養う細い穿通枝の閉塞による小梗塞である。"
+        },
+        {
+          "text": "アテローム血栓性脳梗塞",
+          "correct": true,
+          "explanation": "比較的太い動脈の粥状硬化を背景に血栓が形成される。"
+        },
+        {
+          "text": "くも膜下出血",
+          "correct": false,
+          "explanation": "くも膜と軟膜の間に血液が広がる。"
+        },
+        {
+          "text": "心原性脳塞栓症",
+          "correct": false,
+          "explanation": "心臓内で形成された血栓などが脳動脈を閉塞する。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l05-07-4",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.15–17 関連（補足知識を含む）",
+      "prompt": "虚血性ペナンブラはすでに壊死した梗塞中心部を指し、血流再開による救済は期待できない。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "ペナンブラは低灌流でもまだ不可逆的な障害に至っていない領域である。",
+      "overview": "時間経過で梗塞巣が広がりうることが、早期に血流を回復させる理由となる。"
+    },
+    {
+      "id": "phb-l05-07-5",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.15–17 関連（補足知識を含む）",
+      "prompt": "脳虚血後には血流が再開する時にもフリーラジカルが発生しうる。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "再灌流によっても酸化ストレスが生じ、膜脂質などが傷害される。",
+      "overview": "血流を回復する薬と酸化的傷害を抑える薬は作用する段階が違う。"
+    },
+    {
+      "id": "phb-l05-08-1",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.18–21 関連（補足知識を含む）",
+      "prompt": "PGH₂からトロンボキサンA₂（TXA₂）への変換を直接阻害する薬はどれか。",
+      "overview": "アラキドン酸からPGH₂を作る段階にはCOX、その後のTXA₂生成にはトロンボキサン合成酵素が働く。後者を阻害するのがオザグレルである。",
+      "choices": [
+        {
+          "text": "シロスタゾール",
+          "correct": false,
+          "explanation": "PDE3を阻害し、血小板内cAMPの分解を抑える。"
+        },
+        {
+          "text": "オザグレル",
+          "correct": true,
+          "explanation": "トロンボキサン合成酵素を阻害してTXA₂産生を抑える。"
+        },
+        {
+          "text": "アルガトロバン",
+          "correct": false,
+          "explanation": "トロンビンを直接阻害する抗凝固薬である。"
+        },
+        {
+          "text": "クロピドグレル",
+          "correct": false,
+          "explanation": "活性代謝物が血小板のADP受容体P2Y₁₂を遮断する。"
+        },
+        {
+          "text": "アスピリン",
+          "correct": false,
+          "explanation": "血小板COX-1を不可逆的に阻害し、TXA₂産生を減らす。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-08-2",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.18–21 関連（補足知識を含む）",
+      "prompt": "血小板内で環状ヌクレオチドの分解を抑え、血小板凝集抑制と血管拡張をもたらす薬はどれか。",
+      "overview": "PDE3はcAMPを分解する。シロスタゾールで分解を抑えるとcAMPが増え、血小板の活性化が抑制される。",
+      "choices": [
+        {
+          "text": "シロスタゾール",
+          "correct": true,
+          "explanation": "PDE3を阻害し、血小板内cAMPの分解を抑える。"
+        },
+        {
+          "text": "アルガトロバン",
+          "correct": false,
+          "explanation": "トロンビンを直接阻害する抗凝固薬である。"
+        },
+        {
+          "text": "アスピリン",
+          "correct": false,
+          "explanation": "血小板COX-1を不可逆的に阻害し、TXA₂産生を減らす。"
+        },
+        {
+          "text": "オザグレル",
+          "correct": false,
+          "explanation": "トロンボキサン合成酵素を阻害してTXA₂産生を抑える。"
+        },
+        {
+          "text": "クロピドグレル",
+          "correct": false,
+          "explanation": "活性代謝物が血小板のADP受容体P2Y₁₂を遮断する。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-08-3",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.18–21 関連（補足知識を含む）",
+      "prompt": "アラキドン酸代謝経路の酵素を直接阻害してTXA₂産生を低下させる薬をすべて選べ。",
+      "overview": "TXA₂産生は上流のCOXを止めても、下流の合成酵素を止めても減少する。標的酵素の違いと最終効果の共通性を押さえる。",
+      "choices": [
+        {
+          "text": "シロスタゾール",
+          "correct": false,
+          "explanation": "PDE3を阻害し、血小板内cAMPの分解を抑える。"
+        },
+        {
+          "text": "アルガトロバン",
+          "correct": false,
+          "explanation": "トロンビンを直接阻害する抗凝固薬である。"
+        },
+        {
+          "text": "クロピドグレル",
+          "correct": false,
+          "explanation": "活性代謝物が血小板のADP受容体P2Y₁₂を遮断する。"
+        },
+        {
+          "text": "アスピリン",
+          "correct": true,
+          "explanation": "血小板COX-1を不可逆的に阻害し、TXA₂産生を減らす。"
+        },
+        {
+          "text": "オザグレル",
+          "correct": true,
+          "explanation": "トロンボキサン合成酵素を阻害してTXA₂産生を抑える。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l05-08-4",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.18–21 関連（補足知識を含む）",
+      "prompt": "血小板が損傷部位に集まる一次止血に続いて、凝固系で形成されるフィブリンが血栓を補強する。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "血小板凝集とフィブリン形成は止血の異なる段階である。",
+      "overview": "抗血小板薬と抗凝固薬の分類は、主にどちらの段階を抑えるかに対応する。"
+    },
+    {
+      "id": "phb-l05-08-5",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.18–21 関連（補足知識を含む）",
+      "prompt": "シロスタゾールは血小板内cAMP濃度を低下させることで、血小板凝集を抑える。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "PDE3阻害によりcAMP濃度は上昇する。",
+      "overview": "分解酵素の働きを弱めると、その基質は細胞内に残りやすくなる。"
+    },
+    {
+      "id": "phb-l05-09-1",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.18–21 関連（補足知識を含む）",
+      "prompt": "講義で2021年に虚血性脳血管障害後の再発抑制に関する適応が追加されたと紹介された薬はどれか。",
+      "overview": "P2Y₁₂阻害薬は共通の作用機序をもつため、この設問では適応追加の年が識別点になる。",
+      "choices": [
+        {
+          "text": "プラスグレル",
+          "correct": true,
+          "explanation": "活性代謝物がP2Y₁₂を阻害する。講義では2021年の脳梗塞関連の適応追加に言及された。"
+        },
+        {
+          "text": "シロスタゾール",
+          "correct": false,
+          "explanation": "血小板内のPDE3を阻害し、cAMP濃度を上げる。"
+        },
+        {
+          "text": "クロピドグレル",
+          "correct": false,
+          "explanation": "チエノピリジン系のプロドラッグで、活性化にCYP2C19が関わる。"
+        },
+        {
+          "text": "アスピリン",
+          "correct": false,
+          "explanation": "COXをアセチル化して血小板でのTXA₂合成を抑える。"
+        },
+        {
+          "text": "チクロピジン",
+          "correct": false,
+          "explanation": "チエノピリジン系で、代謝活性化を経てP2Y₁₂を阻害する。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-09-2",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.18–21 関連（補足知識を含む）",
+      "prompt": "血小板の寿命にわたってCOXの不可逆的なアセチル化の影響が残る薬はどれか。",
+      "overview": "血小板はCOXを十分に作り直せない。アスピリンが血液中から消失しても、処理を受けた血小板ではTXA₂産生が低下したままになる。",
+      "choices": [
+        {
+          "text": "プラスグレル",
+          "correct": false,
+          "explanation": "活性代謝物がP2Y₁₂を阻害する。講義では2021年の脳梗塞関連の適応追加に言及された。"
+        },
+        {
+          "text": "シロスタゾール",
+          "correct": false,
+          "explanation": "血小板内のPDE3を阻害し、cAMP濃度を上げる。"
+        },
+        {
+          "text": "チクロピジン",
+          "correct": false,
+          "explanation": "チエノピリジン系で、代謝活性化を経てP2Y₁₂を阻害する。"
+        },
+        {
+          "text": "クロピドグレル",
+          "correct": false,
+          "explanation": "チエノピリジン系のプロドラッグで、活性化にCYP2C19が関わる。"
+        },
+        {
+          "text": "アスピリン",
+          "correct": true,
+          "explanation": "COXをアセチル化して血小板でのTXA₂合成を抑える。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-09-3",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.18–21 関連（補足知識を含む）",
+      "prompt": "肝代謝を経て生じた活性体が血小板のADP受容体を阻害するチエノピリジン系薬をすべて選べ。",
+      "overview": "ADPによる凝集促進に関わるのがP2Y₁₂である。講義のチエノピリジン系薬は代謝活性化を経てこの受容体を阻害する。",
+      "choices": [
+        {
+          "text": "クロピドグレル",
+          "correct": true,
+          "explanation": "チエノピリジン系のプロドラッグで、活性化にCYP2C19が関わる。"
+        },
+        {
+          "text": "シロスタゾール",
+          "correct": false,
+          "explanation": "血小板内のPDE3を阻害し、cAMP濃度を上げる。"
+        },
+        {
+          "text": "プラスグレル",
+          "correct": true,
+          "explanation": "活性代謝物がP2Y₁₂を阻害する。講義では2021年の脳梗塞関連の適応追加に言及された。"
+        },
+        {
+          "text": "アスピリン",
+          "correct": false,
+          "explanation": "COXをアセチル化して血小板でのTXA₂合成を抑える。"
+        },
+        {
+          "text": "チクロピジン",
+          "correct": true,
+          "explanation": "チエノピリジン系で、代謝活性化を経てP2Y₁₂を阻害する。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l05-09-4",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.18–21 関連（補足知識を含む）",
+      "prompt": "クロピドグレルは未変化体が血小板上のTXA₂受容体を直接遮断する。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "活性代謝物が遮断するのはADP受容体のP2Y₁₂である。",
+      "overview": "血小板の活性化にはADPやTXA₂など複数の刺激経路がある。"
+    },
+    {
+      "id": "phb-l05-09-5",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.18–21 関連（補足知識を含む）",
+      "prompt": "P2Y₁₂受容体を阻害すると、ADPによる血小板凝集の増幅が弱まる。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "P2Y₁₂はADPの信号を受け、血小板の活性化を持続させる。",
+      "overview": "この受容体はGiと共役し、刺激されるとアデニル酸シクラーゼが抑制される。"
+    },
+    {
+      "id": "phb-l05-10-1",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.18・22 関連（補足知識を含む）",
+      "prompt": "アンチトロンビンを除いた反応液では、トロンビン阻害作用が著しく弱まる薬はどれか。",
+      "overview": "ヘパリンの抗凝固作用はアンチトロンビンを介する。両者の結合が必要なので、補助因子を除くと直接阻害薬との差が現れる。",
+      "choices": [
+        {
+          "text": "ダビガトラン",
+          "correct": false,
+          "explanation": "経口プロドラッグから生じた活性体がトロンビンを直接阻害する。"
+        },
+        {
+          "text": "アルガトロバン",
+          "correct": false,
+          "explanation": "注射用の直接トロンビン阻害薬である。"
+        },
+        {
+          "text": "ヘパリン",
+          "correct": true,
+          "explanation": "アンチトロンビンの働きを増強し、トロンビンや第Xa因子の不活化を促す。"
+        },
+        {
+          "text": "リバーロキサバン",
+          "correct": false,
+          "explanation": "経口で第Xa因子を直接阻害し、トロンビンの生成を抑える。"
+        },
+        {
+          "text": "ワルファリン",
+          "correct": false,
+          "explanation": "ビタミンKの再利用を妨げ、機能をもつ凝固因子の産生を抑える。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-10-2",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.18・22 関連（補足知識を含む）",
+      "prompt": "講義表で発症後48時間以内と記載され、活性化第II因子を直接阻害する注射薬はどれか。",
+      "overview": "活性化第II因子はトロンビンの別名である。直接阻害薬の中で注射用という条件に合うのはアルガトロバンである。",
+      "choices": [
+        {
+          "text": "ワルファリン",
+          "correct": false,
+          "explanation": "ビタミンKの再利用を妨げ、機能をもつ凝固因子の産生を抑える。"
+        },
+        {
+          "text": "リバーロキサバン",
+          "correct": false,
+          "explanation": "経口で第Xa因子を直接阻害し、トロンビンの生成を抑える。"
+        },
+        {
+          "text": "ダビガトラン",
+          "correct": false,
+          "explanation": "経口プロドラッグから生じた活性体がトロンビンを直接阻害する。"
+        },
+        {
+          "text": "ヘパリン",
+          "correct": false,
+          "explanation": "アンチトロンビンの働きを増強し、トロンビンや第Xa因子の不活化を促す。"
+        },
+        {
+          "text": "アルガトロバン",
+          "correct": true,
+          "explanation": "注射用の直接トロンビン阻害薬である。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-10-3",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.18・22 関連（補足知識を含む）",
+      "prompt": "トロンビンの活性を直接阻害する薬に該当しないものをすべて選べ。",
+      "overview": "直接阻害薬はアルガトロバンとダビガトランである。アンチトロンビンを介する薬、生成を抑える薬、凝固因子の成熟を妨げる薬を選ぶ。",
+      "choices": [
+        {
+          "text": "ヘパリン",
+          "correct": true,
+          "explanation": "アンチトロンビンの働きを増強し、トロンビンや第Xa因子の不活化を促す。"
+        },
+        {
+          "text": "ワルファリン",
+          "correct": true,
+          "explanation": "ビタミンKの再利用を妨げ、機能をもつ凝固因子の産生を抑える。"
+        },
+        {
+          "text": "ダビガトラン",
+          "correct": false,
+          "explanation": "経口プロドラッグから生じた活性体がトロンビンを直接阻害する。"
+        },
+        {
+          "text": "リバーロキサバン",
+          "correct": true,
+          "explanation": "経口で第Xa因子を直接阻害し、トロンビンの生成を抑える。"
+        },
+        {
+          "text": "アルガトロバン",
+          "correct": false,
+          "explanation": "注射用の直接トロンビン阻害薬である。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l05-10-4",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.18・22 関連（補足知識を含む）",
+      "prompt": "ダビガトランによるトロンビン阻害は、フィブリノゲンからフィブリンへの変換を抑制する。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "トロンビンは可溶性のフィブリノゲンに作用し、フィブリン形成を促す。",
+      "overview": "フィブリンを作りにくくする抗凝固と、形成されたフィブリンを分解する線溶は区別する。"
+    },
+    {
+      "id": "phb-l05-10-5",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.18・22 関連（補足知識を含む）",
+      "prompt": "ヘパリンは肝臓のビタミンKエポキシド還元酵素を阻害するため、既存の凝固因子には作用しない。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "この酵素を標的とするのはワルファリンで、ヘパリンはアンチトロンビンの作用を高める。",
+      "overview": "血中の活性化凝固因子の不活化を促すため、ヘパリンは速やかに作用しうる。"
+    },
+    {
+      "id": "phb-l05-11-1",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.22 関連（補足知識を含む）",
+      "prompt": "肝臓で凝固因子のγ-カルボキシ化に必要な補因子の再生を妨げる薬はどれか。",
+      "overview": "γ-カルボキシ化には還元型ビタミンKが必要である。ワルファリンはこの再生を抑えて凝固因子が十分に機能するのを妨げる。",
+      "choices": [
+        {
+          "text": "ダビガトラン",
+          "correct": false,
+          "explanation": "第IIa因子であるトロンビンを直接阻害する。"
+        },
+        {
+          "text": "ワルファリン",
+          "correct": true,
+          "explanation": "ビタミンKエポキシド還元酵素を阻害し、還元型ビタミンKの再生を妨げる。"
+        },
+        {
+          "text": "アピキサバン",
+          "correct": false,
+          "explanation": "リバーロキサバンと同様に第Xa因子の活性を直接阻害する。"
+        },
+        {
+          "text": "アルテプラーゼ",
+          "correct": false,
+          "explanation": "プラスミノゲンを活性化して線溶を促す組換えt-PAである。"
+        },
+        {
+          "text": "リバーロキサバン",
+          "correct": false,
+          "explanation": "第Xa因子を直接阻害する経口抗凝固薬である。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-11-2",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.22 関連（補足知識を含む）",
+      "prompt": "経口抗凝固薬のうち、プロトロンビンが活性化されてできた酵素を直接阻害するものはどれか。",
+      "overview": "プロトロンビンは第II因子、活性化後は第IIa因子である。生成物を標的にするのはダビガトランである。",
+      "choices": [
+        {
+          "text": "アピキサバン",
+          "correct": false,
+          "explanation": "リバーロキサバンと同様に第Xa因子の活性を直接阻害する。"
+        },
+        {
+          "text": "ワルファリン",
+          "correct": false,
+          "explanation": "ビタミンKエポキシド還元酵素を阻害し、還元型ビタミンKの再生を妨げる。"
+        },
+        {
+          "text": "アルテプラーゼ",
+          "correct": false,
+          "explanation": "プラスミノゲンを活性化して線溶を促す組換えt-PAである。"
+        },
+        {
+          "text": "ダビガトラン",
+          "correct": true,
+          "explanation": "第IIa因子であるトロンビンを直接阻害する。"
+        },
+        {
+          "text": "リバーロキサバン",
+          "correct": false,
+          "explanation": "第Xa因子を直接阻害する経口抗凝固薬である。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-11-3",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.22 関連（補足知識を含む）",
+      "prompt": "プロトロンビンをトロンビンに変換する反応で中心となる第Xa因子を直接阻害する薬をすべて選べ。",
+      "overview": "リバーロキサバンとアピキサバンは凝固系の合流後に働く第Xa因子を抑え、トロンビン生成を減らす。",
+      "choices": [
+        {
+          "text": "アピキサバン",
+          "correct": true,
+          "explanation": "リバーロキサバンと同様に第Xa因子の活性を直接阻害する。"
+        },
+        {
+          "text": "ダビガトラン",
+          "correct": false,
+          "explanation": "第IIa因子であるトロンビンを直接阻害する。"
+        },
+        {
+          "text": "リバーロキサバン",
+          "correct": true,
+          "explanation": "第Xa因子を直接阻害する経口抗凝固薬である。"
+        },
+        {
+          "text": "アルテプラーゼ",
+          "correct": false,
+          "explanation": "プラスミノゲンを活性化して線溶を促す組換えt-PAである。"
+        },
+        {
+          "text": "ワルファリン",
+          "correct": false,
+          "explanation": "ビタミンKエポキシド還元酵素を阻害し、還元型ビタミンKの再生を妨げる。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l05-11-4",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.22 関連（補足知識を含む）",
+      "prompt": "ワルファリンの作用で機能が低下するビタミンK依存性凝固因子は第II、VII、VIII、X因子である。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "第VIII因子を第IX因子に置き換えると正しい。",
+      "overview": "第VIII因子と第IX因子は凝固過程で協働するが、ビタミンK依存性は異なる。"
+    },
+    {
+      "id": "phb-l05-11-5",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.22 関連（補足知識を含む）",
+      "prompt": "ワルファリン投与直後には、投与前に合成された機能的な凝固因子が血中に残る。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "主な作用点は肝臓での凝固因子の成熟過程にある。",
+      "overview": "既存の因子が代謝される時間が必要なため、十分な抗凝固作用の発現には遅れが生じる。"
+    },
+    {
+      "id": "phb-l05-12-1",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.17–18・22・28 関連（補足知識を含む）",
+      "prompt": "発症時刻が明らかな脳梗塞で、講義表の時間枠が発症後4.5時間以内と示された遺伝子組換えの血栓溶解薬はどれか。",
+      "overview": "組換えt-PAがアルテプラーゼである。講義表の時間枠は識別の手掛かりで、実際の適応判断には画像所見や禁忌の確認も必要となる。",
+      "choices": [
+        {
+          "text": "アルテプラーゼ",
+          "correct": true,
+          "explanation": "組換え組織型プラスミノゲンアクチベーター（t-PA）である。"
+        },
+        {
+          "text": "エダラボン",
+          "correct": false,
+          "explanation": "フリーラジカルを消去し、脳組織の酸化的傷害を抑える。"
+        },
+        {
+          "text": "アルガトロバン",
+          "correct": false,
+          "explanation": "トロンビンを阻害し、新たなフィブリンの形成を抑える。"
+        },
+        {
+          "text": "オザグレル",
+          "correct": false,
+          "explanation": "TXA₂合成酵素阻害によって血小板凝集を抑える。"
+        },
+        {
+          "text": "ウロキナーゼ",
+          "correct": false,
+          "explanation": "ウロキナーゼ型プラスミノゲンアクチベーター（u-PA）で、講義では尿由来の製剤が示された。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-12-2",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.17–18・22・28 関連（補足知識を含む）",
+      "prompt": "講義表で脳梗塞発症後24時間以内に開始とされ、脂質過酸化を抑える薬はどれか。",
+      "overview": "虚血や再灌流で発生するラジカルを消去して細胞膜を保護するのがエダラボンである。血栓を溶かす薬とは作用点が異なる。",
+      "choices": [
+        {
+          "text": "ウロキナーゼ",
+          "correct": false,
+          "explanation": "ウロキナーゼ型プラスミノゲンアクチベーター（u-PA）で、講義では尿由来の製剤が示された。"
+        },
+        {
+          "text": "アルテプラーゼ",
+          "correct": false,
+          "explanation": "組換え組織型プラスミノゲンアクチベーター（t-PA）である。"
+        },
+        {
+          "text": "アルガトロバン",
+          "correct": false,
+          "explanation": "トロンビンを阻害し、新たなフィブリンの形成を抑える。"
+        },
+        {
+          "text": "オザグレル",
+          "correct": false,
+          "explanation": "TXA₂合成酵素阻害によって血小板凝集を抑える。"
+        },
+        {
+          "text": "エダラボン",
+          "correct": true,
+          "explanation": "フリーラジカルを消去し、脳組織の酸化的傷害を抑える。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-12-3",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.17–18・22・28 関連（補足知識を含む）",
+      "prompt": "プラスミノゲンをプラスミンに変換し、形成済みの血栓の分解を促す薬をすべて選べ。",
+      "overview": "t-PAとu-PAはどちらもプラスミノゲンを活性化する。実際にフィブリンを切断する酵素は生成したプラスミンである。",
+      "choices": [
+        {
+          "text": "アルガトロバン",
+          "correct": false,
+          "explanation": "トロンビンを阻害し、新たなフィブリンの形成を抑える。"
+        },
+        {
+          "text": "オザグレル",
+          "correct": false,
+          "explanation": "TXA₂合成酵素阻害によって血小板凝集を抑える。"
+        },
+        {
+          "text": "エダラボン",
+          "correct": false,
+          "explanation": "フリーラジカルを消去し、脳組織の酸化的傷害を抑える。"
+        },
+        {
+          "text": "ウロキナーゼ",
+          "correct": true,
+          "explanation": "ウロキナーゼ型プラスミノゲンアクチベーター（u-PA）で、講義では尿由来の製剤が示された。"
+        },
+        {
+          "text": "アルテプラーゼ",
+          "correct": true,
+          "explanation": "組換え組織型プラスミノゲンアクチベーター（t-PA）である。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l05-12-4",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.17–18・22・28 関連（補足知識を含む）",
+      "prompt": "講義表でアルガトロバンとアスピリンに示された脳梗塞発症後の時間枠は、ともに48時間以内である。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "表の時間は共通だが、前者は抗凝固薬、後者は抗血小板薬である。",
+      "overview": "発症後の時間だけでは使用の可否は決まらず、脳梗塞の病型や出血リスクも関係する。"
+    },
+    {
+      "id": "phb-l05-12-5",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.17–18・22・28 関連（補足知識を含む）",
+      "prompt": "アルテプラーゼはプラスミンの活性を抑え、フィブリンの分解を促進する。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "プラスミンを増やす方向に働く。プラスミンの活性を抑えると線溶は弱くなる。",
+      "overview": "薬が作用する前駆体の名前に「ゲン」が付く点に着目すると反応の順序をたどれる。"
+    },
+    {
+      "id": "phb-l05-13-1",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.23–24 関連（補足知識を含む）",
+      "prompt": "脳内出血の講義表で血腫の拡大を抑える目的の降圧薬に挙げられ、ジヒドロピリジン骨格をもつのはどれか。",
+      "overview": "血管平滑筋へのCa²⁺流入を減らす薬に絞り、化学骨格でニカルジピンとジルチアゼムを区別する。",
+      "choices": [
+        {
+          "text": "濃グリセリン",
+          "correct": false,
+          "explanation": "血漿浸透圧を上げ、脳組織から血管内への水の移動を促す。"
+        },
+        {
+          "text": "ニカルジピン",
+          "correct": true,
+          "explanation": "ジヒドロピリジン系のCa²⁺チャネル遮断薬で、血管を拡張し血圧を下げる。"
+        },
+        {
+          "text": "アルテプラーゼ",
+          "correct": false,
+          "explanation": "線溶を促進するため、活動性の頭蓋内出血には用いない。"
+        },
+        {
+          "text": "D-マンニトール",
+          "correct": false,
+          "explanation": "浸透圧差を利用して脳浮腫や頭蓋内圧亢進を軽減する。"
+        },
+        {
+          "text": "ジルチアゼム",
+          "correct": false,
+          "explanation": "ベンゾチアゼピン系のCa²⁺チャネル遮断薬で、講義表では降圧薬に分類される。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-13-2",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.23–24 関連（補足知識を含む）",
+      "prompt": "講義の脳内出血治療薬の表で、20％製剤として示された糖アルコールの浸透圧利尿薬はどれか。",
+      "overview": "血漿浸透圧を上げる薬のうち、表で20％と記載されたのはD-マンニトールである。濃グリセリンも浸透圧に作用する。",
+      "choices": [
+        {
+          "text": "アルテプラーゼ",
+          "correct": false,
+          "explanation": "線溶を促進するため、活動性の頭蓋内出血には用いない。"
+        },
+        {
+          "text": "ジルチアゼム",
+          "correct": false,
+          "explanation": "ベンゾチアゼピン系のCa²⁺チャネル遮断薬で、講義表では降圧薬に分類される。"
+        },
+        {
+          "text": "ニカルジピン",
+          "correct": false,
+          "explanation": "ジヒドロピリジン系のCa²⁺チャネル遮断薬で、血管を拡張し血圧を下げる。"
+        },
+        {
+          "text": "D-マンニトール",
+          "correct": true,
+          "explanation": "浸透圧差を利用して脳浮腫や頭蓋内圧亢進を軽減する。"
+        },
+        {
+          "text": "濃グリセリン",
+          "correct": false,
+          "explanation": "血漿浸透圧を上げ、脳組織から血管内への水の移動を促す。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-13-3",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.23–24 関連（補足知識を含む）",
+      "prompt": "講義表で血液の浸透圧を上昇させ、脳浮腫や頭蓋内圧亢進を抑える薬をすべて選べ。",
+      "overview": "血管内の浸透圧が高まると、血液脳関門が保たれた領域では水が脳組織から血管内へ移動しやすくなる。",
+      "choices": [
+        {
+          "text": "ジルチアゼム",
+          "correct": false,
+          "explanation": "ベンゾチアゼピン系のCa²⁺チャネル遮断薬で、講義表では降圧薬に分類される。"
+        },
+        {
+          "text": "アルテプラーゼ",
+          "correct": false,
+          "explanation": "線溶を促進するため、活動性の頭蓋内出血には用いない。"
+        },
+        {
+          "text": "濃グリセリン",
+          "correct": true,
+          "explanation": "血漿浸透圧を上げ、脳組織から血管内への水の移動を促す。"
+        },
+        {
+          "text": "ニカルジピン",
+          "correct": false,
+          "explanation": "ジヒドロピリジン系のCa²⁺チャネル遮断薬で、血管を拡張し血圧を下げる。"
+        },
+        {
+          "text": "D-マンニトール",
+          "correct": true,
+          "explanation": "浸透圧差を利用して脳浮腫や頭蓋内圧亢進を軽減する。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l05-13-4",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.23–24 関連（補足知識を含む）",
+      "prompt": "脳内出血でニカルジピンを用いる主目的は、血漿の浸透圧を上げて脳組織から水を引き出すことである。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "ニカルジピンはCa²⁺チャネル遮断による降圧目的で用いる。",
+      "overview": "血圧を調節して血腫拡大を抑えることと、脳浮腫を抑えて頭蓋内圧を下げることを区別する。"
+    },
+    {
+      "id": "phb-l05-13-5",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.23–24 関連（補足知識を含む）",
+      "prompt": "くも膜下出血では、止血後に脳血管攣縮による二次的な虚血が起こることがある。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "出血に続いて脳動脈が収縮し、脳組織への血流が低下しうる。",
+      "overview": "講義では約1週間後の血管攣縮と、数週から数か月後にみられる水頭症が対比されている。"
+    },
+    {
+      "id": "phb-l05-14-1",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.24–25 関連（補足知識を含む）",
+      "prompt": "【　】内に誤りがある。正しい語句に置き換えよ。\nくも膜下出血後の脳血管攣縮に対し、【アルガトロバン】はETₐ受容体を選択的に遮断する。",
+      "overview": "平滑筋のETₐ受容体を介する収縮信号の入口を遮断するのがクラゾセンタンである。",
+      "choices": [
+        {
+          "text": "ニカルジピン",
+          "correct": false,
+          "explanation": "L型Ca²⁺チャネルを遮断して血管平滑筋へのCa²⁺流入を抑える。"
+        },
+        {
+          "text": "オザグレル",
+          "correct": false,
+          "explanation": "TXA₂の合成を抑えて、血小板凝集や血管収縮を抑える。"
+        },
+        {
+          "text": "シロスタゾール",
+          "correct": false,
+          "explanation": "PDE3阻害によるcAMP増加を介し、血管拡張や血小板凝集抑制をもたらす。"
+        },
+        {
+          "text": "ファスジル",
+          "correct": false,
+          "explanation": "Rhoキナーゼを阻害し、ミオシン軽鎖の脱リン酸化を促す方向に働く。"
+        },
+        {
+          "text": "クラゾセンタン",
+          "correct": true,
+          "explanation": "血管平滑筋のエンドセリンETₐ受容体を選択的に遮断する。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-14-2",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.24–25 関連（補足知識を含む）",
+      "prompt": "細胞内Ca²⁺濃度が同じでも血管平滑筋の収縮が弱まった。Rhoキナーゼ阻害によるCa²⁺感受性低下で説明できる薬はどれか。",
+      "overview": "Rhoキナーゼはミオシン軽鎖ホスファターゼの働きを抑える。ファスジルでこの抑制を解除すると、ミオシン軽鎖のリン酸化が減る。",
+      "choices": [
+        {
+          "text": "シロスタゾール",
+          "correct": false,
+          "explanation": "PDE3阻害によるcAMP増加を介し、血管拡張や血小板凝集抑制をもたらす。"
+        },
+        {
+          "text": "オザグレル",
+          "correct": false,
+          "explanation": "TXA₂の合成を抑えて、血小板凝集や血管収縮を抑える。"
+        },
+        {
+          "text": "クラゾセンタン",
+          "correct": false,
+          "explanation": "血管平滑筋のエンドセリンETₐ受容体を選択的に遮断する。"
+        },
+        {
+          "text": "ニカルジピン",
+          "correct": false,
+          "explanation": "L型Ca²⁺チャネルを遮断して血管平滑筋へのCa²⁺流入を抑える。"
+        },
+        {
+          "text": "ファスジル",
+          "correct": true,
+          "explanation": "Rhoキナーゼを阻害し、ミオシン軽鎖の脱リン酸化を促す方向に働く。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-14-3",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.24–25 関連（補足知識を含む）",
+      "prompt": "主な直接標的が酵素である薬をすべて選べ。",
+      "overview": "Rhoキナーゼ、TXA₂合成酵素、PDE3は酵素である。膜受容体やイオンチャネルへの作用と区別する。",
+      "choices": [
+        {
+          "text": "クラゾセンタン",
+          "correct": false,
+          "explanation": "血管平滑筋のエンドセリンETₐ受容体を選択的に遮断する。"
+        },
+        {
+          "text": "シロスタゾール",
+          "correct": true,
+          "explanation": "PDE3阻害によるcAMP増加を介し、血管拡張や血小板凝集抑制をもたらす。"
+        },
+        {
+          "text": "ニカルジピン",
+          "correct": false,
+          "explanation": "L型Ca²⁺チャネルを遮断して血管平滑筋へのCa²⁺流入を抑える。"
+        },
+        {
+          "text": "オザグレル",
+          "correct": true,
+          "explanation": "TXA₂の合成を抑えて、血小板凝集や血管収縮を抑える。"
+        },
+        {
+          "text": "ファスジル",
+          "correct": true,
+          "explanation": "Rhoキナーゼを阻害し、ミオシン軽鎖の脱リン酸化を促す方向に働く。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l05-14-4",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.24–25 関連（補足知識を含む）",
+      "prompt": "ファスジルはミオシン軽鎖ホスファターゼに対する抑制を弱め、血管平滑筋を弛緩させる。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "Rhoキナーゼを阻害するとホスファターゼが働きやすくなる。",
+      "overview": "ミオシン軽鎖からリン酸が外れると、アクチンとの相互作用が弱まり収縮が低下する。"
+    },
+    {
+      "id": "phb-l05-14-5",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.24–25 関連（補足知識を含む）",
+      "prompt": "クラゾセンタンはエンドセリンの合成酵素を阻害することで血管攣縮を抑える。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "すでに産生されたエンドセリンがETₐ受容体に作用する過程を妨げる。",
+      "overview": "同じ血管収縮物質の経路でも、オザグレルはTXA₂が合成される段階を抑える。"
+    },
+    {
+      "id": "phb-l05-15-1",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.26–27 関連（補足知識を含む）",
+      "prompt": "講義の脳循環改善薬の表で、α₁受容体遮断とPAF産生抑制の両方が示された薬はどれか。",
+      "overview": "α₁受容体遮断は血管弛緩に、PAF産生抑制は血小板凝集の抑制に結び付く。この二つがニセルゴリンの識別点になる。",
+      "choices": [
+        {
+          "text": "チアプリド",
+          "correct": false,
+          "explanation": "ドパミンD₂受容体を遮断する脳神経賦活薬として扱われる。"
+        },
+        {
+          "text": "イフェンプロジル",
+          "correct": false,
+          "explanation": "アドレナリンα受容体遮断に加え、講義表ではミトコンドリア呼吸機能亢進が示される。"
+        },
+        {
+          "text": "ニセルゴリン",
+          "correct": true,
+          "explanation": "α₁受容体遮断に加え、講義表では血小板活性化因子（PAF）の産生抑制も示される。"
+        },
+        {
+          "text": "アマンタジン",
+          "correct": false,
+          "explanation": "ドパミン遊離促進や再取り込み抑制によってドパミン神経機能を高める。"
+        },
+        {
+          "text": "イブジラスト",
+          "correct": false,
+          "explanation": "ホスホジエステラーゼを阻害し、血管平滑筋の弛緩や血小板凝集抑制に関わる。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-15-2",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.26–27 関連（補足知識を含む）",
+      "prompt": "脳循環改善薬の中で、環状ヌクレオチドを分解する酵素の阻害が講義表の主な機序として挙げられた薬はどれか。",
+      "overview": "環状ヌクレオチドの分解酵素はホスホジエステラーゼである。表ではイブジラストが該当する。",
+      "choices": [
+        {
+          "text": "ニセルゴリン",
+          "correct": false,
+          "explanation": "α₁受容体遮断に加え、講義表では血小板活性化因子（PAF）の産生抑制も示される。"
+        },
+        {
+          "text": "アマンタジン",
+          "correct": false,
+          "explanation": "ドパミン遊離促進や再取り込み抑制によってドパミン神経機能を高める。"
+        },
+        {
+          "text": "チアプリド",
+          "correct": false,
+          "explanation": "ドパミンD₂受容体を遮断する脳神経賦活薬として扱われる。"
+        },
+        {
+          "text": "イブジラスト",
+          "correct": true,
+          "explanation": "ホスホジエステラーゼを阻害し、血管平滑筋の弛緩や血小板凝集抑制に関わる。"
+        },
+        {
+          "text": "イフェンプロジル",
+          "correct": false,
+          "explanation": "アドレナリンα受容体遮断に加え、講義表ではミトコンドリア呼吸機能亢進が示される。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-15-3",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.26–27 関連（補足知識を含む）",
+      "prompt": "講義でアドレナリンα受容体の遮断を介して脳血流を増やすとされた薬をすべて選べ。",
+      "overview": "血管収縮に関わるα受容体を遮断すれば、平滑筋は弛緩する。ニセルゴリンとイフェンプロジルに共通する経路である。",
+      "choices": [
+        {
+          "text": "イブジラスト",
+          "correct": false,
+          "explanation": "ホスホジエステラーゼを阻害し、血管平滑筋の弛緩や血小板凝集抑制に関わる。"
+        },
+        {
+          "text": "アマンタジン",
+          "correct": false,
+          "explanation": "ドパミン遊離促進や再取り込み抑制によってドパミン神経機能を高める。"
+        },
+        {
+          "text": "イフェンプロジル",
+          "correct": true,
+          "explanation": "アドレナリンα受容体遮断に加え、講義表ではミトコンドリア呼吸機能亢進が示される。"
+        },
+        {
+          "text": "チアプリド",
+          "correct": false,
+          "explanation": "ドパミンD₂受容体を遮断する脳神経賦活薬として扱われる。"
+        },
+        {
+          "text": "ニセルゴリン",
+          "correct": true,
+          "explanation": "α₁受容体遮断に加え、講義表では血小板活性化因子（PAF）の産生抑制も示される。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l05-15-4",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.26–27 関連（補足知識を含む）",
+      "prompt": "チアプリドはドパミン遊離を促し、アマンタジンはD₂受容体を遮断する。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "作用の対応が逆である。D₂遮断はチアプリド、ドパミン遊離促進はアマンタジンに対応する。",
+      "overview": "脳神経賦活薬という分類が同じでも、ドパミン神経に対する作用の向きは異なる。"
+    },
+    {
+      "id": "phb-l05-15-5",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.26–27 関連（補足知識を含む）",
+      "prompt": "講義表でシチコリンは、上行性網様体の賦活と意識水準の向上に関連づけられている。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "上行性網様体賦活系は大脳皮質の覚醒の維持に関わる。",
+      "overview": "血管拡張による血流増加と、神経活動を介した意識水準への作用を分けて考える。"
+    },
+    {
+      "id": "phb-l05-16-1",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.27–28 関連（補足知識を含む）",
+      "prompt": "虚血後の膜脂質の過酸化に対して、活性酸素種などを捕捉して細胞膜を保護するラジカルスカベンジャーはどれか。",
+      "overview": "虚血時には過剰なグルタミン酸遊離、Ca²⁺負荷、ミトコンドリア機能低下に続いて酸化ストレスが増す。エダラボンはこの下流でラジカルを消去する。",
+      "choices": [
+        {
+          "text": "エダラボン",
+          "correct": true,
+          "explanation": "フリーラジカル消去により、神経細胞や血管内皮細胞の酸化的傷害を抑える。"
+        },
+        {
+          "text": "アデノシン三リン酸二ナトリウム",
+          "correct": false,
+          "explanation": "ATPとしてエネルギー供給やリン酸基の供与に関わる。"
+        },
+        {
+          "text": "シチコリン",
+          "correct": false,
+          "explanation": "講義では上行性網様体の賦活や脳血流量の増大が示された。"
+        },
+        {
+          "text": "リルゾール",
+          "correct": false,
+          "explanation": "グルタミン酸遊離の抑制などを通じて、運動ニューロンに対する興奮毒性を軽減すると考えられる。"
+        },
+        {
+          "text": "アマンタジン",
+          "correct": false,
+          "explanation": "脳代謝改善薬の表ではドパミン神経機能の促進が示された。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-16-2",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.27–28 関連（補足知識を含む）",
+      "prompt": "筋萎縮性側索硬化症（ALS）の治療薬のうち、講義で電位依存性Na⁺チャネル遮断やグルタミン酸遊離抑制が作用機序として挙げられた薬はどれか。",
+      "overview": "過剰な興奮性伝達を弱めて運動ニューロンを保護するという説明がリルゾールに対応する。ALSの治療機序には未解明の点もある。",
+      "choices": [
+        {
+          "text": "リルゾール",
+          "correct": true,
+          "explanation": "グルタミン酸遊離の抑制などを通じて、運動ニューロンに対する興奮毒性を軽減すると考えられる。"
+        },
+        {
+          "text": "エダラボン",
+          "correct": false,
+          "explanation": "フリーラジカル消去により、神経細胞や血管内皮細胞の酸化的傷害を抑える。"
+        },
+        {
+          "text": "アマンタジン",
+          "correct": false,
+          "explanation": "脳代謝改善薬の表ではドパミン神経機能の促進が示された。"
+        },
+        {
+          "text": "アデノシン三リン酸二ナトリウム",
+          "correct": false,
+          "explanation": "ATPとしてエネルギー供給やリン酸基の供与に関わる。"
+        },
+        {
+          "text": "シチコリン",
+          "correct": false,
+          "explanation": "講義では上行性網様体の賦活や脳血流量の増大が示された。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l05-16-3",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.27–28 関連（補足知識を含む）",
+      "prompt": "第5回の脳保護薬の表で、ALSの病勢進展を抑える目的で使われる薬をすべて選べ。",
+      "overview": "ALSに対する薬を酸化ストレスと興奮毒性の二つの観点で整理する。前者にエダラボン、後者にリルゾールが対応する。",
+      "choices": [
+        {
+          "text": "シチコリン",
+          "correct": false,
+          "explanation": "講義では上行性網様体の賦活や脳血流量の増大が示された。"
+        },
+        {
+          "text": "アデノシン三リン酸二ナトリウム",
+          "correct": false,
+          "explanation": "ATPとしてエネルギー供給やリン酸基の供与に関わる。"
+        },
+        {
+          "text": "リルゾール",
+          "correct": true,
+          "explanation": "グルタミン酸遊離の抑制などを通じて、運動ニューロンに対する興奮毒性を軽減すると考えられる。"
+        },
+        {
+          "text": "アマンタジン",
+          "correct": false,
+          "explanation": "脳代謝改善薬の表ではドパミン神経機能の促進が示された。"
+        },
+        {
+          "text": "エダラボン",
+          "correct": true,
+          "explanation": "フリーラジカル消去により、神経細胞や血管内皮細胞の酸化的傷害を抑える。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l05-16-4",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.27–28 関連（補足知識を含む）",
+      "prompt": "脳虚血時にグルタミン酸が過剰に遊離すると、細胞内Ca²⁺の増加を介してミトコンドリア機能が低下しうる。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "過剰なCa²⁺負荷はミトコンドリアの機能を損ない、酸化ストレスを増大させる。",
+      "overview": "酸化ストレスで膜脂質が過酸化されると、神経細胞のほかグリア細胞や血管内皮細胞も傷害されうる。"
+    },
+    {
+      "id": "phb-l05-16-5",
+      "category": "薬理学B",
+      "subcategory": "脳血管疾患治療薬",
+      "source": "薬理学B 第5回 配布資料 p.27–28 関連（補足知識を含む）",
+      "prompt": "リルゾールは、脳梗塞急性期に国内で承認されているフリーラジカル消去薬である。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "該当する薬はエダラボンである。リルゾールはALSに用いる。",
+      "overview": "両者はALSという適応を共有するが、脳梗塞への適応まで共通するわけではない。"
     }
   ]
 }
