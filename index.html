@@ -21,6 +21,10 @@
 @media(prefers-reduced-motion:no-preference){.streak{animation:pop .34s ease-out}@keyframes pop{0%{transform:scale(.7)}55%{transform:scale(1.14)}100%{transform:scale(1)}}}
 .overview{margin:15px 0 20px;padding:14px 16px;border-left:4px solid #15816b;border-radius:4px 12px 12px 4px;background:#eff8f5;line-height:1.85;overflow-wrap:anywhere}
 .overview h3,.choice-title{font-size:16px;line-height:1.5;margin:0 0 7px}.overview h3{color:#096752}.overview p{margin:5px 0 0}.overview b{font-size:14px}
+.catalog{max-width:780px;margin:auto}.catalog h1{margin:0}.catalog input{margin:12px 0;font-size:16px}
+.entry{display:block;width:100%;text-align:left;line-height:1.65;margin:10px 0;padding:14px;font-size:15px;font-weight:500;white-space:pre-line}
+.entry small{display:block;margin-bottom:6px}.entry strong{float:right;color:#096752}.entry strong.pending,.pending{color:#865500}
+.dots .skipped{background:#fff0c9}.foot button{min-height:46px}#browse{width:100%;color:#096752;border-color:#90c9ba;font-size:16px;padding:11px;margin-top:14px}
 </style>
 <header><nav><div class="logo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#08755f"/><path d="M7 22V10l9 9 9-9v12" stroke="white" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="16" cy="9" r="2.4" fill="#99efc9"/></svg>Mint Quiz</div><div class="row audio"><button id="mute" aria-label="効果音" aria-pressed="true">🔊 効果音</button><input type="range" min="0" max="100" value="35" aria-label="効果音の音量" id="volume"></div></nav></header>
 <main><div id="notice" role="status"></div><div id="app">問題を読み込んでいます…</div></main>
@@ -111,39 +115,76 @@ function loadSubcategories(){
  select.disabled=!names.length;
  select.value=names.includes(sub)?sub:''
 }
+let direct=false,query='',returnY=0;
+function needsReview(q){
+ const value=historyMap.get(q.id);
+ return value===false||value===null
+}
 function pool(){
- return db.questions.filter(q=>inScope(q)&&(mode!=='review'||historyMap.get(q.id)===false))
+ return db.questions.filter(q=>inScope(q)&&(mode!=='review'||needsReview(q)))
+}
+function catalog(){
+ direct=false;
+ app.innerHTML=`<section class="panel catalog">
+ <div class="between"><h1>問題一覧</h1><button id="settingsBack">出題設定に戻る</button></div>
+ <p class="muted">${esc([cat||'全カテゴリ',sub,format==='mixed'?'':format==='tf'?'○×のみ':'5択のみ',mode==='review'?'復習のみ':''].filter(Boolean).join(' › '))}</p>
+ <input type="search" id="search" aria-label="問題文で検索" placeholder="問題文で検索">
+ <div class="between"><b id="found" aria-live="polite"></b><small>問題を選んで1問ずつ解けます</small></div>
+ <div id="entries"></div></section>`;
+ const items=pool();
+ function render(){
+  const normalize=t=>t.normalize('NFKC').toLowerCase();
+  const term=normalize(query.trim());
+  const matches=items.filter(q=>normalize(q.prompt).includes(term));
+  $('found').textContent=matches.length+'問';
+  $('entries').innerHTML=matches.map(q=>{
+   const last=historyMap.get(q.id);
+   const status=last===undefined?'未回答':last===null?'わからない':last?'正解':'不正解';
+   return `<button class="entry"><small><strong class="${needsReview(q)?'pending':''}">${status}</strong>${isTF(q)?'○×':'5択'}　${esc(q.subcategory||q.category)}</small>${esc(q.prompt)}</button>`
+  }).join('')||'<p>対象の問題がありません。検索語や出題設定を変更してください。</p>';
+  app.querySelectorAll('.entry').forEach((b,i)=>b.onclick=()=>{
+   returnY=window.scrollY;direct=true;list=[prepareQuestion(matches[i])];
+   pos=0;marks=[];pick=new Set();study();window.scrollTo(0,0)
+  });
+ }
+ $('settingsBack').onclick=setup;
+ $('search').value=query;
+ $('search').oninput=e=>{query=e.target.value;render()};
+ render();window.scrollTo(0,returnY)
 }
 function setup(){
+ direct=false;
  window.scrollTo(0,0);
  app.innerHTML=`<section class="panel setup">
  <h1>出題設定</h1>
- <p class="muted">選んだ範囲から重複なしで出題します。問題と5択の選択肢は毎回ランダムです。</p>
+ <p class="muted">選んだ範囲から、一覧で1問を選ぶか、ランダムに演習できます。</p>
  <form id="settings">
  <label for="cat">大カテゴリ</label>
  <select id="cat">${options(cat,db.categories.length>1)}</select>
  <label for="sub">小カテゴリ</label><select id="sub"></select>
  <label for="format">出題形式</label><select id="format"><option value="mixed">両方（5択・○×）</option><option value="five">5択のみ</option><option value="tf">○×のみ</option></select>
- <label class="row"><input type="checkbox" id="review" ${mode==='review'?'checked':''}>最後の回答が誤りの問題のみ <small id="reviewCount"></small></label>
+ <label class="row"><input type="checkbox" id="review" ${mode==='review'?'checked':''}>不正解・わからないのみ <small id="reviewCount"></small></label>
+ <button id="browse" type="button">問題一覧から1問選ぶ</button>
  <hr>
  <div class="between"><label for="count">出題数</label><small id="available"></small></div>
  <div class="row"><input id="count" type="number" inputmode="numeric" min="1" required step="1" aria-describedby="available">問
  <button type="button" id="all">全問</button></div>
- <button class="primary" id="begin">演習を始める</button>
+ <button class="primary" id="begin">ランダム演習を始める</button>
  </form></section>`;
  $('cat').value=cat;loadSubcategories();
  function refresh(){
   cat=$('cat').value;sub=$('sub').value;mode=$('review').checked?'review':'all';
   const n=pool().length;
-  $('reviewCount').textContent='（'+db.questions.filter(q=>inScope(q)&&historyMap.get(q.id)===false).length+'問）';
+  $('reviewCount').textContent='（'+db.questions.filter(q=>inScope(q)&&needsReview(q)).length+'問）';
   $('available').textContent=n?'1〜'+n+'問まで指定できます':'対象の問題がありません';
   $('count').max=n;$('count').value=n?Math.min(count,n):'';
-  for(const id of ['count','all','begin'])$(id).disabled=!n
+  for(const id of ['count','all','begin','browse'])$(id).disabled=!n
  }
  $('cat').onchange=()=>{cat=$('cat').value;sub='';loadSubcategories();refresh()};
  $('format').value=format;$('format').onchange=e=>{format=e.target.value;refresh()};
  $('sub').onchange=$('review').onchange=refresh;
  $('count').oninput=e=>{if(e.target.validity.valid)count=e.target.valueAsNumber};
+ $('browse').onclick=()=>{query='';returnY=0;catalog()};
  $('all').onclick=()=>{count=pool().length;$('count').value=count};
  $('settings').onsubmit=e=>{e.preventDefault();if(pool().length){count=$('count').valueAsNumber;start()}};
  refresh()
@@ -177,22 +218,24 @@ function start(){
 function study(){
 
  const q=list[pos],done=marks.length>pos,n=list.length,score=marks.filter(Boolean).length;
- const streak=marks.length-1-marks.lastIndexOf(false);
+ const skipped=marks.filter(v=>v===null).length;
+ const unknown=marks[pos]===null;
+ const streak=marks.length-1-Math.max(marks.lastIndexOf(false),marks.lastIndexOf(null));
  const tf=isTF(q);
  const answers=done?q.choices.flatMap((c,i)=>c.correct?[tf?c.text:'ABCDE'[i]]:[]):[];
  const multi=q && !tf && (q.selection!=='single'||/(?:すべて|全て)選/.test(q.prompt));
 
- app.innerHTML=`<div class="between"><h1 style="margin:0">問題演習</h1><button id="back">出題設定に戻る</button></div>
+ app.innerHTML=`<div class="between"><h1 style="margin:0">問題演習</h1><button id="back">${direct?'問題一覧に戻る':'出題設定に戻る'}</button></div>
  <div class="grid"><section class="panel">${q?`<div class="between"><b>第 ${pos+1} 問 <small> / ${n} 問</small></b><span class="tag">${esc([q.category,q.subcategory].filter(Boolean).join(' › '))}</span></div>
  ${tf?'<p class="muted">次の記述が正しければ○、誤っていれば×を選べ。</p>':''}<h2>${esc(q.prompt)}</h2>
- ${done?'<strong role="status" class="'+(marks[pos]?'right">正解です':'wrong">不正解です')+'　正解は '+ answers.join('・')+'</strong>':''}
+ ${done?'<strong role="status" class="'+(unknown?'pending">わからない（復習に追加）':marks[pos]?'right">正解です':'wrong">不正解です')+'　正解は '+ answers.join('・')+'</strong>':''}
  ${done&&streak>=2?`<span class="streak">🔥 ${streak}問連続正解</span>`:''}
  ${done&&!tf&&q.overview?`<div class="overview"><h3>問題の解説</h3><p>${esc(q.overview)}</p></div><h3 class="choice-title">選択肢ごとの解説</h3>`:''}
- ${tf?`<div class="binary">${q.choices.map((c,i)=>`<button type="button" class="choice ${done?(c.correct?'yes':pick.has(i)?'no':''):pick.has(i)?'chosen':''}" data-i="${i}" aria-pressed="${pick.has(i)}" ${done?'disabled':''}><span class="symbol">${c.text}</span><span>${i?'誤り':'正しい'}</span></button>`).join('')}</div>${done?`<div class="feedback overview"><h3>問題の解説</h3><b>あなたの回答　${q.choices[[...pick][0]].text}</b><p>${esc(q.explanation)}</p>${q.overview?`<p>${esc(q.overview)}</p>`:''}</div>`:''}`:q.choices.map((c,i)=>`<button class="choice ${done?(c.correct?'yes':pick.has(i)?'no':''):pick.has(i)?'chosen':''}" data-i="${i}" aria-pressed="${pick.has(i)}" ${done?'disabled':''}><span class="letter">${'ABCDE'[i]}</span><span>${esc(c.text)}${done?`<span class="explain"><b class="${c.correct?'right':'wrong'}">${c.correct?'選ぶべき項目':'選ばない項目'}${pick.has(i)?'（あなたの回答）':''}</b><br>${esc(c.explanation)}</span>`:''}</span></button>`).join('')}
- <div class="between foot"><small>${done?'解説':'もう一度押すと選択解除'}</small><button class="primary" id="answer" ${!done&&!pick.size?'disabled':''}>${done?(pos===n-1?'結果を見る':'次の問題へ'):'解答する'}</button></div>${done&&q.source?`<p class="muted">${esc(q.source)}</p>`:""}`:
- `<span class="tag">${esc([cat||'全カテゴリ',sub].filter(Boolean).join(' › '))}</span><h2>演習結果　${score} / ${n} 問正解</h2><div class="row"><button id="again">もう一度ランダムに解く</button>${score<n?'<button class="primary" id="retry">今回の誤答を復習</button>':''}</div>`}</section>
- <aside><div class="panel"><b>今回の進捗</b><div class="foot"><b class="num">${marks.length}</b> / ${n} 問</div><div class="bar"><div style="width:${n?100*marks.length/n:0}%"></div></div><div class="between"><span class="right">正解</span><b>${score} 問</b></div><div class="between"><span class="wrong">不正解</span><b>${marks.length-score} 問</b></div><hr><div class="dots">${list.map((_,i)=>'<span class="'+(i===pos?'now ':'')+(i<marks.length?marks[i]?'ok':'bad':'')+'">'+(i+1)+'</span>').join('')}</div><small>誤答の復習には、最後に間違えた問題が残ります。</small></div></aside></div>`;
- $('back').onclick=()=>{if(!q||!marks.length||done&&pos===n-1||confirm('今回の演習を終了して出題設定に戻りますか？'))setup()};
+ ${tf?`<div class="binary">${q.choices.map((c,i)=>`<button type="button" class="choice ${done?(c.correct?'yes':pick.has(i)?'no':''):pick.has(i)?'chosen':''}" data-i="${i}" aria-pressed="${pick.has(i)}" ${done?'disabled':''}><span class="symbol">${c.text}</span><span>${i?'誤り':'正しい'}</span></button>`).join('')}</div>${done?`<div class="feedback overview"><h3>問題の解説</h3><b>あなたの回答　${unknown?'わからない':q.choices[[...pick][0]].text}</b><p>${esc(q.explanation)}</p>${q.overview?`<p>${esc(q.overview)}</p>`:''}</div>`:''}`:q.choices.map((c,i)=>`<button class="choice ${done?(c.correct?'yes':pick.has(i)?'no':''):pick.has(i)?'chosen':''}" data-i="${i}" aria-pressed="${pick.has(i)}" ${done?'disabled':''}><span class="letter">${'ABCDE'[i]}</span><span>${esc(c.text)}${done?`<span class="explain"><b class="${c.correct?'right':'wrong'}">${c.correct?'選ぶべき項目':'選ばない項目'}${pick.has(i)?'（あなたの回答）':''}</b><br>${esc(c.explanation)}</span>`:''}</span></button>`).join('')}
+ <div class="between foot">${done?'<small>解説</small>':'<button id="unknown">わからない（解説）</button>'}<button class="primary" id="answer" ${!done&&!pick.size?'disabled':''}>${done?(direct?'問題一覧に戻る':pos===n-1?'結果を見る':'次の問題へ'):'解答する'}</button></div>${done&&q.source?`<p class="muted">${esc(q.source)}</p>`:""}`:
+ `<span class="tag">${esc([cat||'全カテゴリ',sub].filter(Boolean).join(' › '))}</span><h2>演習結果　${score} / ${n} 問正解</h2><div class="row"><button id="again">もう一度ランダムに解く</button>${score<n?'<button class="primary" id="retry">不正解・わからないを復習</button>':''}</div>`}</section>
+ <aside><div class="panel"><b>今回の進捗</b><div class="foot"><b class="num">${marks.length}</b> / ${n} 問</div><div class="bar"><div style="width:${n?100*marks.length/n:0}%"></div></div><div class="between"><span class="right">正解</span><b>${score} 問</b></div><div class="between"><span class="wrong">不正解</span><b>${marks.length-score-skipped} 問</b></div><div class="between"><span class="pending">わからない</span><b>${skipped} 問</b></div><hr><div class="dots">${list.map((_,i)=>'<span class="'+(i===pos?'now ':'')+(i<marks.length?marks[i]?'ok':marks[i]===null?'skipped':'bad':'')+'">'+(i+1)+'</span>').join('')}</div><small>不正解・わからないは、正解するまで復習に残ります。</small></div></aside></div>`;
+ $('back').onclick=()=>{if(direct)return catalog();if(!q||!marks.length||done&&pos===n-1||confirm('今回の演習を終了して出題設定に戻りますか？'))setup()};
  if(!q){
   $('again').onclick=start;
   if($('retry'))$('retry').onclick=()=>{list=list.filter((_,i)=>!marks[i]).map(prepareQuestion);pos=0;marks=[];pick=new Set();study();window.scrollTo(0,0)};
@@ -206,7 +249,22 @@ function study(){
   }
   study();
   app.querySelectorAll('.choice')[i].focus({preventScroll:true})});
- $('answer').onclick=()=>{if(done){pos++;pick=new Set();if(pos===n)playSound(score===n?'perfect':'finish')}else{const ok=q.choices.every((c,i)=>c.correct===pick.has(i));marks.push(ok);playSound(ok?'correct':'miss',ok?streak+1:0);historyMap.set(q.id,ok);save('history',[...historyMap])}study();window.scrollTo(0,0)}
+ function grade(value){
+  if(marks.length!==pos)return;
+  if(value===null)pick.clear();
+  marks.push(value);
+  playSound(value===null?'tap':value?'correct':'miss',value?streak+1:0);
+  historyMap.set(q.id,value);save('history',[...historyMap]);
+  study();window.scrollTo(0,0)
+ }
+ if(!done)$('unknown').onclick=()=>grade(null);
+ $('answer').onclick=()=>{
+  if(!done)return grade(q.choices.every((c,i)=>c.correct===pick.has(i)));
+  if(direct)return catalog();
+  pos++;pick=new Set();
+  if(pos===n)playSound(score===n?'perfect':'finish');
+  study();window.scrollTo(0,0)
+ }
 }
 async function remote(){let r=await fetch('questions.json',{cache:'no-cache'});if(!r.ok)throw Error('questions.json を取得できません。');return validate(await r.json())}
 async function init(){
