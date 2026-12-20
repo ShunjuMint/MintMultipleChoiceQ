@@ -16,14 +16,74 @@
 .binary{display:grid;grid-template-columns:1fr 1fr;gap:14px}.binary .choice{justify-content:center;align-items:center;gap:8px;padding:20px 4px;flex-direction:column;font-weight:600}
 .symbol{font:500 38px/1 system-ui}.feedback{background:#f4f8f6;border-radius:12px;padding:16px;margin:10px 0;line-height:1.85}
 #format{font-size:16px}
+#volume{width:clamp(64px,19vw,112px);height:32px;padding:0;margin:0;accent-color:#08755f;cursor:pointer}.audio{flex-wrap:nowrap;gap:5px}#mute{font-size:13px;padding:7px}
+.streak{display:inline-block;margin:5px 0 5px 8px;padding:3px 10px;color:#825009;background:#fff1c9;border-radius:12px;font-weight:700;font-size:14px}
+@media(prefers-reduced-motion:no-preference){.streak{animation:pop .34s ease-out}@keyframes pop{0%{transform:scale(.7)}55%{transform:scale(1.14)}100%{transform:scale(1)}}}
 </style>
-<header><nav><div class="logo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#08755f"/><path d="M7 22V10l9 9 9-9v12" stroke="white" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="16" cy="9" r="2.4" fill="#99efc9"/></svg>Mint Quiz</div><span class="muted">5択・○×問題演習</span></nav></header>
+<header><nav><div class="logo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#08755f"/><path d="M7 22V10l9 9 9-9v12" stroke="white" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="16" cy="9" r="2.4" fill="#99efc9"/></svg>Mint Quiz</div><div class="row audio"><button id="mute" aria-label="効果音" aria-pressed="true">🔊 効果音</button><input type="range" min="0" max="100" value="35" aria-label="効果音の音量" id="volume"></div></nav></header>
 <main><div id="notice" role="status"></div><div id="app">問題を読み込んでいます…</div></main>
 <script>
 'use strict';
 const $=id=>document.getElementById(id), app=$('app');
 const esc=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const key='mintquiz:'+location.pathname;
+const volume=$('volume'),mute=$('mute');
+let audioCtx,master,muted=false;
+try{
+ const v=JSON.parse(localStorage.getItem(key+'audio'));
+ if(v&&Number.isFinite(v.level)){volume.value=v.level;muted=!!v.muted}
+}catch{}
+function updateSound(){
+ const on=!muted&&+volume.value>0;
+ mute.setAttribute('aria-pressed',String(on));
+ mute.textContent=on?'🔊 効果音':'🔇 消音';
+ mute.title=on?'消音する':'効果音をオンにする';
+ if(master)master.gain.setTargetAtTime(on?+volume.value/100:0,audioCtx.currentTime,.008);
+ try{localStorage.setItem(key+'audio',JSON.stringify({level:+volume.value,muted}))}catch{}
+}
+function playSound(kind,run=0){
+ if(muted||!+volume.value)return;
+ try{
+  if(!audioCtx){
+   const Context=window.AudioContext||window.webkitAudioContext;
+   if(!Context)return;
+   audioCtx=new Context();master=audioCtx.createGain();
+   master.gain.value=+volume.value/100;master.connect(audioCtx.destination);
+  }
+  if(audioCtx.state!=='running')audioCtx.resume().catch(()=>{});
+  const now=audioCtx.currentTime+.008;
+  function tone(midi,offset,length,level,wave='sine'){
+   const osc=audioCtx.createOscillator(),env=audioCtx.createGain();
+   const at=now+offset;
+   osc.type=wave;osc.frequency.value=440*2**((midi-69)/12);
+   env.gain.setValueAtTime(0,at);env.gain.linearRampToValueAtTime(level,at+.006);
+   env.gain.exponentialRampToValueAtTime(.0001,at+length);
+   osc.connect(env);env.connect(master);osc.start(at);osc.stop(at+length+.01)
+  }
+  if(kind==='tap'){tone(76,0,.065,.11);return}
+  if(kind==='miss'){tone(55,0,.19,.23,'triangle');tone(50,.095,.25,.18,'triangle');return}
+  let notes,step=.077;
+  if(kind==='perfect'){notes=[72,76,79,84,83,86,91];step=.105}
+  else if(kind==='finish'){notes=[67,72,76,79];step=.095}
+  else if(run>0&&run%5===0)notes=[72,76,79,84,88];
+  else if(run>=3)notes=[72,76,79,84];
+  else notes=run===2?[72,76,81]:[72,79];
+  notes.forEach((m,i)=>{
+   const end=i===notes.length-1;
+   tone(m,i*step,end ? .47 : .235,.22);
+   tone(m+12,i*step,.12,.032)
+  });
+  if(kind==='perfect'||kind==='finish') [60,64,67].forEach(m=>tone(m,(notes.length-1)*step,.76,.115))
+ }catch{} // 音声が利用できない環境でも解答を続ける
+}
+mute.onclick=()=>{
+ if(!+volume.value){volume.value=35;muted=false}else muted=!muted;
+ updateSound();playSound('correct')
+};
+volume.oninput=()=>{muted=false;updateSound()};
+volume.onchange=()=>playSound('correct');
+updateSound();
+
 let db={categories:[],questions:[]},historyMap=new Map(),cat='',mode='all',list=[],marks=[],pos=0,pick=new Set();
 function validate(d){
  const str=s=>typeof s==='string'&&s.trim();
@@ -115,6 +175,7 @@ function start(){
 function study(){
 
  const q=list[pos],done=marks.length>pos,n=list.length,score=marks.filter(Boolean).length;
+ const streak=marks.length-1-marks.lastIndexOf(false);
  const tf=isTF(q);
  const answers=done?q.choices.flatMap((c,i)=>c.correct?[tf?c.text:'ABCDE'[i]]:[]):[];
  const multi=q && !tf && (q.selection!=='single'||/(?:すべて|全て)選/.test(q.prompt));
@@ -123,6 +184,7 @@ function study(){
  <div class="grid"><section class="panel">${q?`<div class="between"><b>第 ${pos+1} 問 <small> / ${n} 問</small></b><span class="tag">${esc([q.category,q.subcategory].filter(Boolean).join(' › '))}</span></div>
  ${tf?'<p class="muted">次の記述が正しければ○、誤っていれば×を選べ。</p>':''}<h2>${esc(q.prompt)}</h2>
  ${done?'<strong role="status" class="'+(marks[pos]?'right">正解です':'wrong">不正解です')+'　正解は '+ answers.join('・')+'</strong>':''}
+ ${done&&streak>=2?`<span class="streak">🔥 ${streak}問連続正解</span>`:''}
  ${tf?`<div class="binary">${q.choices.map((c,i)=>`<button type="button" class="choice ${done?(c.correct?'yes':pick.has(i)?'no':''):pick.has(i)?'chosen':''}" data-i="${i}" aria-pressed="${pick.has(i)}" ${done?'disabled':''}><span class="symbol">${c.text}</span><span>${i?'誤り':'正しい'}</span></button>`).join('')}</div>${done?`<div class="feedback"><b>あなたの回答　${q.choices[[...pick][0]].text}</b><br>${esc(q.explanation)}</div>`:''}`:q.choices.map((c,i)=>`<button class="choice ${done?(c.correct?'yes':pick.has(i)?'no':''):pick.has(i)?'chosen':''}" data-i="${i}" aria-pressed="${pick.has(i)}" ${done?'disabled':''}><span class="letter">${'ABCDE'[i]}</span><span>${esc(c.text)}${done?`<span class="explain"><b class="${c.correct?'right':'wrong'}">${c.correct?'選ぶべき項目':'選ばない項目'}${pick.has(i)?'（あなたの回答）':''}</b><br>${esc(c.explanation)}</span>`:''}</span></button>`).join('')}
  <div class="between foot"><small>${done?'解説':'もう一度押すと選択解除'}</small><button class="primary" id="answer" ${!done&&!pick.size?'disabled':''}>${done?(pos===n-1?'結果を見る':'次の問題へ'):'解答する'}</button></div>${done&&q.source?`<p class="muted">${esc(q.source)}</p>`:""}`:
  `<span class="tag">${esc([cat||'全カテゴリ',sub].filter(Boolean).join(' › '))}</span><h2>演習結果　${score} / ${n} 問正解</h2><div class="row"><button id="again">もう一度ランダムに解く</button>${score<n?'<button class="primary" id="retry">今回の誤答を復習</button>':''}</div>`}</section>
@@ -134,14 +196,14 @@ function study(){
   return
  }
  app.querySelectorAll('.choice').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;
-  if(pick.has(i))pick.delete(i);
+  playSound('tap');if(pick.has(i))pick.delete(i);
   else{
    if(!multi)pick.clear();
    pick.add(i)
   }
   study();
   app.querySelectorAll('.choice')[i].focus({preventScroll:true})});
- $('answer').onclick=()=>{if(done){pos++;pick=new Set()}else{const ok=q.choices.every((c,i)=>c.correct===pick.has(i));marks.push(ok);historyMap.set(q.id,ok);save('history',[...historyMap])}study();window.scrollTo(0,0)}
+ $('answer').onclick=()=>{if(done){pos++;pick=new Set();if(pos===n)playSound(score===n?'perfect':'finish')}else{const ok=q.choices.every((c,i)=>c.correct===pick.has(i));marks.push(ok);playSound(ok?'correct':'miss',ok?streak+1:0);historyMap.set(q.id,ok);save('history',[...historyMap])}study();window.scrollTo(0,0)}
 }
 async function remote(){let r=await fetch('questions.json',{cache:'no-cache'});if(!r.ok)throw Error('questions.json を取得できません。');return validate(await r.json())}
 async function init(){
@@ -151,4 +213,3 @@ async function init(){
 init()
 </script>
 </html>
-
