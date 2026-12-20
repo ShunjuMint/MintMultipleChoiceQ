@@ -14642,6 +14642,1826 @@
       "answer": false,
       "explanation": "該当する薬はエダラボンである。リルゾールはALSに用いる。",
       "overview": "両者はALSという適応を共有するが、脳梗塞への適応まで共通するわけではない。"
+    },
+    {
+      "id": "phb-l06-01-1",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.2–5 関連（補足知識を含む）",
+      "prompt": "高血圧の治療に使われた薬で、神経終末の小胞へのモノアミン取り込みを妨げ、うつ症状との関連が報告されたものはどれか。",
+      "overview": "小胞に貯蔵できないモノアミンは細胞質で分解されやすくなり、刺激時に放出できる量が減る。この作用をもつのがレセルピンである。",
+      "choices": [
+        {
+          "text": "レセルピン",
+          "correct": true,
+          "explanation": "小胞モノアミントランスポーターを阻害し、神経終末でのモノアミン貯蔵を減らす。"
+        },
+        {
+          "text": "ミルタザピン",
+          "correct": false,
+          "explanation": "シナプス前のα₂受容体を遮断し、モノアミンの放出を促す。"
+        },
+        {
+          "text": "ミルナシプラン",
+          "correct": false,
+          "explanation": "セロトニンとノルアドレナリンの再取り込みを阻害する。"
+        },
+        {
+          "text": "エスシタロプラム",
+          "correct": false,
+          "explanation": "主にセロトニンの再取り込みを選択的に阻害する。"
+        },
+        {
+          "text": "イプロニアジド",
+          "correct": false,
+          "explanation": "モノアミン酸化酵素（MAO）を阻害し、モノアミンの分解を抑える。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-01-2",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.2–5 関連（補足知識を含む）",
+      "prompt": "結核の治療中に気分の高揚が観察され、モノアミンの分解を抑える作用が抗うつ薬の開発につながった薬はどれか。",
+      "overview": "分解を担う酵素がMAOである。イプロニアジドによるMAO阻害は、モノアミンの枯渇を招くレセルピンと逆方向に働く。",
+      "choices": [
+        {
+          "text": "レセルピン",
+          "correct": false,
+          "explanation": "小胞モノアミントランスポーターを阻害し、神経終末でのモノアミン貯蔵を減らす。"
+        },
+        {
+          "text": "ミルナシプラン",
+          "correct": false,
+          "explanation": "セロトニンとノルアドレナリンの再取り込みを阻害する。"
+        },
+        {
+          "text": "イプロニアジド",
+          "correct": true,
+          "explanation": "モノアミン酸化酵素（MAO）を阻害し、モノアミンの分解を抑える。"
+        },
+        {
+          "text": "ミルタザピン",
+          "correct": false,
+          "explanation": "シナプス前のα₂受容体を遮断し、モノアミンの放出を促す。"
+        },
+        {
+          "text": "エスシタロプラム",
+          "correct": false,
+          "explanation": "主にセロトニンの再取り込みを選択的に阻害する。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-01-3",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.2–5 関連（補足知識を含む）",
+      "prompt": "シナプス間隙から神経終末へのセロトニンの再取り込みを直接阻害する薬をすべて選べ。",
+      "overview": "標的は神経終末の細胞膜にあるSERTである。SSRIに加え、ノルアドレナリンの再取り込みも阻害するSNRIが該当する。",
+      "choices": [
+        {
+          "text": "ミルナシプラン",
+          "correct": true,
+          "explanation": "セロトニンとノルアドレナリンの再取り込みを阻害する。"
+        },
+        {
+          "text": "イプロニアジド",
+          "correct": false,
+          "explanation": "モノアミン酸化酵素（MAO）を阻害し、モノアミンの分解を抑える。"
+        },
+        {
+          "text": "エスシタロプラム",
+          "correct": true,
+          "explanation": "主にセロトニンの再取り込みを選択的に阻害する。"
+        },
+        {
+          "text": "ミルタザピン",
+          "correct": false,
+          "explanation": "シナプス前のα₂受容体を遮断し、モノアミンの放出を促す。"
+        },
+        {
+          "text": "レセルピン",
+          "correct": false,
+          "explanation": "小胞モノアミントランスポーターを阻害し、神経終末でのモノアミン貯蔵を減らす。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l06-01-4",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.2–5 関連（補足知識を含む）",
+      "prompt": "セロトニンとノルアドレナリンは、いずれもモノアミンであり、カテコールアミンに分類される。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "カテコールアミンに該当するのはこのうちノルアドレナリンで、セロトニンはインドールアミンである。",
+      "overview": "モノアミンはより広い分類であり、ドパミンやアドレナリンも含む。"
+    },
+    {
+      "id": "phb-l06-01-5",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.2–5 関連（補足知識を含む）",
+      "prompt": "再取り込み阻害によってシナプス間隙のモノアミンが増える時期と、抑うつ症状の改善が明らかになる時期は一致しないことがある。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "再取り込みの阻害は早く生じても、十分な臨床効果が現れるまでには数週間かかることがある。",
+      "overview": "この時間差を説明する仮説に自己受容体の脱感作や神経可塑性の変化がある。"
+    },
+    {
+      "id": "phb-l06-02-1",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.5–7 関連（補足知識を含む）",
+      "prompt": "抗うつ薬の反復投与による神経可塑性の変化を考える。細胞内の情報伝達を受けて活性化され、脳由来神経栄養因子の遺伝子発現を促す転写因子はどれか。",
+      "overview": "遺伝子の発現を調節する段階がCREB、その結果として産生されるタンパク質がBDNFである。",
+      "choices": [
+        {
+          "text": "BDNF",
+          "correct": false,
+          "explanation": "脳由来神経栄養因子。分泌された後にTrkBに結合する。"
+        },
+        {
+          "text": "5-HT₁A自己受容体",
+          "correct": false,
+          "explanation": "縫線核のセロトニン神経の細胞体や樹状突起にあり、刺激されると発火を抑える。"
+        },
+        {
+          "text": "CREB",
+          "correct": true,
+          "explanation": "細胞内シグナルを受けて遺伝子の転写を調節する転写因子である。"
+        },
+        {
+          "text": "SERT",
+          "correct": false,
+          "explanation": "シナプス間隙からセロトニンを神経終末へ取り込む輸送体である。"
+        },
+        {
+          "text": "TrkB",
+          "correct": false,
+          "explanation": "BDNFを受け取る受容体型チロシンキナーゼである。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-02-2",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.5–7 関連（補足知識を含む）",
+      "prompt": "【　】内の誤りを正しい語句に置き換えよ。分泌された脳由来神経栄養因子は【NET】に結合し、神経突起の伸展や可塑性の変化を促す。",
+      "overview": "BDNFの受容体はTrkBである。NETはノルアドレナリンを回収する輸送体で、神経栄養因子を受け取る働きはない。",
+      "choices": [
+        {
+          "text": "5-HT₁A自己受容体",
+          "correct": false,
+          "explanation": "縫線核のセロトニン神経の細胞体や樹状突起にあり、刺激されると発火を抑える。"
+        },
+        {
+          "text": "CREB",
+          "correct": false,
+          "explanation": "細胞内シグナルを受けて遺伝子の転写を調節する転写因子である。"
+        },
+        {
+          "text": "SERT",
+          "correct": false,
+          "explanation": "シナプス間隙からセロトニンを神経終末へ取り込む輸送体である。"
+        },
+        {
+          "text": "BDNF",
+          "correct": false,
+          "explanation": "脳由来神経栄養因子。分泌された後にTrkBに結合する。"
+        },
+        {
+          "text": "TrkB",
+          "correct": true,
+          "explanation": "BDNFを受け取る受容体型チロシンキナーゼである。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-02-3",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.5–7 関連（補足知識を含む）",
+      "prompt": "次のうち、細胞外のリガンドを受け取って細胞内に信号を伝える膜受容体をすべて選べ。",
+      "overview": "5-HT₁AはGタンパク質共役型、TrkBは受容体型チロシンキナーゼである。SERTも膜タンパク質だが、役割は物質の輸送である。",
+      "choices": [
+        {
+          "text": "BDNF",
+          "correct": false,
+          "explanation": "脳由来神経栄養因子。分泌された後にTrkBに結合する。"
+        },
+        {
+          "text": "TrkB",
+          "correct": true,
+          "explanation": "BDNFを受け取る受容体型チロシンキナーゼである。"
+        },
+        {
+          "text": "5-HT₁A自己受容体",
+          "correct": true,
+          "explanation": "縫線核のセロトニン神経の細胞体や樹状突起にあり、刺激されると発火を抑える。"
+        },
+        {
+          "text": "CREB",
+          "correct": false,
+          "explanation": "細胞内シグナルを受けて遺伝子の転写を調節する転写因子である。"
+        },
+        {
+          "text": "SERT",
+          "correct": false,
+          "explanation": "シナプス間隙からセロトニンを神経終末へ取り込む輸送体である。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l06-02-4",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.5–7 関連（補足知識を含む）",
+      "prompt": "SSRI投与初期には、縫線核で増えたセロトニンが自己受容体を刺激し、セロトニン神経の発火を一時的に抑えうる。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "自分の伝達物質を検出して活動を弱める負のフィードバックである。",
+      "overview": "反復投与により自己受容体の感受性が下がれば、この抑制が弱まると考えられる。"
+    },
+    {
+      "id": "phb-l06-02-5",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.5–7 関連（補足知識を含む）",
+      "prompt": "セロトニン神経の抑制性自己受容体が脱感作すると、同じ濃度のセロトニンに対する発火抑制は強まる。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "脱感作すると同じ刺激への応答が小さくなるため、発火抑制は弱まる。",
+      "overview": "抑制を担う受容体の反応が低下すると、神経活動は回復しやすくなる。"
+    },
+    {
+      "id": "phb-l06-03-1",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.8–9 関連（補足知識を含む）",
+      "prompt": "アミトリプチリンの代謝によって生じ、第二級アミン構造をもち、単独でも抗うつ薬として用いられるものはどれか。",
+      "overview": "窒素上のメチル基が一つ外れると第三級アミンが第二級アミンになる。生成するノルトリプチリンにも薬理活性がある。",
+      "choices": [
+        {
+          "text": "クロミプラミン",
+          "correct": false,
+          "explanation": "イミプラミンに塩素原子が導入された三環系薬。セロトニン再取り込み阻害が強い。"
+        },
+        {
+          "text": "イミプラミン",
+          "correct": false,
+          "explanation": "第三級アミンの三環系薬。遺尿症にも用いる。活性代謝物にデシプラミンがある。"
+        },
+        {
+          "text": "マプロチリン",
+          "correct": false,
+          "explanation": "四環系に属し、主としてノルアドレナリン再取り込みを阻害する。"
+        },
+        {
+          "text": "アミトリプチリン",
+          "correct": false,
+          "explanation": "第三級アミンの三環系薬。神経障害性疼痛や夜尿症にも使われる。"
+        },
+        {
+          "text": "ノルトリプチリン",
+          "correct": true,
+          "explanation": "アミトリプチリンのN-脱メチル化で生じる第二級アミンで、自身も抗うつ作用をもつ。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-03-2",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.8–9 関連（補足知識を含む）",
+      "prompt": "イミプラミンの芳香環に塩素が導入された構造をもち、セロトニン再取り込み阻害が強い三環系抗うつ薬はどれか。",
+      "overview": "クロミプラミンはイミプラミンと基本骨格を共有する。塩素置換とセロトニン系への作用を対応させる。",
+      "choices": [
+        {
+          "text": "マプロチリン",
+          "correct": false,
+          "explanation": "四環系に属し、主としてノルアドレナリン再取り込みを阻害する。"
+        },
+        {
+          "text": "イミプラミン",
+          "correct": false,
+          "explanation": "第三級アミンの三環系薬。遺尿症にも用いる。活性代謝物にデシプラミンがある。"
+        },
+        {
+          "text": "ノルトリプチリン",
+          "correct": false,
+          "explanation": "アミトリプチリンのN-脱メチル化で生じる第二級アミンで、自身も抗うつ作用をもつ。"
+        },
+        {
+          "text": "クロミプラミン",
+          "correct": true,
+          "explanation": "イミプラミンに塩素原子が導入された三環系薬。セロトニン再取り込み阻害が強い。"
+        },
+        {
+          "text": "アミトリプチリン",
+          "correct": false,
+          "explanation": "第三級アミンの三環系薬。神経障害性疼痛や夜尿症にも使われる。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-03-3",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.8–9 関連（補足知識を含む）",
+      "prompt": "三環系抗うつ薬のうち、側鎖末端のアミンが第三級であるものをすべて選べ。",
+      "overview": "環の数とアミンの級数は別々に判定する。四環系のマプロチリンと、第二級アミンのノルトリプチリンを除く。",
+      "choices": [
+        {
+          "text": "マプロチリン",
+          "correct": false,
+          "explanation": "四環系に属し、主としてノルアドレナリン再取り込みを阻害する。"
+        },
+        {
+          "text": "アミトリプチリン",
+          "correct": true,
+          "explanation": "第三級アミンの三環系薬。神経障害性疼痛や夜尿症にも使われる。"
+        },
+        {
+          "text": "クロミプラミン",
+          "correct": true,
+          "explanation": "イミプラミンに塩素原子が導入された三環系薬。セロトニン再取り込み阻害が強い。"
+        },
+        {
+          "text": "ノルトリプチリン",
+          "correct": false,
+          "explanation": "アミトリプチリンのN-脱メチル化で生じる第二級アミンで、自身も抗うつ作用をもつ。"
+        },
+        {
+          "text": "イミプラミン",
+          "correct": true,
+          "explanation": "第三級アミンの三環系薬。遺尿症にも用いる。活性代謝物にデシプラミンがある。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l06-03-4",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.8–9 関連（補足知識を含む）",
+      "prompt": "ノルトリプチリンはアミトリプチリンの不活性代謝物であり、モノアミン再取り込みを阻害しない。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "ノルトリプチリンにも再取り込み阻害作用がある。",
+      "overview": "親薬物と代謝物がどちらも活性をもつため、代謝された時点で作用が完全に消えるとは限らない。"
+    },
+    {
+      "id": "phb-l06-03-5",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.8–9 関連（補足知識を含む）",
+      "prompt": "アミトリプチリンは、脳幹から脊髄へ向かう下行性疼痛抑制系の働きを強め、神経障害性疼痛を軽減しうる。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "ノルアドレナリンやセロトニンの再取り込み阻害が痛覚の調節に関わる。",
+      "overview": "SNRIのデュロキセチンにも、下行性疼痛抑制を介した鎮痛作用がある。"
+    },
+    {
+      "id": "phb-l06-04-1",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.8・14 関連（補足知識を含む）",
+      "prompt": "三環系抗うつ薬の服用中に口渇、便秘、排尿困難が同時に現れた。これらを一つの遮断作用で説明できる標的はどれか。",
+      "overview": "唾液腺、消化管、膀胱では副交感神経の作用が重要になる。M₃遮断で分泌や平滑筋の収縮が弱まると三つの症状を説明できる。",
+      "choices": [
+        {
+          "text": "セロトニントランスポーター（SERT）",
+          "correct": false,
+          "explanation": "阻害するとセロトニンがシナプス間隙に長く残る。"
+        },
+        {
+          "text": "ヒスタミンH₁受容体",
+          "correct": false,
+          "explanation": "中枢での遮断は眠気や体重増加に関わる。"
+        },
+        {
+          "text": "アドレナリンα₁受容体",
+          "correct": false,
+          "explanation": "遮断すると血管収縮が弱まり、立ち上がったときに血圧を保ちにくい。"
+        },
+        {
+          "text": "ムスカリンM₃受容体",
+          "correct": true,
+          "explanation": "遮断すると唾液分泌や消化管運動、膀胱排尿筋の収縮が低下する。"
+        },
+        {
+          "text": "ノルアドレナリントランスポーター（NET）",
+          "correct": false,
+          "explanation": "阻害するとノルアドレナリンの神経終末への回収が減る。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-04-2",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.8・14 関連（補足知識を含む）",
+      "prompt": "三環系抗うつ薬を服用した人が起立時にふらつき、血圧低下を認めた。末梢血管の収縮を妨げる受容体遮断の標的はどれか。",
+      "overview": "起立時には交感神経による血管収縮が血圧を支える。血管平滑筋のα₁受容体が遮断されると、その代償が弱まる。",
+      "choices": [
+        {
+          "text": "ノルアドレナリントランスポーター（NET）",
+          "correct": false,
+          "explanation": "阻害するとノルアドレナリンの神経終末への回収が減る。"
+        },
+        {
+          "text": "ムスカリンM₃受容体",
+          "correct": false,
+          "explanation": "遮断すると唾液分泌や消化管運動、膀胱排尿筋の収縮が低下する。"
+        },
+        {
+          "text": "アドレナリンα₁受容体",
+          "correct": true,
+          "explanation": "遮断すると血管収縮が弱まり、立ち上がったときに血圧を保ちにくい。"
+        },
+        {
+          "text": "ヒスタミンH₁受容体",
+          "correct": false,
+          "explanation": "中枢での遮断は眠気や体重増加に関わる。"
+        },
+        {
+          "text": "セロトニントランスポーター（SERT）",
+          "correct": false,
+          "explanation": "阻害するとセロトニンがシナプス間隙に長く残る。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-04-3",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.8・14 関連（補足知識を含む）",
+      "prompt": "イミプラミンやアミトリプチリンで、モノアミンの再取り込みを直接抑える標的をすべて選べ。",
+      "overview": "セロトニンとノルアドレナリンの回収を担うのはSERTとNETである。受容体遮断に由来する副作用とは作用点を分けて考える。",
+      "choices": [
+        {
+          "text": "ムスカリンM₃受容体",
+          "correct": false,
+          "explanation": "遮断すると唾液分泌や消化管運動、膀胱排尿筋の収縮が低下する。"
+        },
+        {
+          "text": "セロトニントランスポーター（SERT）",
+          "correct": true,
+          "explanation": "阻害するとセロトニンがシナプス間隙に長く残る。"
+        },
+        {
+          "text": "ヒスタミンH₁受容体",
+          "correct": false,
+          "explanation": "中枢での遮断は眠気や体重増加に関わる。"
+        },
+        {
+          "text": "ノルアドレナリントランスポーター（NET）",
+          "correct": true,
+          "explanation": "阻害するとノルアドレナリンの神経終末への回収が減る。"
+        },
+        {
+          "text": "アドレナリンα₁受容体",
+          "correct": false,
+          "explanation": "遮断すると血管収縮が弱まり、立ち上がったときに血圧を保ちにくい。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l06-04-4",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.8・14 関連（補足知識を含む）",
+      "prompt": "三環系抗うつ薬の投与でみられる眠気には、中枢のヒスタミンH₁受容体遮断が関与する。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "ヒスタミンによる覚醒維持が弱まると眠気が生じやすくなる。",
+      "overview": "同じ遮断作用はミアンセリンやミルタザピンの眠気にも関係する。"
+    },
+    {
+      "id": "phb-l06-04-5",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.8・14 関連（補足知識を含む）",
+      "prompt": "三環系抗うつ薬による口渇と起立性低血圧は、いずれも末梢のα₁受容体遮断だけで説明できる。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "口渇には主にムスカリン受容体遮断、起立性低血圧にはα₁受容体遮断が関わる。",
+      "overview": "副作用が現れる臓器を唾液腺と血管に分けると、受容体を推定しやすい。"
+    },
+    {
+      "id": "phb-l06-05-1",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.10 関連（補足知識を含む）",
+      "prompt": "四環系抗うつ薬のうち、ノルアドレナリンの放出を調節する自己受容体の遮断よりも、NETの阻害を主な機序とするのはどれか。",
+      "overview": "四環系に絞ったうえで、放出を増やす薬と回収を減らす薬を分ける。マプロチリンは後者に該当する。",
+      "choices": [
+        {
+          "text": "アモキサピン",
+          "correct": false,
+          "explanation": "三環系薬で、主にノルアドレナリンの再取り込みを阻害する。"
+        },
+        {
+          "text": "ミアンセリン",
+          "correct": false,
+          "explanation": "四環系薬。シナプス前α₂受容体の遮断に加え、H₁遮断による眠気が特徴となる。"
+        },
+        {
+          "text": "セチプチリン",
+          "correct": false,
+          "explanation": "四環系薬で、シナプス前α₂受容体を遮断してノルアドレナリンの放出を促す。"
+        },
+        {
+          "text": "マプロチリン",
+          "correct": true,
+          "explanation": "四環系薬で、NET阻害によってノルアドレナリンの回収を抑える。"
+        },
+        {
+          "text": "トラゾドン",
+          "correct": false,
+          "explanation": "トリアゾロピリジン系で、セロトニン再取り込み阻害と5-HT₂受容体遮断を併せもつ。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-05-2",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.10 関連（補足知識を含む）",
+      "prompt": "セロトニンの再取り込みを阻害するとともに5-HT₂A受容体を遮断し、鎮静作用も示すトリアゾロピリジン系薬はどれか。",
+      "overview": "輸送体阻害と受容体遮断を併せもつのがトラゾドンである。α₁やH₁受容体への作用も鎮静に関わる。",
+      "choices": [
+        {
+          "text": "ミアンセリン",
+          "correct": false,
+          "explanation": "四環系薬。シナプス前α₂受容体の遮断に加え、H₁遮断による眠気が特徴となる。"
+        },
+        {
+          "text": "マプロチリン",
+          "correct": false,
+          "explanation": "四環系薬で、NET阻害によってノルアドレナリンの回収を抑える。"
+        },
+        {
+          "text": "トラゾドン",
+          "correct": true,
+          "explanation": "トリアゾロピリジン系で、セロトニン再取り込み阻害と5-HT₂受容体遮断を併せもつ。"
+        },
+        {
+          "text": "セチプチリン",
+          "correct": false,
+          "explanation": "四環系薬で、シナプス前α₂受容体を遮断してノルアドレナリンの放出を促す。"
+        },
+        {
+          "text": "アモキサピン",
+          "correct": false,
+          "explanation": "三環系薬で、主にノルアドレナリンの再取り込みを阻害する。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-05-3",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.10 関連（補足知識を含む）",
+      "prompt": "四環系薬のうち、再取り込み阻害作用は弱く、主にシナプス前α₂受容体を遮断してノルアドレナリンの放出を増やすものをすべて選べ。",
+      "overview": "α₂自己受容体は伝達物質の放出を抑えている。ミアンセリンとセチプチリンがこの受容体を遮断すると放出が増える。",
+      "choices": [
+        {
+          "text": "ミアンセリン",
+          "correct": true,
+          "explanation": "四環系薬。シナプス前α₂受容体の遮断に加え、H₁遮断による眠気が特徴となる。"
+        },
+        {
+          "text": "マプロチリン",
+          "correct": false,
+          "explanation": "四環系薬で、NET阻害によってノルアドレナリンの回収を抑える。"
+        },
+        {
+          "text": "アモキサピン",
+          "correct": false,
+          "explanation": "三環系薬で、主にノルアドレナリンの再取り込みを阻害する。"
+        },
+        {
+          "text": "トラゾドン",
+          "correct": false,
+          "explanation": "トリアゾロピリジン系で、セロトニン再取り込み阻害と5-HT₂受容体遮断を併せもつ。"
+        },
+        {
+          "text": "セチプチリン",
+          "correct": true,
+          "explanation": "四環系薬で、シナプス前α₂受容体を遮断してノルアドレナリンの放出を促す。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l06-05-4",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.10 関連（補足知識を含む）",
+      "prompt": "ミアンセリンが強い眠気をもたらすのは、H₁受容体を刺激して覚醒を抑制するためである。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "作用の向きが逆で、H₁受容体を遮断する。",
+      "overview": "放出促進に関わるα₂受容体と、眠気に関わるH₁受容体を区別する。"
+    },
+    {
+      "id": "phb-l06-05-5",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.10 関連（補足知識を含む）",
+      "prompt": "トラゾドンはセロトニンの再取り込みを妨げる一方、特定のセロトニン受容体では拮抗作用を示す。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "SERTを阻害し、5-HT₂A受容体などを遮断する。",
+      "overview": "伝達物質の濃度が上がっても、すべての受容体で信号が強まるとは限らない。"
+    },
+    {
+      "id": "phb-l06-06-1",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.11・14 関連（補足知識を含む）",
+      "prompt": "シタロプラムの鏡像異性体のうち、S体を単独で医薬品としたSSRIはどれか。",
+      "overview": "エスシタロプラムの「エス」は立体配置に対応する。セロトニンの再取り込みを選択的に抑える。",
+      "choices": [
+        {
+          "text": "セルトラリン",
+          "correct": false,
+          "explanation": "セロトニン再取り込みを選択的に阻害するSSRIである。"
+        },
+        {
+          "text": "パロキセチン",
+          "correct": false,
+          "explanation": "SSRIの一つで、セロトニンの再取り込みを強く阻害する。"
+        },
+        {
+          "text": "フルボキサミン",
+          "correct": false,
+          "explanation": "SSRIの一つ。セロトニントランスポーターを主な標的とする。"
+        },
+        {
+          "text": "エスシタロプラム",
+          "correct": true,
+          "explanation": "シタロプラムのS体。セロトニン再取り込み阻害の選択性が高い。"
+        },
+        {
+          "text": "ミルナシプラン",
+          "correct": false,
+          "explanation": "SERTとNETをともに阻害するSNRIである。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-06-2",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.11・14 関連（補足知識を含む）",
+      "prompt": "次の薬のうち、セロトニンとノルアドレナリンの両方の再取り込み阻害を主作用とする薬はどれか。",
+      "overview": "二つの輸送体を標的とするSNRIを探す。ミルナシプランではノルアドレナリン系への作用も主要な機序となる。",
+      "choices": [
+        {
+          "text": "エスシタロプラム",
+          "correct": false,
+          "explanation": "シタロプラムのS体。セロトニン再取り込み阻害の選択性が高い。"
+        },
+        {
+          "text": "フルボキサミン",
+          "correct": false,
+          "explanation": "SSRIの一つ。セロトニントランスポーターを主な標的とする。"
+        },
+        {
+          "text": "パロキセチン",
+          "correct": false,
+          "explanation": "SSRIの一つで、セロトニンの再取り込みを強く阻害する。"
+        },
+        {
+          "text": "ミルナシプラン",
+          "correct": true,
+          "explanation": "SERTとNETをともに阻害するSNRIである。"
+        },
+        {
+          "text": "セルトラリン",
+          "correct": false,
+          "explanation": "セロトニン再取り込みを選択的に阻害するSSRIである。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-06-3",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.11・14 関連（補足知識を含む）",
+      "prompt": "選択的セロトニン再取り込み阻害薬（SSRI）に分類される薬をすべて選べ。",
+      "overview": "SERTを阻害する薬は複数の群にまたがる。選択性に着目し、NET阻害も主要な薬理作用とするミルナシプランを除く。",
+      "choices": [
+        {
+          "text": "フルボキサミン",
+          "correct": true,
+          "explanation": "SSRIの一つ。セロトニントランスポーターを主な標的とする。"
+        },
+        {
+          "text": "エスシタロプラム",
+          "correct": true,
+          "explanation": "シタロプラムのS体。セロトニン再取り込み阻害の選択性が高い。"
+        },
+        {
+          "text": "セルトラリン",
+          "correct": true,
+          "explanation": "セロトニン再取り込みを選択的に阻害するSSRIである。"
+        },
+        {
+          "text": "パロキセチン",
+          "correct": true,
+          "explanation": "SSRIの一つで、セロトニンの再取り込みを強く阻害する。"
+        },
+        {
+          "text": "ミルナシプラン",
+          "correct": false,
+          "explanation": "SERTとNETをともに阻害するSNRIである。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l06-06-4",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.11・14 関連（補足知識を含む）",
+      "prompt": "SSRIでは、三環系抗うつ薬に比べて抗コリン性の副作用が少なくても、悪心や下痢が生じることがある。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "セロトニン系の作用増強による消化器症状は、ムスカリン受容体遮断とは別の経路で起こる。",
+      "overview": "悪心・嘔吐には5-HT₃受容体への刺激が関わる。"
+    },
+    {
+      "id": "phb-l06-06-5",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.11・14 関連（補足知識を含む）",
+      "prompt": "SSRIがセロトニンの再取り込みを選択的に阻害することから、性機能障害は起こらないと推論できる。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "セロトニン系への作用によって性機能障害が生じることがある。",
+      "overview": "輸送体への選択性が高くても、増えたセロトニンは複数の受容体に作用する。"
+    },
+    {
+      "id": "phb-l06-07-1",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.9・11–12 関連（補足知識を含む）",
+      "prompt": "うつ病に加えて、糖尿病性神経障害に伴う疼痛にも国内で適応があるSNRIはどれか。",
+      "overview": "痛みに使う薬には三環系薬も含まれる。SNRIという条件と糖尿病性神経障害という適応の両方を満たすのはデュロキセチンである。",
+      "choices": [
+        {
+          "text": "アミトリプチリン",
+          "correct": false,
+          "explanation": "再取り込み阻害作用をもつ三環系薬。神経障害性疼痛にも用いる。"
+        },
+        {
+          "text": "ベンラファキシン",
+          "correct": false,
+          "explanation": "SNRI。低用量ではSERT阻害が優位で、用量が増すとNET阻害も目立つ。"
+        },
+        {
+          "text": "ミルナシプラン",
+          "correct": false,
+          "explanation": "SNRIであり、セロトニン系とノルアドレナリン系の両方に作用する。"
+        },
+        {
+          "text": "デュロキセチン",
+          "correct": true,
+          "explanation": "SNRI。糖尿病性神経障害に伴う疼痛にも国内適応がある。"
+        },
+        {
+          "text": "セルトラリン",
+          "correct": false,
+          "explanation": "SSRI。主にセロトニンの再取り込みを阻害する。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-07-2",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.9・11–12 関連（補足知識を含む）",
+      "prompt": "SNRIに分類されるが、低用量では主にセロトニンの再取り込みを阻害し、増量に伴ってノルアドレナリン再取り込み阻害の寄与が大きくなる薬はどれか。",
+      "overview": "ベンラファキシンでは用量によって二つの輸送体に対する作用の比重が変化する。低用量時の作用だけでは分類を判断できない。",
+      "choices": [
+        {
+          "text": "ベンラファキシン",
+          "correct": true,
+          "explanation": "SNRI。低用量ではSERT阻害が優位で、用量が増すとNET阻害も目立つ。"
+        },
+        {
+          "text": "ミルナシプラン",
+          "correct": false,
+          "explanation": "SNRIであり、セロトニン系とノルアドレナリン系の両方に作用する。"
+        },
+        {
+          "text": "デュロキセチン",
+          "correct": false,
+          "explanation": "SNRI。糖尿病性神経障害に伴う疼痛にも国内適応がある。"
+        },
+        {
+          "text": "アミトリプチリン",
+          "correct": false,
+          "explanation": "再取り込み阻害作用をもつ三環系薬。神経障害性疼痛にも用いる。"
+        },
+        {
+          "text": "セルトラリン",
+          "correct": false,
+          "explanation": "SSRI。主にセロトニンの再取り込みを阻害する。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-07-3",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.9・11–12 関連（補足知識を含む）",
+      "prompt": "SNRIに分類される薬をすべて選べ。",
+      "overview": "ミルナシプラン、デュロキセチン、ベンラファキシンはSNRIに分類される。三環系薬にも同じ輸送体を阻害するものがあるため、薬物群と作用点の両方を見る。",
+      "choices": [
+        {
+          "text": "アミトリプチリン",
+          "correct": false,
+          "explanation": "再取り込み阻害作用をもつ三環系薬。神経障害性疼痛にも用いる。"
+        },
+        {
+          "text": "ベンラファキシン",
+          "correct": true,
+          "explanation": "SNRI。低用量ではSERT阻害が優位で、用量が増すとNET阻害も目立つ。"
+        },
+        {
+          "text": "デュロキセチン",
+          "correct": true,
+          "explanation": "SNRI。糖尿病性神経障害に伴う疼痛にも国内適応がある。"
+        },
+        {
+          "text": "セルトラリン",
+          "correct": false,
+          "explanation": "SSRI。主にセロトニンの再取り込みを阻害する。"
+        },
+        {
+          "text": "ミルナシプラン",
+          "correct": true,
+          "explanation": "SNRIであり、セロトニン系とノルアドレナリン系の両方に作用する。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l06-07-4",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.9・11–12 関連（補足知識を含む）",
+      "prompt": "デュロキセチンはプレガバリンと同じくCa²⁺チャネルのα₂δサブユニットへの結合を主な鎮痛機序とする。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "デュロキセチンはモノアミン再取り込み阻害を介して下行性疼痛抑制を強める。",
+      "overview": "二つの薬は神経障害性疼痛に関わるが、輸送体とチャネルの補助サブユニットという異なる標的をもつ。"
+    },
+    {
+      "id": "phb-l06-07-5",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.9・11–12 関連（補足知識を含む）",
+      "prompt": "SNRIで血圧が上昇する場合には、ノルアドレナリンの再取り込み阻害が関与しうる。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "ノルアドレナリンの作用増強が心臓や血管に影響するためである。",
+      "overview": "三環系薬によるα₁遮断に伴う起立性低血圧とは、作用する方向が異なる。"
+    },
+    {
+      "id": "phb-l06-08-1",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.13–14 関連（補足知識を含む）",
+      "prompt": "ミルタザピンは、ノルアドレナリン神経終末の自己受容体と、セロトニン神経終末のヘテロ受容体を遮断する。両者に共通する受容体の型はどれか。",
+      "overview": "同じα₂受容体でも、自分の神経が放出する物質を感知すれば自己受容体、別の神経の伝達物質を感知すればヘテロ受容体と呼ぶ。",
+      "choices": [
+        {
+          "text": "5-HT₃受容体",
+          "correct": false,
+          "explanation": "嘔吐に関わる陽イオンチャネル内蔵型受容体で、ミルタザピンはこれを遮断する。"
+        },
+        {
+          "text": "5-HT₂A受容体",
+          "correct": false,
+          "explanation": "ミルタザピンが遮断するセロトニン受容体。性機能に関係する経路の一つである。"
+        },
+        {
+          "text": "H₁受容体",
+          "correct": false,
+          "explanation": "ヒスタミン受容体の一つ。ミルタザピンによる遮断は眠気に関わる。"
+        },
+        {
+          "text": "5-HT₁A受容体",
+          "correct": false,
+          "explanation": "ミルタザピンによって放出が増えたセロトニンが作用し、この受容体を介する伝達が強まる。"
+        },
+        {
+          "text": "α₂受容体",
+          "correct": true,
+          "explanation": "神経終末で伝達物質の放出に抑制をかける。ミルタザピンはこれを遮断する。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-08-2",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.13–14 関連（補足知識を含む）",
+      "prompt": "ミルタザピンが遮断するセロトニン受容体のうち、イオンチャネルを内蔵し、悪心・嘔吐に関わるものはどれか。",
+      "overview": "5-HT₃は他のセロトニン受容体と異なりイオンチャネル型である。遮断すると嘔吐につながる信号が弱まる。",
+      "choices": [
+        {
+          "text": "5-HT₃受容体",
+          "correct": true,
+          "explanation": "嘔吐に関わる陽イオンチャネル内蔵型受容体で、ミルタザピンはこれを遮断する。"
+        },
+        {
+          "text": "H₁受容体",
+          "correct": false,
+          "explanation": "ヒスタミン受容体の一つ。ミルタザピンによる遮断は眠気に関わる。"
+        },
+        {
+          "text": "α₂受容体",
+          "correct": false,
+          "explanation": "神経終末で伝達物質の放出に抑制をかける。ミルタザピンはこれを遮断する。"
+        },
+        {
+          "text": "5-HT₂A受容体",
+          "correct": false,
+          "explanation": "ミルタザピンが遮断するセロトニン受容体。性機能に関係する経路の一つである。"
+        },
+        {
+          "text": "5-HT₁A受容体",
+          "correct": false,
+          "explanation": "ミルタザピンによって放出が増えたセロトニンが作用し、この受容体を介する伝達が強まる。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-08-3",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.13–14 関連（補足知識を含む）",
+      "prompt": "ミルタザピンが直接拮抗作用を示す受容体をすべて選べ。",
+      "overview": "α₂、5-HT₂A、5-HT₃、H₁は遮断の対象である。一方、5-HT₁Aを介する伝達は放出されたセロトニンによって間接的に強まる。",
+      "choices": [
+        {
+          "text": "5-HT₃受容体",
+          "correct": true,
+          "explanation": "嘔吐に関わる陽イオンチャネル内蔵型受容体で、ミルタザピンはこれを遮断する。"
+        },
+        {
+          "text": "H₁受容体",
+          "correct": true,
+          "explanation": "ヒスタミン受容体の一つ。ミルタザピンによる遮断は眠気に関わる。"
+        },
+        {
+          "text": "5-HT₁A受容体",
+          "correct": false,
+          "explanation": "ミルタザピンによって放出が増えたセロトニンが作用し、この受容体を介する伝達が強まる。"
+        },
+        {
+          "text": "α₂受容体",
+          "correct": true,
+          "explanation": "神経終末で伝達物質の放出に抑制をかける。ミルタザピンはこれを遮断する。"
+        },
+        {
+          "text": "5-HT₂A受容体",
+          "correct": true,
+          "explanation": "ミルタザピンが遮断するセロトニン受容体。性機能に関係する経路の一つである。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l06-08-4",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.13–14 関連（補足知識を含む）",
+      "prompt": "ミルタザピンは、SERTとNETの直接阻害を主な機序とせずに、セロトニンとノルアドレナリンの放出を増やす。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "シナプス前α₂受容体を遮断し、伝達物質の放出にかかっていた抑制を解除する。",
+      "overview": "同じ二つの伝達物質に関わるSNRIと比較するときは、放出と再取り込みを区別する。"
+    },
+    {
+      "id": "phb-l06-08-5",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.13–14 関連（補足知識を含む）",
+      "prompt": "ミルタザピンの服用後にみられる眠気は、ヒスタミンH₁受容体を直接刺激した結果である。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "ミルタザピンはH₁受容体を遮断する。",
+      "overview": "覚醒を支えるヒスタミンの信号が弱まるため、鎮静が生じる。食欲増進や体重増加にも注意する。"
+    },
+    {
+      "id": "phb-l06-09-1",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.13–14 関連（補足知識を含む）",
+      "prompt": "ボルチオキセチンの結合標的のうち、部分作動薬として作用する受容体はどれか。",
+      "overview": "5-HT₁の後の文字を区別する。Aには作動、Bには部分作動、Dには拮抗という対応になる。",
+      "choices": [
+        {
+          "text": "5-HT₁D受容体",
+          "correct": false,
+          "explanation": "ボルチオキセチンはこの受容体に拮抗する。5-HT₁Bとは作用が異なる。"
+        },
+        {
+          "text": "5-HT₇受容体",
+          "correct": false,
+          "explanation": "ボルチオキセチンが拮抗するGs共役型受容体である。"
+        },
+        {
+          "text": "5-HT₁B受容体",
+          "correct": true,
+          "explanation": "ボルチオキセチンが部分作動性を示す標的である。"
+        },
+        {
+          "text": "5-HT₃受容体",
+          "correct": false,
+          "explanation": "ボルチオキセチンが遮断するイオンチャネル型受容体である。"
+        },
+        {
+          "text": "5-HT₁A受容体",
+          "correct": false,
+          "explanation": "ボルチオキセチンは作動薬として働く。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-09-2",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.13–14 関連（補足知識を含む）",
+      "prompt": "ボルチオキセチンが直接作動薬として働き、ミルタザピンでは放出されたセロトニンを介して間接的に伝達が強まる受容体はどれか。",
+      "overview": "5-HT₁Aを介する伝達が強くなる経路を比べる。薬自身が受容体に作用する場合と、内因性セロトニンが作用する場合がある。",
+      "choices": [
+        {
+          "text": "5-HT₁D受容体",
+          "correct": false,
+          "explanation": "ボルチオキセチンはこの受容体に拮抗する。5-HT₁Bとは作用が異なる。"
+        },
+        {
+          "text": "5-HT₇受容体",
+          "correct": false,
+          "explanation": "ボルチオキセチンが拮抗するGs共役型受容体である。"
+        },
+        {
+          "text": "5-HT₁A受容体",
+          "correct": true,
+          "explanation": "ボルチオキセチンは作動薬として働く。"
+        },
+        {
+          "text": "5-HT₁B受容体",
+          "correct": false,
+          "explanation": "ボルチオキセチンが部分作動性を示す標的である。"
+        },
+        {
+          "text": "5-HT₃受容体",
+          "correct": false,
+          "explanation": "ボルチオキセチンが遮断するイオンチャネル型受容体である。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-09-3",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.13–14 関連（補足知識を含む）",
+      "prompt": "ボルチオキセチンが拮抗薬として作用するセロトニン受容体をすべて選べ。",
+      "overview": "5-HT₁D、5-HT₃、5-HT₇が遮断の対象である。受容体への結合だけでは、刺激か遮断かは判断できない。",
+      "choices": [
+        {
+          "text": "5-HT₁B受容体",
+          "correct": false,
+          "explanation": "ボルチオキセチンが部分作動性を示す標的である。"
+        },
+        {
+          "text": "5-HT₇受容体",
+          "correct": true,
+          "explanation": "ボルチオキセチンが拮抗するGs共役型受容体である。"
+        },
+        {
+          "text": "5-HT₁D受容体",
+          "correct": true,
+          "explanation": "ボルチオキセチンはこの受容体に拮抗する。5-HT₁Bとは作用が異なる。"
+        },
+        {
+          "text": "5-HT₃受容体",
+          "correct": true,
+          "explanation": "ボルチオキセチンが遮断するイオンチャネル型受容体である。"
+        },
+        {
+          "text": "5-HT₁A受容体",
+          "correct": false,
+          "explanation": "ボルチオキセチンは作動薬として働く。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l06-09-4",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.13–14 関連（補足知識を含む）",
+      "prompt": "ボルチオキセチンは5-HT₁B受容体を遮断し、5-HT₁D受容体を部分的に刺激する。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "対応が逆で、5-HT₁Bには部分作動し、5-HT₁Dには拮抗する。",
+      "overview": "部分作動薬は単独でも受容体を活性化するが、最大反応は完全作動薬より小さい。"
+    },
+    {
+      "id": "phb-l06-09-5",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.13–14 関連（補足知識を含む）",
+      "prompt": "ボルチオキセチンには、セロトニン受容体への直接作用とセロトニン再取り込み阻害作用がある。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "SERT阻害に加えて複数の5-HT受容体に異なる向きで作用する。",
+      "overview": "この二つの作用を合わせてセロトニン再取り込み阻害・セロトニン受容体調節薬（S-RIM）と呼ぶ。"
+    },
+    {
+      "id": "phb-l06-10-1",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.8–14 関連（補足知識を含む）",
+      "prompt": "【　】内の誤りを正しい語句に置き換えよ。ミアンセリンに構造が似た【パロキセチン】は、ノルアドレナリン・特異的セロトニン作動性抗うつ薬に分類される。",
+      "overview": "分類名の略称はNaSSAであり、該当するのはミルタザピンである。パロキセチンはSSRIに属する。",
+      "choices": [
+        {
+          "text": "ボルチオキセチン",
+          "correct": false,
+          "explanation": "S-RIM。SERT阻害と5-HT₁A作動、5-HT₁B部分作動などを併せもつ。"
+        },
+        {
+          "text": "ミルタザピン",
+          "correct": true,
+          "explanation": "NaSSA。シナプス前α₂受容体遮断を起点にモノアミンの放出を促す。"
+        },
+        {
+          "text": "トラゾドン",
+          "correct": false,
+          "explanation": "トリアゾロピリジン系。SERT阻害と5-HT₂A遮断を併せもつ。"
+        },
+        {
+          "text": "デュロキセチン",
+          "correct": false,
+          "explanation": "SNRI。SERTとNETを阻害し、神経障害性疼痛にも使う。"
+        },
+        {
+          "text": "フルボキサミン",
+          "correct": false,
+          "explanation": "SSRI。選択的なセロトニン再取り込み阻害が主作用である。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-10-2",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.8–14 関連（補足知識を含む）",
+      "prompt": "SERTを阻害し、さらに5-HT₁A、5-HT₁B、5-HT₁Dの各受容体にそれぞれ作動、部分作動、拮抗を示す薬はどれか。",
+      "overview": "SERT阻害だけでは複数の薬が残る。5-HT₁受容体のサブタイプごとに作用の向きが違う点がボルチオキセチンの識別点となる。",
+      "choices": [
+        {
+          "text": "フルボキサミン",
+          "correct": false,
+          "explanation": "SSRI。選択的なセロトニン再取り込み阻害が主作用である。"
+        },
+        {
+          "text": "デュロキセチン",
+          "correct": false,
+          "explanation": "SNRI。SERTとNETを阻害し、神経障害性疼痛にも使う。"
+        },
+        {
+          "text": "ボルチオキセチン",
+          "correct": true,
+          "explanation": "S-RIM。SERT阻害と5-HT₁A作動、5-HT₁B部分作動などを併せもつ。"
+        },
+        {
+          "text": "トラゾドン",
+          "correct": false,
+          "explanation": "トリアゾロピリジン系。SERT阻害と5-HT₂A遮断を併せもつ。"
+        },
+        {
+          "text": "ミルタザピン",
+          "correct": false,
+          "explanation": "NaSSA。シナプス前α₂受容体遮断を起点にモノアミンの放出を促す。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-10-3",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.8–14 関連（補足知識を含む）",
+      "prompt": "次の抗うつ薬のうち、SSRIにもSNRIにも分類されないものをすべて選べ。",
+      "overview": "トラゾドンとボルチオキセチンにもSERT阻害作用があるが、特定の受容体への直接作用も持つ。ミルタザピンは放出を促すNaSSAである。",
+      "choices": [
+        {
+          "text": "トラゾドン",
+          "correct": true,
+          "explanation": "トリアゾロピリジン系。SERT阻害と5-HT₂A遮断を併せもつ。"
+        },
+        {
+          "text": "フルボキサミン",
+          "correct": false,
+          "explanation": "SSRI。選択的なセロトニン再取り込み阻害が主作用である。"
+        },
+        {
+          "text": "ボルチオキセチン",
+          "correct": true,
+          "explanation": "S-RIM。SERT阻害と5-HT₁A作動、5-HT₁B部分作動などを併せもつ。"
+        },
+        {
+          "text": "デュロキセチン",
+          "correct": false,
+          "explanation": "SNRI。SERTとNETを阻害し、神経障害性疼痛にも使う。"
+        },
+        {
+          "text": "ミルタザピン",
+          "correct": true,
+          "explanation": "NaSSA。シナプス前α₂受容体遮断を起点にモノアミンの放出を促す。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l06-10-4",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.8–14 関連（補足知識を含む）",
+      "prompt": "ミルタザピンとボルチオキセチンは、ともに5-HT₃受容体を遮断するが、セロトニン伝達を高める仕組みには違いがある。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "前者はα₂受容体遮断によって放出を促し、後者はSERT阻害によって回収を減らす。",
+      "overview": "共通の受容体を一つ見つけても、薬物群まで同じとは限らない。"
+    },
+    {
+      "id": "phb-l06-10-5",
+      "category": "薬理学B",
+      "subcategory": "抗うつ薬",
+      "source": "薬理学B 第6回 配布資料 p.8–14 関連（補足知識を含む）",
+      "prompt": "SSRIとSNRIの違いは、前者だけがセロトニンの再取り込みを阻害する点にある。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "どちらもSERTを阻害する。SNRIはNET阻害も主作用にもつ。",
+      "overview": "ノルアドレナリン系の作用を考えると、SNRIによる血圧上昇も説明しやすい。"
+    },
+    {
+      "id": "phb-l06-11-1",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.2・15 関連（補足知識を含む）",
+      "prompt": "双極症に伴ううつ症状の改善に国内適応がある非定型抗精神病薬の徐放製剤はどれか。",
+      "overview": "病相はうつ状態、薬物群は非定型抗精神病薬、剤形は徐放錠という条件を合わせるとクエチアピン徐放錠に絞れる。",
+      "choices": [
+        {
+          "text": "ラモトリギン",
+          "correct": false,
+          "explanation": "抗てんかん薬で、双極症では気分エピソードの再発・再燃抑制に国内適応がある。"
+        },
+        {
+          "text": "炭酸リチウム",
+          "correct": false,
+          "explanation": "躁状態に用いる気分安定薬。治療域が狭く、血清リチウム濃度を測定する。"
+        },
+        {
+          "text": "バルプロ酸",
+          "correct": false,
+          "explanation": "広い発作型に用いる抗てんかん薬で、躁状態の治療にも用いられる。"
+        },
+        {
+          "text": "クエチアピン徐放錠",
+          "correct": true,
+          "explanation": "非定型抗精神病薬の徐放製剤。国内では双極性障害のうつ症状の改善に用いる。"
+        },
+        {
+          "text": "カルバマゼピン",
+          "correct": false,
+          "explanation": "抗てんかん薬で、躁状態の治療にも用いられる。自らの代謝を誘導する。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-11-2",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.2・15 関連（補足知識を含む）",
+      "prompt": "双極症において急性期の有効性は確立しておらず、気分エピソードの再発・再燃抑制を目的に用いる抗てんかん薬はどれか。",
+      "overview": "すでに現れている症状を改善する治療と、次のエピソードが起こるのを抑える治療は目的が異なる。ラモトリギンの国内適応は後者である。",
+      "choices": [
+        {
+          "text": "バルプロ酸",
+          "correct": false,
+          "explanation": "広い発作型に用いる抗てんかん薬で、躁状態の治療にも用いられる。"
+        },
+        {
+          "text": "炭酸リチウム",
+          "correct": false,
+          "explanation": "躁状態に用いる気分安定薬。治療域が狭く、血清リチウム濃度を測定する。"
+        },
+        {
+          "text": "クエチアピン徐放錠",
+          "correct": false,
+          "explanation": "非定型抗精神病薬の徐放製剤。国内では双極性障害のうつ症状の改善に用いる。"
+        },
+        {
+          "text": "ラモトリギン",
+          "correct": true,
+          "explanation": "抗てんかん薬で、双極症では気分エピソードの再発・再燃抑制に国内適応がある。"
+        },
+        {
+          "text": "カルバマゼピン",
+          "correct": false,
+          "explanation": "抗てんかん薬で、躁状態の治療にも用いられる。自らの代謝を誘導する。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-11-3",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.2・15 関連（補足知識を含む）",
+      "prompt": "抗てんかん薬としても用いられ、国内で躁状態の治療に適応をもつ薬をすべて選べ。",
+      "overview": "まず抗てんかん薬に絞る。カルバマゼピンとバルプロ酸は躁状態が対象となり、ラモトリギンは再発・再燃の抑制に用いる。",
+      "choices": [
+        {
+          "text": "バルプロ酸",
+          "correct": true,
+          "explanation": "広い発作型に用いる抗てんかん薬で、躁状態の治療にも用いられる。"
+        },
+        {
+          "text": "ラモトリギン",
+          "correct": false,
+          "explanation": "抗てんかん薬で、双極症では気分エピソードの再発・再燃抑制に国内適応がある。"
+        },
+        {
+          "text": "カルバマゼピン",
+          "correct": true,
+          "explanation": "抗てんかん薬で、躁状態の治療にも用いられる。自らの代謝を誘導する。"
+        },
+        {
+          "text": "クエチアピン徐放錠",
+          "correct": false,
+          "explanation": "非定型抗精神病薬の徐放製剤。国内では双極性障害のうつ症状の改善に用いる。"
+        },
+        {
+          "text": "炭酸リチウム",
+          "correct": false,
+          "explanation": "躁状態に用いる気分安定薬。治療域が狭く、血清リチウム濃度を測定する。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l06-11-4",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.2・15 関連（補足知識を含む）",
+      "prompt": "双極症ではうつ症状がみられるため、過去に躁状態があったかどうかは単極性うつ病との鑑別に影響しない。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "躁病や軽躁病のエピソードの有無は鑑別に重要である。",
+      "overview": "現在の症状だけでなく、時間をさかのぼって気分の経過を確認する理由がここにある。"
+    },
+    {
+      "id": "phb-l06-11-5",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.2・15 関連（補足知識を含む）",
+      "prompt": "双極症で用いられる抗てんかん薬の中には、躁状態の改善と気分エピソードの再発抑制で国内適応が異なるものがある。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "カルバマゼピン・バルプロ酸とラモトリギンでは、双極症における治療の目的が異なる。",
+      "overview": "同じ薬物群でも、急性期か維持期かを区別すると適応を整理しやすい。"
+    },
+    {
+      "id": "phb-l06-12-1",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.15 関連（補足知識を含む）",
+      "prompt": "炭酸リチウムがホスファチジルイノシトール（PI）代謝回転を抑えるという仮説で、遊離イノシトールの再生を担う阻害標的はどれか。",
+      "overview": "イノシトール一リン酸からリン酸を外すのがIMPaseである。この反応が抑えられると、PIの再合成に使えるイノシトールが減る。",
+      "choices": [
+        {
+          "text": "イノシトール一リン酸分解酵素（IMPase）",
+          "correct": true,
+          "explanation": "イノシトール一リン酸から遊離イノシトールを再生する。リチウムの阻害標的の一つとされる。"
+        },
+        {
+          "text": "グリコーゲンシンターゼキナーゼ3β（GSK-3β）",
+          "correct": false,
+          "explanation": "リチウムが阻害する標的候補の一つで、タンパク質のリン酸化に関わる。"
+        },
+        {
+          "text": "モノアミン酸化酵素（MAO）",
+          "correct": false,
+          "explanation": "モノアミンの酸化的分解を担い、イプロニアジドが阻害する。"
+        },
+        {
+          "text": "プロテインキナーゼC（PKC）",
+          "correct": false,
+          "explanation": "DAGなどの信号で活性化され、標的タンパク質をリン酸化する。"
+        },
+        {
+          "text": "ホスホリパーゼC（PLC）",
+          "correct": false,
+          "explanation": "Gqを介して活性化され、PIP₂をIP₃とDAGに分解する。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-12-2",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.15 関連（補足知識を含む）",
+      "prompt": "Gq共役型受容体の刺激に続いて、膜リン脂質PIP₂から二つのセカンドメッセンジャーを生成する酵素はどれか。",
+      "overview": "PIP₂を切断するのはPLCである。生じたIP₃は小胞体からのCa²⁺放出に、DAGはPKCの活性化に関わる。",
+      "choices": [
+        {
+          "text": "ホスホリパーゼC（PLC）",
+          "correct": true,
+          "explanation": "Gqを介して活性化され、PIP₂をIP₃とDAGに分解する。"
+        },
+        {
+          "text": "イノシトール一リン酸分解酵素（IMPase）",
+          "correct": false,
+          "explanation": "イノシトール一リン酸から遊離イノシトールを再生する。リチウムの阻害標的の一つとされる。"
+        },
+        {
+          "text": "モノアミン酸化酵素（MAO）",
+          "correct": false,
+          "explanation": "モノアミンの酸化的分解を担い、イプロニアジドが阻害する。"
+        },
+        {
+          "text": "プロテインキナーゼC（PKC）",
+          "correct": false,
+          "explanation": "DAGなどの信号で活性化され、標的タンパク質をリン酸化する。"
+        },
+        {
+          "text": "グリコーゲンシンターゼキナーゼ3β（GSK-3β）",
+          "correct": false,
+          "explanation": "リチウムが阻害する標的候補の一つで、タンパク質のリン酸化に関わる。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-12-3",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.15 関連（補足知識を含む）",
+      "prompt": "リチウムの気分安定作用への関与が提唱されている、リチウムによる直接的な酵素阻害の標的をすべて選べ。",
+      "overview": "IMPaseはイノシトールの再利用、GSK-3βはリン酸化反応に関わる。いずれも候補であり、臨床効果のすべてを単一の標的で説明することはできない。",
+      "choices": [
+        {
+          "text": "モノアミン酸化酵素（MAO）",
+          "correct": false,
+          "explanation": "モノアミンの酸化的分解を担い、イプロニアジドが阻害する。"
+        },
+        {
+          "text": "プロテインキナーゼC（PKC）",
+          "correct": false,
+          "explanation": "DAGなどの信号で活性化され、標的タンパク質をリン酸化する。"
+        },
+        {
+          "text": "グリコーゲンシンターゼキナーゼ3β（GSK-3β）",
+          "correct": true,
+          "explanation": "リチウムが阻害する標的候補の一つで、タンパク質のリン酸化に関わる。"
+        },
+        {
+          "text": "ホスホリパーゼC（PLC）",
+          "correct": false,
+          "explanation": "Gqを介して活性化され、PIP₂をIP₃とDAGに分解する。"
+        },
+        {
+          "text": "イノシトール一リン酸分解酵素（IMPase）",
+          "correct": true,
+          "explanation": "イノシトール一リン酸から遊離イノシトールを再生する。リチウムの阻害標的の一つとされる。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l06-12-4",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.15 関連（補足知識を含む）",
+      "prompt": "リチウムによるIMPase阻害は、細胞内の遊離イノシトールの供給を減らし、PI代謝回転を抑える方向に働く。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "イノシトール一リン酸からイノシトールへの再生が抑えられるためである。",
+      "overview": "代謝回路では、阻害点の先にある生成物と手前にある基質を分けて追う。"
+    },
+    {
+      "id": "phb-l06-12-5",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.15 関連（補足知識を含む）",
+      "prompt": "炭酸リチウムの抗躁作用は、GABA-A受容体を介して意識水準を低下させる作用だけで説明できる。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "リチウムは意識水準を低下させずに躁状態を改善しうる。単純な鎮静では説明できない。",
+      "overview": "細胞内情報伝達やモノアミン神経の調節など、複数の機序が研究されている。"
+    },
+    {
+      "id": "phb-l06-13-1",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.15 関連（補足知識を含む）",
+      "prompt": "炭酸リチウムの服用中にNa⁺が欠乏した。Na⁺を保持しようとする腎尿細管で、Li⁺の輸送に直接起こりうる変化はどれか。",
+      "overview": "Na⁺とLi⁺は近位尿細管で再吸収経路の一部を共有する。Na⁺の回収が増えると、Li⁺の回収も増えやすい。",
+      "choices": [
+        {
+          "text": "肝臓でのCYP3A4による代謝の亢進",
+          "correct": false,
+          "explanation": "Li⁺は無機イオンで、この酵素で代謝されて消失する薬ではない。"
+        },
+        {
+          "text": "近位尿細管でのLi⁺再吸収の増加",
+          "correct": true,
+          "explanation": "Na⁺が不足すると腎臓はNa⁺の回収を強め、Li⁺も再吸収されやすくなる。"
+        },
+        {
+          "text": "血清Li⁺濃度の上昇",
+          "correct": false,
+          "explanation": "同じ投与量で腎排泄が低下すると、血液中のLi⁺濃度は上がりやすい。"
+        },
+        {
+          "text": "胆汁へのLi⁺排泄の増加",
+          "correct": false,
+          "explanation": "リチウムの主要な排泄経路は腎臓であり、胆汁排泄の促進は蓄積の説明にならない。"
+        },
+        {
+          "text": "Li⁺の腎クリアランスの低下",
+          "correct": false,
+          "explanation": "腎臓が単位時間に血液から除去できるLi⁺が減り、反復投与時に蓄積しやすい。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-13-2",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.15 関連（補足知識を含む）",
+      "prompt": "糸球体でろ過されたLi⁺のうち、尿細管から血中に戻る割合が増えた。糸球体ろ過量が同じなら、薬物を除去する腎臓の能力はどう変化するか。",
+      "overview": "再吸収が増えるほど最終尿に出る割合が低下する。腎臓による薬物の除去能力を表す指標が腎クリアランスである。",
+      "choices": [
+        {
+          "text": "血清Li⁺濃度の上昇",
+          "correct": false,
+          "explanation": "同じ投与量で腎排泄が低下すると、血液中のLi⁺濃度は上がりやすい。"
+        },
+        {
+          "text": "Li⁺の腎クリアランスの低下",
+          "correct": true,
+          "explanation": "腎臓が単位時間に血液から除去できるLi⁺が減り、反復投与時に蓄積しやすい。"
+        },
+        {
+          "text": "近位尿細管でのLi⁺再吸収の増加",
+          "correct": false,
+          "explanation": "Na⁺が不足すると腎臓はNa⁺の回収を強め、Li⁺も再吸収されやすくなる。"
+        },
+        {
+          "text": "胆汁へのLi⁺排泄の増加",
+          "correct": false,
+          "explanation": "リチウムの主要な排泄経路は腎臓であり、胆汁排泄の促進は蓄積の説明にならない。"
+        },
+        {
+          "text": "肝臓でのCYP3A4による代謝の亢進",
+          "correct": false,
+          "explanation": "Li⁺は無機イオンで、この酵素で代謝されて消失する薬ではない。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-13-3",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.15 関連（補足知識を含む）",
+      "prompt": "炭酸リチウムの服用量が一定のとき、脱水とNa⁺欠乏によるリチウム蓄積の過程に合う変化をすべて選べ。",
+      "overview": "尿細管での再吸収が増え、腎クリアランスが低下し、血清濃度が上昇するという順にたどる。肝代謝の変化は必要ない。",
+      "choices": [
+        {
+          "text": "Li⁺の腎クリアランスの低下",
+          "correct": true,
+          "explanation": "腎臓が単位時間に血液から除去できるLi⁺が減り、反復投与時に蓄積しやすい。"
+        },
+        {
+          "text": "血清Li⁺濃度の上昇",
+          "correct": true,
+          "explanation": "同じ投与量で腎排泄が低下すると、血液中のLi⁺濃度は上がりやすい。"
+        },
+        {
+          "text": "肝臓でのCYP3A4による代謝の亢進",
+          "correct": false,
+          "explanation": "Li⁺は無機イオンで、この酵素で代謝されて消失する薬ではない。"
+        },
+        {
+          "text": "近位尿細管でのLi⁺再吸収の増加",
+          "correct": true,
+          "explanation": "Na⁺が不足すると腎臓はNa⁺の回収を強め、Li⁺も再吸収されやすくなる。"
+        },
+        {
+          "text": "胆汁へのLi⁺排泄の増加",
+          "correct": false,
+          "explanation": "リチウムの主要な排泄経路は腎臓であり、胆汁排泄の促進は蓄積の説明にならない。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l06-13-4",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.15 関連（補足知識を含む）",
+      "prompt": "チアジド系利尿薬は尿量を増やすので、併用するとリチウムの血清濃度は必ず低下する。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "Na⁺の喪失に伴い近位尿細管でLi⁺の再吸収が増え、血清濃度が上がることがある。",
+      "overview": "尿量だけで薬の排泄量は決まらない。尿細管で再吸収される割合も影響する。"
+    },
+    {
+      "id": "phb-l06-13-5",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.15 関連（補足知識を含む）",
+      "prompt": "腎機能の低下は、炭酸リチウムの投与量を変えていなくても中毒のリスクを高めうる。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "リチウムは主に腎臓から排泄され、腎機能が低下すると体内に残りやすい。",
+      "overview": "血清濃度を解釈する際には腎機能や脱水、併用薬の変化にも着目する。"
+    },
+    {
+      "id": "phb-l06-14-1",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.15 関連（補足知識を含む）",
+      "prompt": "躁状態の治療中、治療薬物モニタリング（TDM）で血清中の一価の陽イオン濃度をmEq/L単位で測定する。対象となる薬はどれか。",
+      "overview": "測定対象はリチウムイオンである。効果が期待される濃度と中毒が問題となる濃度が近いため、血清濃度の把握が重要になる。",
+      "choices": [
+        {
+          "text": "イブプロフェン",
+          "correct": false,
+          "explanation": "NSAID。腎プロスタグランジン産生抑制を介してリチウムの排泄を低下させうる。"
+        },
+        {
+          "text": "フロセミド",
+          "correct": false,
+          "explanation": "ループ利尿薬。体液量やNa⁺バランスの変化によりリチウム中毒のリスクを高めうる。"
+        },
+        {
+          "text": "ラモトリギン",
+          "correct": false,
+          "explanation": "抗てんかん薬。双極症では気分エピソードの再発・再燃抑制に用い、重い皮膚障害に注意する。"
+        },
+        {
+          "text": "ヒドロクロロチアジド",
+          "correct": false,
+          "explanation": "チアジド系利尿薬。Na⁺喪失に伴うLi⁺再吸収の増加に注意する。"
+        },
+        {
+          "text": "炭酸リチウム",
+          "correct": true,
+          "explanation": "無機塩の気分安定薬で、治療域が狭く血清Li⁺濃度のモニタリングが重要である。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-14-2",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.15 関連（補足知識を含む）",
+      "prompt": "炭酸リチウムとの相互作用で、腎臓でのシクロオキシゲナーゼ阻害を介してLi⁺の排泄を低下させうる鎮痛薬はどれか。",
+      "overview": "COX阻害で腎プロスタグランジンが減ると、腎血流などが変化しLi⁺のクリアランスが低下しうる。該当するNSAIDはイブプロフェンである。",
+      "choices": [
+        {
+          "text": "ラモトリギン",
+          "correct": false,
+          "explanation": "抗てんかん薬。双極症では気分エピソードの再発・再燃抑制に用い、重い皮膚障害に注意する。"
+        },
+        {
+          "text": "フロセミド",
+          "correct": false,
+          "explanation": "ループ利尿薬。体液量やNa⁺バランスの変化によりリチウム中毒のリスクを高めうる。"
+        },
+        {
+          "text": "炭酸リチウム",
+          "correct": false,
+          "explanation": "無機塩の気分安定薬で、治療域が狭く血清Li⁺濃度のモニタリングが重要である。"
+        },
+        {
+          "text": "イブプロフェン",
+          "correct": true,
+          "explanation": "NSAID。腎プロスタグランジン産生抑制を介してリチウムの排泄を低下させうる。"
+        },
+        {
+          "text": "ヒドロクロロチアジド",
+          "correct": false,
+          "explanation": "チアジド系利尿薬。Na⁺喪失に伴うLi⁺再吸収の増加に注意する。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-l06-14-3",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.15 関連（補足知識を含む）",
+      "prompt": "次のうち、炭酸リチウムとの併用時にNa⁺や体液量の変動を通じてリチウム中毒のリスクを高めうる利尿薬をすべて選べ。",
+      "overview": "チアジド系とループ系が該当する。イブプロフェンも相互作用を起こしうるが、利尿薬という条件には該当しない。",
+      "choices": [
+        {
+          "text": "炭酸リチウム",
+          "correct": false,
+          "explanation": "無機塩の気分安定薬で、治療域が狭く血清Li⁺濃度のモニタリングが重要である。"
+        },
+        {
+          "text": "ラモトリギン",
+          "correct": false,
+          "explanation": "抗てんかん薬。双極症では気分エピソードの再発・再燃抑制に用い、重い皮膚障害に注意する。"
+        },
+        {
+          "text": "イブプロフェン",
+          "correct": false,
+          "explanation": "NSAID。腎プロスタグランジン産生抑制を介してリチウムの排泄を低下させうる。"
+        },
+        {
+          "text": "フロセミド",
+          "correct": true,
+          "explanation": "ループ利尿薬。体液量やNa⁺バランスの変化によりリチウム中毒のリスクを高めうる。"
+        },
+        {
+          "text": "ヒドロクロロチアジド",
+          "correct": true,
+          "explanation": "チアジド系利尿薬。Na⁺喪失に伴うLi⁺再吸収の増加に注意する。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-l06-14-4",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.15 関連（補足知識を含む）",
+      "prompt": "血清リチウム濃度が1.5 mEq/Lを超えた場合、中毒の可能性を考慮する必要がある。",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "有効域と中毒域が近く、血清濃度が高くなると中毒の危険が増す。",
+      "overview": "この値を下回っていても中毒は否定できない。振戦や消化器症状、ふらつきなどの有無も重要である。"
+    },
+    {
+      "id": "phb-l06-14-5",
+      "category": "薬理学B",
+      "subcategory": "双極症治療薬",
+      "source": "薬理学B 第6回 配布資料 p.15 関連（補足知識を含む）",
+      "prompt": "リチウム中毒は消化器症状に限られるため、意識障害やけいれんは中毒の評価に含めない。",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "重症化すると錯乱、運動失調、けいれん、昏睡などの神経症状も起こりうる。",
+      "overview": "治療域の狭い薬では、血清濃度と臨床症状を合わせて評価する必要がある。"
     }
   ]
 }
