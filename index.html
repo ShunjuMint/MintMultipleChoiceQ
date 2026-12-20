@@ -52,7 +52,7 @@ function setup(){
  window.scrollTo(0,0);
  app.innerHTML=`<section class="panel setup">
  <h1>出題設定</h1>
- <p class="muted">選んだ範囲から、重複なしでランダムに出題します。</p>
+ <p class="muted">選んだ範囲から重複なしで出題します。問題と選択肢の順番は毎回ランダムです。</p>
  <form id="settings">
  <label for="cat">大カテゴリ</label>
  <select id="cat">${options(cat,db.categories.length>1)}</select>
@@ -80,24 +80,31 @@ function setup(){
  $('settings').onsubmit=e=>{e.preventDefault();if(pool().length){count=$('count').valueAsNumber;start()}};
  refresh()
 }
+function shuffled(items){
+ const copy=items.slice();
+ for(let i=copy.length-1;i>0;i--){
+  const j=Math.floor(Math.random()*(i+1));
+  [copy[i],copy[j]]=[copy[j],copy[i]]
+ }
+ return copy
+}
+// 出題時だけ順番を決め、選択中・採点後の再描画では維持する。
+function prepareQuestion(q){return {...q,choices:shuffled(q.choices)}}
 function start(){
- list=pool();
+ list=shuffled(pool()).slice(0,count).map(prepareQuestion);
  if(!list.length)return setup();
- for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]]}
- list=list.slice(0,count);
  marks=[];pos=0;pick=new Set();study();window.scrollTo(0,0)
 }
 function study(){
 
  const q=list[pos],done=marks.length>pos,n=list.length,score=marks.filter(Boolean).length;
- const answers=q?q.choices.flatMap((c,i)=>c.correct?['ABCDE'[i]]:[]):[];
- // 「すべて選べ」は正解が1個の場合も複数選択を許可する。
- const multi=q && (q.selection==='all'||/(?:すべて|全て)選/.test(q.prompt)||answers.length>1);
+ const answers=done?q.choices.flatMap((c,i)=>c.correct?['ABCDE'[i]]:[]):[];
+ const multi=q && (q.selection!=='single'||/(?:すべて|全て)選/.test(q.prompt));
 
  app.innerHTML=`<div class="between"><h1 style="margin:0">問題演習</h1><button id="back">出題設定に戻る</button></div>
  <div class="grid"><section class="panel">${q?`<div class="between"><b>第 ${pos+1} 問 <small> / ${n} 問</small></b><span class="tag">${esc([q.category,q.subcategory].filter(Boolean).join(' › '))}</span></div>
  <h2>${esc(q.prompt)}</h2>
- ${done?'<strong role="status" class="'+(marks[pos]?'right">正解です':'wrong">不正解です')+'　正解は '+ answers.join('・')+'</strong>':`<b class="right">${multi?'該当するものをすべて選択（完全一致で正解）':'1つ選択'}</b>`}
+ ${done?'<strong role="status" class="'+(marks[pos]?'right">正解です':'wrong">不正解です')+'　正解は '+ answers.join('・')+'</strong>':''}
  ${q.choices.map((c,i)=>`<button class="choice ${done?(c.correct?'yes':pick.has(i)?'no':''):pick.has(i)?'chosen':''}" data-i="${i}" aria-pressed="${pick.has(i)}" ${done?'disabled':''}><span class="letter">${'ABCDE'[i]}</span><span>${esc(c.text)}${done?`<span class="explain"><b class="${c.correct?'right':'wrong'}">${c.correct?'選ぶべき項目':'選ばない項目'}${pick.has(i)?'（あなたの回答）':''}</b><br>${esc(c.explanation)}</span>`:''}</span></button>`).join('')}
  <div class="between foot"><small>${done?'解説':'もう一度押すと選択解除'}</small><button class="primary" id="answer" ${!done&&!pick.size?'disabled':''}>${done?(pos===n-1?'結果を見る':'次の問題へ'):'解答する'}</button></div>${done&&q.source?`<p class="muted">${esc(q.source)}</p>`:""}`:
  `<span class="tag">${esc([cat||'全カテゴリ',sub].filter(Boolean).join(' › '))}</span><h2>演習結果　${score} / ${n} 問正解</h2><div class="row"><button id="again">もう一度ランダムに解く</button>${score<n?'<button class="primary" id="retry">今回の誤答を復習</button>':''}</div>`}</section>
@@ -105,7 +112,7 @@ function study(){
  $('back').onclick=()=>{if(!q||!marks.length||done&&pos===n-1||confirm('今回の演習を終了して出題設定に戻りますか？'))setup()};
  if(!q){
   $('again').onclick=start;
-  if($('retry'))$('retry').onclick=()=>{list=list.filter((_,i)=>!marks[i]);pos=0;marks=[];pick=new Set();study();window.scrollTo(0,0)};
+  if($('retry'))$('retry').onclick=()=>{list=list.filter((_,i)=>!marks[i]).map(prepareQuestion);pos=0;marks=[];pick=new Set();study();window.scrollTo(0,0)};
   return
  }
  app.querySelectorAll('.choice').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;
