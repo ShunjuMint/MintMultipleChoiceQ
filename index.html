@@ -55,7 +55,7 @@ function setup(){
  <p class="muted">選んだ範囲から、重複なしでランダムに出題します。</p>
  <form id="settings">
  <label for="cat">大カテゴリ</label>
- <select id="cat">${options(cat)}</select>
+ <select id="cat">${options(cat,db.categories.length>1)}</select>
  <label for="sub">小カテゴリ</label><select id="sub"></select>
  <label class="row"><input type="checkbox" id="review" ${mode==='review'?'checked':''}>最後の回答が誤りの問題のみ <small id="reviewCount"></small></label>
  <hr>
@@ -91,14 +91,15 @@ function study(){
 
  const q=list[pos],done=marks.length>pos,n=list.length,score=marks.filter(Boolean).length;
  const answers=q?q.choices.flatMap((c,i)=>c.correct?['ABCDE'[i]]:[]):[];
- const needed=answers.length;
+ // 「すべて選べ」は正解が1個の場合も複数選択を許可する。
+ const multi=q && (q.selection==='all'||/(?:すべて|全て)選/.test(q.prompt)||answers.length>1);
 
  app.innerHTML=`<div class="between"><h1 style="margin:0">問題演習</h1><button id="back">出題設定に戻る</button></div>
  <div class="grid"><section class="panel">${q?`<div class="between"><b>第 ${pos+1} 問 <small> / ${n} 問</small></b><span class="tag">${esc([q.category,q.subcategory].filter(Boolean).join(' › '))}</span></div>
  <h2>${esc(q.prompt)}</h2>
- ${done?'<strong role="status" class="'+(marks[pos]?'right">正解です':'wrong">不正解です')+'　正解は '+ answers.join('・')+'</strong>':`<b class="right">${needed}つ選んでください</b>`}
- ${q.choices.map((c,i)=>`<button class="choice ${done?(c.correct?'yes':pick.has(i)?'no':''):pick.has(i)?'chosen':''}" data-i="${i}" aria-pressed="${pick.has(i)}" ${done?'disabled':''}><span class="letter">${'ABCDE'[i]}</span><span>${esc(c.text)}${done?`<span class="explain"><b class="${c.correct?'right':'wrong'}">${c.correct?'○ 正解の選択肢':'× 不正解の選択肢'}${pick.has(i)?'（あなたの回答）':''}</b><br>${esc(c.explanation)}</span>`:''}</span></button>`).join('')}
- <div class="between foot"><small>${done?'選択肢ごとの解説を表示中':pick.size>needed?`${pick.size-needed}つ解除してください`:`選択中 ${pick.size} / ${needed}`}</small><button class="primary" id="answer" ${!done&&pick.size!==needed?'disabled':''}>${done?(pos===n-1?'結果を見る':'次の問題へ'):'解答する'}</button></div>`:
+ ${done?'<strong role="status" class="'+(marks[pos]?'right">正解です':'wrong">不正解です')+'　正解は '+ answers.join('・')+'</strong>':`<b class="right">${multi?'該当するものをすべて選択（完全一致で正解）':'1つ選択'}</b>`}
+ ${q.choices.map((c,i)=>`<button class="choice ${done?(c.correct?'yes':pick.has(i)?'no':''):pick.has(i)?'chosen':''}" data-i="${i}" aria-pressed="${pick.has(i)}" ${done?'disabled':''}><span class="letter">${'ABCDE'[i]}</span><span>${esc(c.text)}${done?`<span class="explain"><b class="${c.correct?'right':'wrong'}">${c.correct?'選ぶべき項目':'選ばない項目'}${pick.has(i)?'（あなたの回答）':''}</b><br>${esc(c.explanation)}</span>`:''}</span></button>`).join('')}
+ <div class="between foot"><small>${done?'解説':'もう一度押すと選択解除'}</small><button class="primary" id="answer" ${!done&&!pick.size?'disabled':''}>${done?(pos===n-1?'結果を見る':'次の問題へ'):'解答する'}</button></div>${done&&q.source?`<p class="muted">${esc(q.source)}</p>`:""}`:
  `<span class="tag">${esc([cat||'全カテゴリ',sub].filter(Boolean).join(' › '))}</span><h2>演習結果　${score} / ${n} 問正解</h2><div class="row"><button id="again">もう一度ランダムに解く</button>${score<n?'<button class="primary" id="retry">今回の誤答を復習</button>':''}</div>`}</section>
  <aside><div class="panel"><b>今回の進捗</b><div class="foot"><b class="num">${marks.length}</b> / ${n} 問</div><div class="bar"><div style="width:${n?100*marks.length/n:0}%"></div></div><div class="between"><span class="right">正解</span><b>${score} 問</b></div><div class="between"><span class="wrong">不正解</span><b>${marks.length-score} 問</b></div><hr><div class="dots">${list.map((_,i)=>'<span class="'+(i===pos?'now ':'')+(i<marks.length?marks[i]?'ok':'bad':'')+'">'+(i+1)+'</span>').join('')}</div><small>誤答の復習には、最後に間違えた問題が残ります。</small></div></aside></div>`;
  $('back').onclick=()=>{if(!q||!marks.length||done&&pos===n-1||confirm('今回の演習を終了して出題設定に戻りますか？'))setup()};
@@ -110,7 +111,7 @@ function study(){
  app.querySelectorAll('.choice').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;
   if(pick.has(i))pick.delete(i);
   else{
-   if(needed===1)pick.clear();
+   if(!multi)pick.clear();
    pick.add(i)
   }
   study();
@@ -120,8 +121,9 @@ function study(){
 async function remote(){let r=await fetch('questions.json',{cache:'no-cache'});if(!r.ok)throw Error('questions.json を取得できません。');return validate(await r.json())}
 async function init(){
  try{historyMap=new Map(JSON.parse(localStorage.getItem(key+'history')||'[]'))}catch{}
- try{db=await remote();setup()}catch(e){app.textContent='問題を読み込めませんでした。'+e.message}
+ try{db=await remote();if(db.categories.length===1)cat=db.categories[0];setup()}catch(e){app.textContent='問題を読み込めませんでした。'+e.message}
 }
 init()
 </script>
 </html>
+
