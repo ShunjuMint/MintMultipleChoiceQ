@@ -2,7 +2,7 @@
 <html lang="ja">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mint Quiz｜5択問題演習</title>
+<title>Mint Quiz｜5択・○×問題演習</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f7f6;color:#193731;font:15px/1.7 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dde6e2}nav,main{max-width:1000px;margin:auto;padding:0 24px}nav,.row,.between,.logo{display:flex;align-items:center;gap:10px;flex-wrap:wrap}nav{height:74px}.logo{margin-right:auto;font:bold 23px system-ui;letter-spacing:-.8px}main{padding-top:38px;padding-bottom:80px}.between{justify-content:space-between}button,input,select,textarea{font:inherit;color:inherit;border:1px solid #d3dfda;background:white;border-radius:10px;padding:9px 14px;max-width:100%}button,select{cursor:pointer}button{font-weight:600;font-size:14px}button:hover{border-color:#15816b;background:#f0faf6}nav button{border:none;color:#60736f;padding:8px 14px}nav .on,.tag{color:#096752;background:#e1f4ec}.primary{background:#08755f;color:white;border-color:transparent;padding:11px 25px}.primary:hover{background:#075746}button:disabled{opacity:.45;cursor:default}h1{font-size:26px;margin:0 0 20px}h2{font-size:19px;line-height:1.8;margin:22px 0;white-space:pre-wrap}small,.muted{color:#5c726c;font-size:13px}.panel{padding:28px 32px;background:white;border:1px solid #dde6e2;border-radius:18px;box-shadow:0 4px 12px #19373104;margin:18px 0}.tag{font-size:13px;border-radius:7px;padding:4px 10px;font-weight:600}.grid{display:grid;grid-template-columns:minmax(0,1fr) 225px;gap:20px}aside .panel{padding:20px}.bar{height:6px;border-radius:5px;background:#e7efec;margin:15px 0 22px;overflow:hidden}.bar div{height:100%;background:#13a281}.choice{width:100%;display:flex;align-items:baseline;text-align:left;gap:14px;margin:10px 0;padding:13px 16px;font-weight:500;font-size:16px;border-radius:12px;white-space:pre-wrap}.letter{background:#f0f4f3;border-radius:8px;min-width:30px;line-height:30px;text-align:center;font:bold 14px/30px system-ui;color:#58716a}.chosen,.yes{border-color:#0c9376;background:#edfaf4}.chosen .letter,.yes .letter{background:#08755f;color:white}.no{border-color:#cc6754;background:#fff4ef}.choice:disabled{opacity:1}.explain{font-size:14px;display:block;margin-top:7px;font-weight:400}.right{color:#06705a}.wrong{color:#af422e}.dots{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0}.dots span{width:30px;text-align:center;border-radius:7px;background:#edf2f1;line-height:30px;font-size:13px}.dots .now{outline:2px solid #13876e}.dots .ok{background:#c4efde}.dots .bad{background:#ffdacf}hr{border:0;border-top:1px solid #e2ebe7;margin:18px 0}label{display:block;margin:12px 0 5px}textarea,input:not([type=radio]){width:100%}textarea{resize:vertical}main *{overflow-wrap:anywhere;min-width:0}#notice{color:#905023}.setup{max-width:560px;margin:12px auto;padding:clamp(20px,5vw,40px)}
 .setup h1{margin:0}.setup select,#begin{width:100%}
@@ -13,8 +13,11 @@
 #count{width:106px;font-size:18px}#begin{margin-top:30px;font-size:16px}
 #cat,#sub{font-size:16px}.num{font-size:26px}.foot{margin-top:22px}
 @media(max-width:740px){nav,main{padding-left:14px;padding-right:14px}main{padding-top:20px}nav{height:62px;gap:2px}nav button{padding:8px}.logo{font-size:18px;gap:6px}.grid{display:block}.panel{padding:18px 15px;margin:14px 0}h1{font-size:22px;margin-bottom:12px}h2{font-size:17px;margin:15px 0}.choice{padding:10px;gap:10px}.row{gap:7px}select,button{padding:8px 10px}aside .panel{margin-top:12px}.entry .grow{flex-basis:100%}}
+.binary{display:grid;grid-template-columns:1fr 1fr;gap:14px}.binary .choice{justify-content:center;align-items:center;gap:8px;padding:20px 4px;flex-direction:column;font-weight:600}
+.symbol{font:500 38px/1 system-ui}.feedback{background:#f4f8f6;border-radius:12px;padding:16px;margin:10px 0;line-height:1.85}
+#format{font-size:16px}
 </style>
-<header><nav><div class="logo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#08755f"/><path d="M7 22V10l9 9 9-9v12" stroke="white" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="16" cy="9" r="2.4" fill="#99efc9"/></svg>Mint Quiz</div><span class="muted">5択問題演習</span></nav></header>
+<header><nav><div class="logo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#08755f"/><path d="M7 22V10l9 9 9-9v12" stroke="white" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="16" cy="9" r="2.4" fill="#99efc9"/></svg>Mint Quiz</div><span class="muted">5択・○×問題演習</span></nav></header>
 <main><div id="notice" role="status"></div><div id="app">問題を読み込んでいます…</div></main>
 <script>
 'use strict';
@@ -27,15 +30,16 @@ function validate(d){
  if(!Array.isArray(d?.categories)||!d.categories.every(str)||new Set(d.categories).size!==d.categories.length||!Array.isArray(d.questions))throw Error('categories と questions の配列、カテゴリ名の重複を確認してください。');
  let ids=new Set();
  d.questions.forEach((q,i)=>{
- if(!str(q?.id)||ids.has(q.id)||!d.categories.includes(q.category)||(q.subcategory!=null&&!str(q.subcategory))||!str(q.prompt)||!Array.isArray(q.choices)||q.choices.length!==5||!q.choices.every(c=>str(c?.text)&&str(c.explanation)&&typeof c.correct==='boolean')||!q.choices.some(c=>c.correct))throw Error((i+1)+'問目のID、カテゴリ、設問、5つの選択肢と解説、正解が1つ以上あるかを確認してください。');
+ if(!str(q?.id)||ids.has(q.id)||!d.categories.includes(q.category)||(q.subcategory!=null&&!str(q.subcategory))||!str(q.prompt)||(isTF(q)?typeof q.answer!=='boolean'||!str(q.explanation):(!Array.isArray(q.choices)||q.choices.length!==5||!q.choices.every(c=>str(c?.text)&&str(c.explanation)&&typeof c.correct==='boolean')||!q.choices.some(c=>c.correct))))throw Error((i+1)+'問目のID、カテゴリ、問題文、正解、解説を確認してください。');
  ids.add(q.id)
  });return d
 }
 function save(k,v){try{localStorage.setItem(key+k,JSON.stringify(v))}catch{$('notice').textContent='このブラウザでは復習履歴を保存できません。'}}
 function options(value,all=true){return (all?'<option value="">全カテゴリ</option>':'')+db.categories.map(c=>'<option '+(c===value?'selected':'')+'>'+esc(c)+'</option>').join('')}
-let count=10,sub='';
+let count=10,sub='',format='mixed';
+const isTF=q=>q?.type==='truefalse';
 function inScope(q){
- return (!cat||q.category===cat)&&(!sub||q.subcategory===sub)
+ return (format==='mixed'||(format==='tf')===isTF(q))&&(!cat||q.category===cat)&&(!sub||q.subcategory===sub)
 }
 function loadSubcategories(){
  const names=[...new Set(db.questions.filter(q=>q.category===cat&&q.subcategory).map(q=>q.subcategory))];
@@ -52,11 +56,12 @@ function setup(){
  window.scrollTo(0,0);
  app.innerHTML=`<section class="panel setup">
  <h1>出題設定</h1>
- <p class="muted">選んだ範囲から重複なしで出題します。問題と選択肢の順番は毎回ランダムです。</p>
+ <p class="muted">選んだ範囲から重複なしで出題します。問題と5択の選択肢は毎回ランダムです。</p>
  <form id="settings">
  <label for="cat">大カテゴリ</label>
  <select id="cat">${options(cat,db.categories.length>1)}</select>
  <label for="sub">小カテゴリ</label><select id="sub"></select>
+ <label for="format">出題形式</label><select id="format"><option value="mixed">両方（5択・○×）</option><option value="five">5択のみ</option><option value="tf">○×のみ</option></select>
  <label class="row"><input type="checkbox" id="review" ${mode==='review'?'checked':''}>最後の回答が誤りの問題のみ <small id="reviewCount"></small></label>
  <hr>
  <div class="between"><label for="count">出題数</label><small id="available"></small></div>
@@ -74,6 +79,7 @@ function setup(){
   for(const id of ['count','all','begin'])$(id).disabled=!n
  }
  $('cat').onchange=()=>{cat=$('cat').value;sub='';loadSubcategories();refresh()};
+ $('format').value=format;$('format').onchange=e=>{format=e.target.value;refresh()};
  $('sub').onchange=$('review').onchange=refresh;
  $('count').oninput=e=>{if(e.target.validity.valid)count=e.target.valueAsNumber};
  $('all').onclick=()=>{count=pool().length;$('count').value=count};
@@ -89,23 +95,35 @@ function shuffled(items){
  return copy
 }
 // 出題時だけ順番を決め、選択中・採点後の再描画では維持する。
-function prepareQuestion(q){return {...q,choices:shuffled(q.choices)}}
+function prepareQuestion(q){
+ if(isTF(q))return {...q,choices:[{text:'○',correct:q.answer},{text:'×',correct:!q.answer}]};
+ return {...q,choices:shuffled(q.choices)}
+}
+function draw(){
+ const items=shuffled(pool()), selected=items.slice(0,count);
+ if(format==='mixed'&&selected.length>1&&selected.every(q=>isTF(q)===isTF(selected[0]))){
+  const other=items.find(q=>isTF(q)!==isTF(selected[0]));
+  if(other)selected[Math.floor(Math.random()*selected.length)]=other
+ }
+ return selected.map(prepareQuestion)
+}
 function start(){
- list=shuffled(pool()).slice(0,count).map(prepareQuestion);
+ list=draw();
  if(!list.length)return setup();
  marks=[];pos=0;pick=new Set();study();window.scrollTo(0,0)
 }
 function study(){
 
  const q=list[pos],done=marks.length>pos,n=list.length,score=marks.filter(Boolean).length;
- const answers=done?q.choices.flatMap((c,i)=>c.correct?['ABCDE'[i]]:[]):[];
- const multi=q && (q.selection!=='single'||/(?:すべて|全て)選/.test(q.prompt));
+ const tf=isTF(q);
+ const answers=done?q.choices.flatMap((c,i)=>c.correct?[tf?c.text:'ABCDE'[i]]:[]):[];
+ const multi=q && !tf && (q.selection!=='single'||/(?:すべて|全て)選/.test(q.prompt));
 
  app.innerHTML=`<div class="between"><h1 style="margin:0">問題演習</h1><button id="back">出題設定に戻る</button></div>
  <div class="grid"><section class="panel">${q?`<div class="between"><b>第 ${pos+1} 問 <small> / ${n} 問</small></b><span class="tag">${esc([q.category,q.subcategory].filter(Boolean).join(' › '))}</span></div>
- <h2>${esc(q.prompt)}</h2>
+ ${tf?'<p class="muted">次の記述が正しければ○、誤っていれば×を選べ。</p>':''}<h2>${esc(q.prompt)}</h2>
  ${done?'<strong role="status" class="'+(marks[pos]?'right">正解です':'wrong">不正解です')+'　正解は '+ answers.join('・')+'</strong>':''}
- ${q.choices.map((c,i)=>`<button class="choice ${done?(c.correct?'yes':pick.has(i)?'no':''):pick.has(i)?'chosen':''}" data-i="${i}" aria-pressed="${pick.has(i)}" ${done?'disabled':''}><span class="letter">${'ABCDE'[i]}</span><span>${esc(c.text)}${done?`<span class="explain"><b class="${c.correct?'right':'wrong'}">${c.correct?'選ぶべき項目':'選ばない項目'}${pick.has(i)?'（あなたの回答）':''}</b><br>${esc(c.explanation)}</span>`:''}</span></button>`).join('')}
+ ${tf?`<div class="binary">${q.choices.map((c,i)=>`<button type="button" class="choice ${done?(c.correct?'yes':pick.has(i)?'no':''):pick.has(i)?'chosen':''}" data-i="${i}" aria-pressed="${pick.has(i)}" ${done?'disabled':''}><span class="symbol">${c.text}</span><span>${i?'誤り':'正しい'}</span></button>`).join('')}</div>${done?`<div class="feedback"><b>あなたの回答　${q.choices[[...pick][0]].text}</b><br>${esc(q.explanation)}</div>`:''}`:q.choices.map((c,i)=>`<button class="choice ${done?(c.correct?'yes':pick.has(i)?'no':''):pick.has(i)?'chosen':''}" data-i="${i}" aria-pressed="${pick.has(i)}" ${done?'disabled':''}><span class="letter">${'ABCDE'[i]}</span><span>${esc(c.text)}${done?`<span class="explain"><b class="${c.correct?'right':'wrong'}">${c.correct?'選ぶべき項目':'選ばない項目'}${pick.has(i)?'（あなたの回答）':''}</b><br>${esc(c.explanation)}</span>`:''}</span></button>`).join('')}
  <div class="between foot"><small>${done?'解説':'もう一度押すと選択解除'}</small><button class="primary" id="answer" ${!done&&!pick.size?'disabled':''}>${done?(pos===n-1?'結果を見る':'次の問題へ'):'解答する'}</button></div>${done&&q.source?`<p class="muted">${esc(q.source)}</p>`:""}`:
  `<span class="tag">${esc([cat||'全カテゴリ',sub].filter(Boolean).join(' › '))}</span><h2>演習結果　${score} / ${n} 問正解</h2><div class="row"><button id="again">もう一度ランダムに解く</button>${score<n?'<button class="primary" id="retry">今回の誤答を復習</button>':''}</div>`}</section>
  <aside><div class="panel"><b>今回の進捗</b><div class="foot"><b class="num">${marks.length}</b> / ${n} 問</div><div class="bar"><div style="width:${n?100*marks.length/n:0}%"></div></div><div class="between"><span class="right">正解</span><b>${score} 問</b></div><div class="between"><span class="wrong">不正解</span><b>${marks.length-score} 問</b></div><hr><div class="dots">${list.map((_,i)=>'<span class="'+(i===pos?'now ':'')+(i<marks.length?marks[i]?'ok':'bad':'')+'">'+(i+1)+'</span>').join('')}</div><small>誤答の復習には、最後に間違えた問題が残ります。</small></div></aside></div>`;
