@@ -173,7 +173,7 @@
     {
       "id": "phb-01-1",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "中心溝の前方で一次運動野を含む葉はどれか。",
       "choices": [
         {
@@ -207,7 +207,7 @@
     {
       "id": "phb-01-2",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "大脳皮質の機能局在に関して、「後頭葉」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -241,7 +241,7 @@
     {
       "id": "phb-01-3",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "中心溝の後方で一次体性感覚野を含む葉はどれか。",
       "choices": [
         {
@@ -275,7 +275,7 @@
     {
       "id": "phb-01-4",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "大脳皮質の機能局在に関して、「中心溝」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -309,7 +309,7 @@
     {
       "id": "phb-01-5",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "大脳皮質の機能局在について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -343,7 +343,7 @@
     {
       "id": "phb-02-1",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "恐怖条件づけや危険を知らせる刺激の情動評価に関わる神経核群はどれか。",
       "choices": [
         {
@@ -377,7 +377,7 @@
     {
       "id": "phb-02-2",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "記憶・情動と感覚の中継に関して、「小脳」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -411,7 +411,7 @@
     {
       "id": "phb-02-3",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "新しい出来事の記憶や空間学習に特に重要な辺縁系の構造はどれか。",
       "choices": [
         {
@@ -445,7 +445,7 @@
     {
       "id": "phb-02-4",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "記憶・情動と感覚の中継に関して、「視床」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -479,7 +479,7 @@
     {
       "id": "phb-02-5",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "記憶・情動と感覚の中継について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -513,7 +513,7 @@
     {
       "id": "phb-03-1",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "プロラクチン分泌を持続的に抑制するカテコールアミンはどれか。",
       "choices": [
         {
@@ -547,7 +547,7 @@
     {
       "id": "phb-03-2",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "視床下部と下垂体のホルモンに関して、「オキシトシン」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -581,7 +581,7 @@
     {
       "id": "phb-03-3",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "腎集合管で水の再吸収を促進する後葉ホルモンはどれか。",
       "choices": [
         {
@@ -615,7 +615,7 @@
     {
       "id": "phb-03-4",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "視床下部と下垂体のホルモンに関して、「ソマトスタチン」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -649,7 +649,7 @@
     {
       "id": "phb-03-5",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "視床下部と下垂体のホルモンについて、組合せが誤っているものを選べ。",
       "choices": [
         {
@@ -683,7 +683,7 @@
     {
       "id": "phb-03-6",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "視床下部で合成され、下垂体後葉から血中に放出されるホルモンを選べ。",
       "choices": [
         {
@@ -717,7 +717,7 @@
     {
       "id": "phb-04-1",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "中脳と延髄の間で呼吸のパターン調節に関わる部位はどれか。",
       "choices": [
         {
@@ -751,7 +751,7 @@
     {
       "id": "phb-04-2",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "脳幹と覚醒に関して、「延髄」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -785,7 +785,7 @@
     {
       "id": "phb-04-3",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "脳幹から広範な大脳皮質の覚醒水準を保つ投射系はどれか。",
       "choices": [
         {
@@ -819,7 +819,7 @@
     {
       "id": "phb-04-4",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "脳幹と覚醒に関して、「化学受容器引金帯（CTZ）」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -853,7 +853,7 @@
     {
       "id": "phb-04-5",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "脳幹と覚醒について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -887,7 +887,7 @@
     {
       "id": "phb-04-6",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "脳幹を構成する三つの解剖学的区分を選べ。",
       "choices": [
         {
@@ -921,7 +921,7 @@
     {
       "id": "phb-05-1",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "下オリーブ核に由来しプルキンエ細胞へ強い直接入力を送る線維はどれか。",
       "choices": [
         {
@@ -955,7 +955,7 @@
     {
       "id": "phb-05-2",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "小脳皮質の神経回路に関して、「プルキンエ細胞」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -989,7 +989,7 @@
     {
       "id": "phb-05-3",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "小脳糸球体で顆粒細胞へ興奮性入力を送る求心性線維はどれか。",
       "choices": [
         {
@@ -1023,7 +1023,7 @@
     {
       "id": "phb-05-4",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "小脳皮質の神経回路に関して、「ゴルジ細胞」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -1057,7 +1057,7 @@
     {
       "id": "phb-05-5",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "小脳皮質の神経回路について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -1091,7 +1091,7 @@
     {
       "id": "phb-05-6",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "小脳皮質でGABAを放出する抑制性の神経細胞を選べ。",
       "choices": [
         {
@@ -1125,7 +1125,7 @@
     {
       "id": "phb-06-1",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "骨格筋を支配する運動ニューロンの細胞体が集まる灰白質はどれか。",
       "choices": [
         {
@@ -1159,7 +1159,7 @@
     {
       "id": "phb-06-2",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "脊髄の情報伝達に関して、「後角」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -1193,7 +1193,7 @@
     {
       "id": "phb-06-3",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "大脳皮質での意識的な判断を経ずに脊髄の回路で起こる応答はどれか。",
       "choices": [
         {
@@ -1227,7 +1227,7 @@
     {
       "id": "phb-06-4",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "脊髄の情報伝達に関して、「前根」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -1261,7 +1261,7 @@
     {
       "id": "phb-06-5",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "脊髄の情報伝達について、組合せが誤っているものを選べ。",
       "choices": [
         {
@@ -1295,7 +1295,7 @@
     {
       "id": "phb-07-1",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "末梢の有髄神経で一つの髄鞘区間を作る細胞はどれか。",
       "choices": [
         {
@@ -1329,7 +1329,7 @@
     {
       "id": "phb-07-2",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "神経細胞と髄鞘に関して、「樹状突起」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -1363,7 +1363,7 @@
     {
       "id": "phb-07-3",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "髄鞘の切れ目で活動電位が再生される部分はどれか。",
       "choices": [
         {
@@ -1397,7 +1397,7 @@
     {
       "id": "phb-07-4",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "神経細胞と髄鞘に関して、「オリゴデンドロサイト」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -1431,7 +1431,7 @@
     {
       "id": "phb-07-5",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "神経細胞と髄鞘について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -1465,7 +1465,7 @@
     {
       "id": "phb-07-6",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "神経系で髄鞘を形成するグリア細胞を選べ。",
       "choices": [
         {
@@ -1499,7 +1499,7 @@
     {
       "id": "phb-08-1",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "グルタミン酸の脱炭酸により生じる抑制性伝達物質はどれか。",
       "choices": [
         {
@@ -1533,7 +1533,7 @@
     {
       "id": "phb-08-2",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "神経伝達物質の分類に関して、「グリシン」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -1567,7 +1567,7 @@
     {
       "id": "phb-08-3",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "NMDA受容体やAMPA受容体を活性化する興奮性アミノ酸はどれか。",
       "choices": [
         {
@@ -1601,7 +1601,7 @@
     {
       "id": "phb-08-4",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "神経伝達物質の分類に関して、「アセチルコリン」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -1635,7 +1635,7 @@
     {
       "id": "phb-08-5",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "神経伝達物質の分類について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -1669,7 +1669,7 @@
     {
       "id": "phb-08-6",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "成熟した中枢神経系で、固有のイオンチャネル型受容体を介してCl⁻透過性を高める抑制性伝達物質を選べ。",
       "choices": [
         {
@@ -1703,7 +1703,7 @@
     {
       "id": "phb-09-1",
       "category": "薬理学B",
-      "subcategory": "第2回　吸入麻酔薬・全身麻酔の基礎",
+      "subcategory": "麻酔薬",
       "prompt": "過度の麻酔で自発呼吸の停止や高度の循環抑制が起こる段階はどれか。",
       "choices": [
         {
@@ -1737,7 +1737,7 @@
     {
       "id": "phb-09-2",
       "category": "薬理学B",
-      "subcategory": "第2回　吸入麻酔薬・全身麻酔の基礎",
+      "subcategory": "麻酔薬",
       "prompt": "全身麻酔の深度と評価に関して、「最小肺胞濃度（MAC）」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -1771,7 +1771,7 @@
     {
       "id": "phb-09-3",
       "category": "薬理学B",
-      "subcategory": "第2回　吸入麻酔薬・全身麻酔の基礎",
+      "subcategory": "麻酔薬",
       "prompt": "古典的な麻酔深度分類で、麻酔開始から意識消失までの段階はどれか。",
       "choices": [
         {
@@ -1805,7 +1805,7 @@
     {
       "id": "phb-09-4",
       "category": "薬理学B",
-      "subcategory": "第2回　吸入麻酔薬・全身麻酔の基礎",
+      "subcategory": "麻酔薬",
       "prompt": "全身麻酔の深度と評価に関して、「第Ⅱ期（興奮期）」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -1839,7 +1839,7 @@
     {
       "id": "phb-09-5",
       "category": "薬理学B",
-      "subcategory": "第2回　吸入麻酔薬・全身麻酔の基礎",
+      "subcategory": "麻酔薬",
       "prompt": "全身麻酔の深度と評価について、組合せが誤っているものを選べ。",
       "choices": [
         {
@@ -1873,7 +1873,7 @@
     {
       "id": "phb-10-1",
       "category": "薬理学B",
-      "subcategory": "第2回　吸入麻酔薬・全身麻酔の基礎",
+      "subcategory": "麻酔薬",
       "prompt": "血中に多く溶け込み、肺胞分圧が上がるまで時間がかかることを表す性質はどれか。",
       "choices": [
         {
@@ -1907,7 +1907,7 @@
     {
       "id": "phb-10-2",
       "category": "薬理学B",
-      "subcategory": "第2回　吸入麻酔薬・全身麻酔の基礎",
+      "subcategory": "麻酔薬",
       "prompt": "吸入麻酔薬の物性と麻酔の速さに関して、「血液／ガス分配係数が小さい」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -1941,7 +1941,7 @@
     {
       "id": "phb-10-3",
       "category": "薬理学B",
-      "subcategory": "第2回　吸入麻酔薬・全身麻酔の基礎",
+      "subcategory": "麻酔薬",
       "prompt": "他剤より低い肺胞濃度で半数の患者の体動を抑えられる場合にいえることはどれか。",
       "choices": [
         {
@@ -1975,7 +1975,7 @@
     {
       "id": "phb-10-4",
       "category": "薬理学B",
-      "subcategory": "第2回　吸入麻酔薬・全身麻酔の基礎",
+      "subcategory": "麻酔薬",
       "prompt": "吸入麻酔薬の物性と麻酔の速さに関して、「肺胞分圧と動脈血分圧が等しい」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -2009,7 +2009,7 @@
     {
       "id": "phb-10-5",
       "category": "薬理学B",
-      "subcategory": "第2回　吸入麻酔薬・全身麻酔の基礎",
+      "subcategory": "麻酔薬",
       "prompt": "吸入麻酔薬の物性と麻酔の速さについて、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -2043,7 +2043,7 @@
     {
       "id": "phb-11-1",
       "category": "薬理学B",
-      "subcategory": "第2回　吸入麻酔薬・全身麻酔の基礎",
+      "subcategory": "麻酔薬",
       "prompt": "血液への溶解度が低く気道刺激が強いため、国内で麻酔維持に使われる揮発性薬はどれか。",
       "choices": [
         {
@@ -2077,7 +2077,7 @@
     {
       "id": "phb-11-2",
       "category": "薬理学B",
-      "subcategory": "第2回　吸入麻酔薬・全身麻酔の基礎",
+      "subcategory": "麻酔薬",
       "prompt": "吸入麻酔薬の特徴に関して、「亜酸化窒素」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -2111,7 +2111,7 @@
     {
       "id": "phb-11-3",
       "category": "薬理学B",
-      "subcategory": "第2回　吸入麻酔薬・全身麻酔の基礎",
+      "subcategory": "麻酔薬",
       "prompt": "セボフルラン、デスフルランと比べて血液への溶解度が高く、刺激臭を持つハロゲン化エーテルはどれか。",
       "choices": [
         {
@@ -2145,7 +2145,7 @@
     {
       "id": "phb-11-4",
       "category": "薬理学B",
-      "subcategory": "第2回　吸入麻酔薬・全身麻酔の基礎",
+      "subcategory": "麻酔薬",
       "prompt": "吸入麻酔薬の特徴に関して、「セボフルラン」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -2179,7 +2179,7 @@
     {
       "id": "phb-11-5",
       "category": "薬理学B",
-      "subcategory": "第2回　吸入麻酔薬・全身麻酔の基礎",
+      "subcategory": "麻酔薬",
       "prompt": "吸入麻酔薬の特徴について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -2213,7 +2213,7 @@
     {
       "id": "phb-11-6",
       "category": "薬理学B",
-      "subcategory": "第2回　吸入麻酔薬・全身麻酔の基礎",
+      "subcategory": "麻酔薬",
       "prompt": "ハロゲン化エーテル系の揮発性吸入麻酔薬を選べ。",
       "choices": [
         {
@@ -2247,7 +2247,7 @@
     {
       "id": "phb-12-1",
       "category": "薬理学B",
-      "subcategory": "第2回　静脈麻酔薬・麻酔補助薬",
+      "subcategory": "麻酔薬",
       "prompt": "NMDA受容体を非競合的に遮断し、解離性麻酔と鎮痛をもたらす薬はどれか。",
       "choices": [
         {
@@ -2281,7 +2281,7 @@
     {
       "id": "phb-12-2",
       "category": "薬理学B",
-      "subcategory": "第2回　静脈麻酔薬・麻酔補助薬",
+      "subcategory": "麻酔薬",
       "prompt": "静脈麻酔薬の作用と代謝に関して、「レミマゾラム」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -2315,7 +2315,7 @@
     {
       "id": "phb-12-3",
       "category": "薬理学B",
-      "subcategory": "第2回　静脈麻酔薬・麻酔補助薬",
+      "subcategory": "麻酔薬",
       "prompt": "脂肪乳剤として用いられ、速やかな覚醒が特徴のフェノール系静脈麻酔薬はどれか。",
       "choices": [
         {
@@ -2349,7 +2349,7 @@
     {
       "id": "phb-12-4",
       "category": "薬理学B",
-      "subcategory": "第2回　静脈麻酔薬・麻酔補助薬",
+      "subcategory": "麻酔薬",
       "prompt": "静脈麻酔薬の作用と代謝に関して、「ミダゾラム」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -2383,7 +2383,7 @@
     {
       "id": "phb-12-5",
       "category": "薬理学B",
-      "subcategory": "第2回　静脈麻酔薬・麻酔補助薬",
+      "subcategory": "麻酔薬",
       "prompt": "静脈麻酔薬の作用と代謝について、組合せが誤っているものを選べ。",
       "choices": [
         {
@@ -2417,7 +2417,7 @@
     {
       "id": "phb-12-6",
       "category": "薬理学B",
-      "subcategory": "第2回　静脈麻酔薬・麻酔補助薬",
+      "subcategory": "麻酔薬",
       "prompt": "ベンゾジアゼピン結合部位に作用し、フルマゼニルで鎮静作用が拮抗される薬を選べ。",
       "choices": [
         {
@@ -2451,7 +2451,7 @@
     {
       "id": "phb-13-1",
       "category": "薬理学B",
-      "subcategory": "第2回　静脈麻酔薬・麻酔補助薬",
+      "subcategory": "麻酔薬",
       "prompt": "ムスカリン受容体を遮断し、唾液分泌や迷走神経性徐脈を抑える薬はどれか。",
       "choices": [
         {
@@ -2485,7 +2485,7 @@
     {
       "id": "phb-13-2",
       "category": "薬理学B",
-      "subcategory": "第2回　静脈麻酔薬・麻酔補助薬",
+      "subcategory": "麻酔薬",
       "prompt": "神経遮断性麻酔と周術期の薬物に関して、「ロクロニウム」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -2519,7 +2519,7 @@
     {
       "id": "phb-13-3",
       "category": "薬理学B",
-      "subcategory": "第2回　静脈麻酔薬・麻酔補助薬",
+      "subcategory": "麻酔薬",
       "prompt": "古典的な神経遮断性麻酔でフェンタニルと組み合わせるブチロフェノン系薬はどれか。",
       "choices": [
         {
@@ -2553,7 +2553,7 @@
     {
       "id": "phb-13-4",
       "category": "薬理学B",
-      "subcategory": "第2回　静脈麻酔薬・麻酔補助薬",
+      "subcategory": "麻酔薬",
       "prompt": "神経遮断性麻酔と周術期の薬物に関して、「フェンタニル」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -2587,7 +2587,7 @@
     {
       "id": "phb-13-5",
       "category": "薬理学B",
-      "subcategory": "第2回　静脈麻酔薬・麻酔補助薬",
+      "subcategory": "麻酔薬",
       "prompt": "神経遮断性麻酔と周術期の薬物について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -2621,7 +2621,7 @@
     {
       "id": "phb-13-6",
       "category": "薬理学B",
-      "subcategory": "第2回　静脈麻酔薬・麻酔補助薬",
+      "subcategory": "麻酔薬",
       "prompt": "古典的な神経遮断性鎮痛法（NLA）の基本となる薬物の組合せを選べ。",
       "choices": [
         {
@@ -2655,7 +2655,7 @@
     {
       "id": "phb-14-1",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "視交叉上核でメラトニンの作用を受ける受容体はどれか。",
       "choices": [
         {
@@ -2689,7 +2689,7 @@
     {
       "id": "phb-14-2",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "睡眠と鎮静の標的に関して、「GABA-A受容体」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -2723,7 +2723,7 @@
     {
       "id": "phb-14-3",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "デクスメデトミジンが刺激して青斑核の活動を抑える受容体はどれか。",
       "choices": [
         {
@@ -2757,7 +2757,7 @@
     {
       "id": "phb-14-4",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "睡眠と鎮静の標的に関して、「OX₁・OX₂受容体」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -2791,7 +2791,7 @@
     {
       "id": "phb-14-5",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "睡眠と鎮静の標的について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -2825,7 +2825,7 @@
     {
       "id": "phb-15-1",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "講義で中時間型に分類され、抗てんかん作用も持つ薬はどれか。",
       "choices": [
         {
@@ -2859,7 +2859,7 @@
     {
       "id": "phb-15-2",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "催眠薬の作用時間と副作用に関して、「フルラゼパム」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -2893,7 +2893,7 @@
     {
       "id": "phb-15-3",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "非ベンゾジアゼピン系のイミダゾピリジン誘導体でω₁選択性が高い薬はどれか。",
       "choices": [
         {
@@ -2927,7 +2927,7 @@
     {
       "id": "phb-15-4",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "催眠薬の作用時間と副作用に関して、「エチゾラム」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -2961,7 +2961,7 @@
     {
       "id": "phb-15-5",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "催眠薬の作用時間と副作用について、組合せが誤っているものを選べ。",
       "choices": [
         {
@@ -2995,7 +2995,7 @@
     {
       "id": "phb-15-6",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "講義の作用時間分類で、超短時間型の催眠薬に該当するものを選べ。",
       "choices": [
         {
@@ -3029,7 +3029,7 @@
     {
       "id": "phb-16-1",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "催眠薬の中止後、一時的に治療開始前より眠れなくなる現象はどれか。",
       "choices": [
         {
@@ -3063,7 +3063,7 @@
     {
       "id": "phb-16-2",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "睡眠薬に関連する現象に関して、「耐性」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -3097,7 +3097,7 @@
     {
       "id": "phb-16-3",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "薬に身体が適応し、急な中止で離脱症状が生じる状態はどれか。",
       "choices": [
         {
@@ -3131,7 +3131,7 @@
     {
       "id": "phb-16-4",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "睡眠薬に関連する現象に関して、「前向性健忘」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -3165,7 +3165,7 @@
     {
       "id": "phb-16-5",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "睡眠薬に関連する現象について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -3199,7 +3199,7 @@
     {
       "id": "phb-17-1",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "国内でスボレキサントに続いて登場したオレキシン受容体拮抗薬はどれか。",
       "choices": [
         {
@@ -3233,7 +3233,7 @@
     {
       "id": "phb-17-2",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "ベンゾジアゼピン系以外の薬と拮抗薬に関して、「フルマゼニル」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -3267,7 +3267,7 @@
     {
       "id": "phb-17-3",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "体内でトリクロロエタノールに変換される古典的な催眠薬はどれか。",
       "choices": [
         {
@@ -3301,7 +3301,7 @@
     {
       "id": "phb-17-4",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "ベンゾジアゼピン系以外の薬と拮抗薬に関して、「ラメルテオン」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -3335,7 +3335,7 @@
     {
       "id": "phb-17-5",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "ベンゾジアゼピン系以外の薬と拮抗薬について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -3369,7 +3369,7 @@
     {
       "id": "phb-17-6",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "オレキシンによる覚醒維持を受容体の遮断によって弱める薬を選べ。",
       "choices": [
         {
@@ -3403,7 +3403,7 @@
     {
       "id": "phb-18-1",
       "category": "薬理学B",
-      "subcategory": "第3回　抗不安薬",
+      "subcategory": "抗不安薬",
       "prompt": "侵入的な考えを打ち消すために手洗いや確認を何度も繰り返す病態はどれか。",
       "choices": [
         {
@@ -3437,7 +3437,7 @@
     {
       "id": "phb-18-2",
       "category": "薬理学B",
-      "subcategory": "第3回　抗不安薬",
+      "subcategory": "抗不安薬",
       "prompt": "不安に関連する症状の区別に関して、「パニック症」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -3471,7 +3471,7 @@
     {
       "id": "phb-18-3",
       "category": "薬理学B",
-      "subcategory": "第3回　抗不安薬",
+      "subcategory": "抗不安薬",
       "prompt": "生命を脅かす体験の後に再体験・回避・過覚醒などが持続する病態はどれか。",
       "choices": [
         {
@@ -3505,7 +3505,7 @@
     {
       "id": "phb-18-4",
       "category": "薬理学B",
-      "subcategory": "第3回　抗不安薬",
+      "subcategory": "抗不安薬",
       "prompt": "不安に関連する症状の区別に関して、「社交不安症」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -3539,7 +3539,7 @@
     {
       "id": "phb-18-5",
       "category": "薬理学B",
-      "subcategory": "第3回　抗不安薬",
+      "subcategory": "抗不安薬",
       "prompt": "不安に関連する症状の区別について、組合せが誤っているものを選べ。",
       "choices": [
         {
@@ -3573,7 +3573,7 @@
     {
       "id": "phb-19-1",
       "category": "薬理学B",
-      "subcategory": "第3回　抗不安薬",
+      "subcategory": "抗不安薬",
       "prompt": "ベンゾジアゼピン系薬による鎮静に拮抗する薬はどれか。",
       "choices": [
         {
@@ -3607,7 +3607,7 @@
     {
       "id": "phb-19-2",
       "category": "薬理学B",
-      "subcategory": "第3回　抗不安薬",
+      "subcategory": "抗不安薬",
       "prompt": "不安を軽減する薬の作用点に関して、「ヒドロキシジン」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -3641,7 +3641,7 @@
     {
       "id": "phb-19-3",
       "category": "薬理学B",
-      "subcategory": "第3回　抗不安薬",
+      "subcategory": "抗不安薬",
       "prompt": "セロトニントランスポーターを選択的に阻害する薬物群はどれか。",
       "choices": [
         {
@@ -3675,7 +3675,7 @@
     {
       "id": "phb-19-4",
       "category": "薬理学B",
-      "subcategory": "第3回　抗不安薬",
+      "subcategory": "抗不安薬",
       "prompt": "不安を軽減する薬の作用点に関して、「ジアゼパム」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -3709,7 +3709,7 @@
     {
       "id": "phb-19-5",
       "category": "薬理学B",
-      "subcategory": "第3回　抗不安薬",
+      "subcategory": "抗不安薬",
       "prompt": "不安を軽減する薬の作用点について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -3743,7 +3743,7 @@
     {
       "id": "phb-19-6",
       "category": "薬理学B",
-      "subcategory": "第3回　抗不安薬",
+      "subcategory": "抗不安薬",
       "prompt": "セロトニンの再取り込み阻害または5-HT₁A受容体への部分作動により、時間をかけて抗不安効果を示すものを選べ。",
       "choices": [
         {
@@ -3777,7 +3777,7 @@
     {
       "id": "phb-20-1",
       "category": "薬理学B",
-      "subcategory": "第3回　抗不安薬",
+      "subcategory": "抗不安薬",
       "prompt": "放出された5-HTを神経終末へ回収する膜タンパク質はどれか。",
       "choices": [
         {
@@ -3811,7 +3811,7 @@
     {
       "id": "phb-20-2",
       "category": "薬理学B",
-      "subcategory": "第3回　抗不安薬",
+      "subcategory": "抗不安薬",
       "prompt": "セロトニン神経と抑制性伝達に関して、「GABA結合部位」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -3845,7 +3845,7 @@
     {
       "id": "phb-20-3",
       "category": "薬理学B",
-      "subcategory": "第3回　抗不安薬",
+      "subcategory": "抗不安薬",
       "prompt": "投射先でタンドスピロンが刺激し、標的ニューロンの過活動を抑える受容体はどれか。",
       "choices": [
         {
@@ -3879,7 +3879,7 @@
     {
       "id": "phb-20-4",
       "category": "薬理学B",
-      "subcategory": "第3回　抗不安薬",
+      "subcategory": "抗不安薬",
       "prompt": "セロトニン神経と抑制性伝達に関して、「ベンゾジアゼピン結合部位」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -3913,7 +3913,7 @@
     {
       "id": "phb-20-5",
       "category": "薬理学B",
-      "subcategory": "第3回　抗不安薬",
+      "subcategory": "抗不安薬",
       "prompt": "セロトニン神経と抑制性伝達について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -3947,7 +3947,7 @@
     {
       "id": "phb-20-6",
       "category": "薬理学B",
-      "subcategory": "第3回　抗不安薬",
+      "subcategory": "抗不安薬",
       "prompt": "Gi/oタンパク質と共役し、タンドスピロンが作用する受容体を選べ。",
       "choices": [
         {
@@ -3981,7 +3981,7 @@
     {
       "id": "phb-21-1",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "一側の焦点症状から両側の強直と間代運動に進展する発作はどれか。",
       "choices": [
         {
@@ -4015,7 +4015,7 @@
     {
       "id": "phb-21-2",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "発作型の識別に関して、「焦点意識保持発作」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -4049,7 +4049,7 @@
     {
       "id": "phb-21-3",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "電撃のように短い筋収縮で腕などが瞬間的に跳ねる発作はどれか。",
       "choices": [
         {
@@ -4083,7 +4083,7 @@
     {
       "id": "phb-21-4",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "発作型の識別に関して、「焦点意識減損発作」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -4117,7 +4117,7 @@
     {
       "id": "phb-21-5",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "発作型の識別について、組合せが誤っているものを選べ。",
       "choices": [
         {
@@ -4151,7 +4151,7 @@
     {
       "id": "phb-21-6",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "発作の始まりが片側大脳半球内のネットワークにあると分類される発作を選べ。",
       "choices": [
         {
@@ -4185,7 +4185,7 @@
     {
       "id": "phb-22-1",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "GABA系への作用とイオンチャネルへの作用を併せ持つ広域抗てんかん薬はどれか。",
       "choices": [
         {
@@ -4219,7 +4219,7 @@
     {
       "id": "phb-22-2",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "抗てんかん薬と代謝物に関して、「フェノバルビタール」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -4253,7 +4253,7 @@
     {
       "id": "phb-22-3",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "代謝によってフェノバルビタールとフェニルエチルマロンアミドを生じる薬はどれか。",
       "choices": [
         {
@@ -4287,7 +4287,7 @@
     {
       "id": "phb-22-4",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "抗てんかん薬と代謝物に関して、「フェニトイン」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -4321,7 +4321,7 @@
     {
       "id": "phb-22-5",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "抗てんかん薬と代謝物について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -4355,7 +4355,7 @@
     {
       "id": "phb-23-1",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "Na⁺チャネルとT型Ca²⁺チャネルを抑え、パーキンソン病にも用いられる薬はどれか。",
       "choices": [
         {
@@ -4389,7 +4389,7 @@
     {
       "id": "phb-23-2",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "発作型とイオンチャネルに関して、「トリメタジオン」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -4423,7 +4423,7 @@
     {
       "id": "phb-23-3",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "電位依存性Na⁺チャネルの緩徐な不活化を促進する薬はどれか。",
       "choices": [
         {
@@ -4457,7 +4457,7 @@
     {
       "id": "phb-23-4",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "発作型とイオンチャネルに関して、「エトスクシミド」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -4491,7 +4491,7 @@
     {
       "id": "phb-23-5",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "発作型とイオンチャネルについて、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -4525,7 +4525,7 @@
     {
       "id": "phb-23-6",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "講義で欠神発作に有効とされ、強直間代発作を悪化させうる薬として挙げられたものを選べ。",
       "choices": [
         {
@@ -4559,7 +4559,7 @@
     {
       "id": "phb-24-1",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "炭酸脱水酵素を阻害し、緑内障治療薬や利尿薬としても用いられる薬はどれか。",
       "choices": [
         {
@@ -4593,7 +4593,7 @@
     {
       "id": "phb-24-2",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "ベンゾジアゼピン系と補助療法に関して、「ジアゼパム」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -4627,7 +4627,7 @@
     {
       "id": "phb-24-3",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "ミオクロニー発作に対する代表的なニトロベンゾジアゼピン系薬はどれか。",
       "choices": [
         {
@@ -4661,7 +4661,7 @@
     {
       "id": "phb-24-4",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "ベンゾジアゼピン系と補助療法に関して、「クロバザム」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -4695,7 +4695,7 @@
     {
       "id": "phb-24-5",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "ベンゾジアゼピン系と補助療法について、組合せが誤っているものを選べ。",
       "choices": [
         {
@@ -4729,7 +4729,7 @@
     {
       "id": "phb-24-6",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "GABA-A受容体のベンゾジアゼピン結合部位に作用する抗てんかん薬を選べ。",
       "choices": [
         {
@@ -4763,7 +4763,7 @@
     {
       "id": "phb-25-1",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "Na⁺チャネルを抑えてグルタミン酸放出を減らすトリアジン系薬はどれか。",
       "choices": [
         {
@@ -4797,7 +4797,7 @@
     {
       "id": "phb-25-2",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "新しい抗てんかん薬の標的に関して、「トピラマート」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -4831,7 +4831,7 @@
     {
       "id": "phb-25-3",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "シナプス小胞タンパク質SV2Aに結合する薬はどれか。",
       "choices": [
         {
@@ -4865,7 +4865,7 @@
     {
       "id": "phb-25-4",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "新しい抗てんかん薬の標的に関して、「ペランパネル」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -4899,7 +4899,7 @@
     {
       "id": "phb-25-5",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "新しい抗てんかん薬の標的について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -4933,7 +4933,7 @@
     {
       "id": "phb-25-6",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "AMPA受容体を介する興奮性伝達を受容体レベルで抑制する薬を選べ。",
       "choices": [
         {
@@ -4967,7 +4967,7 @@
     {
       "id": "phb-26-1",
       "category": "薬理学B",
-      "subcategory": "第4回　痛覚伝達と鎮痛の生理",
+      "subcategory": "鎮痛薬",
       "prompt": "指先などの無毛部で軽い接触の変化を検出する機械受容器はどれか。",
       "choices": [
         {
@@ -5001,7 +5001,7 @@
     {
       "id": "phb-26-2",
       "category": "薬理学B",
-      "subcategory": "第4回　痛覚伝達と鎮痛の生理",
+      "subcategory": "鎮痛薬",
       "prompt": "侵害刺激と末梢神経に関して、「ポリモーダル侵害受容器」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -5035,7 +5035,7 @@
     {
       "id": "phb-26-3",
       "category": "薬理学B",
-      "subcategory": "第4回　痛覚伝達と鎮痛の生理",
+      "subcategory": "鎮痛薬",
       "prompt": "通常は軽い触刺激や圧刺激を速く伝える太い有髄線維はどれか。",
       "choices": [
         {
@@ -5069,7 +5069,7 @@
     {
       "id": "phb-26-4",
       "category": "薬理学B",
-      "subcategory": "第4回　痛覚伝達と鎮痛の生理",
+      "subcategory": "鎮痛薬",
       "prompt": "侵害刺激と末梢神経に関して、「C線維」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -5103,7 +5103,7 @@
     {
       "id": "phb-26-5",
       "category": "薬理学B",
-      "subcategory": "第4回　痛覚伝達と鎮痛の生理",
+      "subcategory": "鎮痛薬",
       "prompt": "侵害刺激と末梢神経について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -5137,7 +5137,7 @@
     {
       "id": "phb-26-6",
       "category": "薬理学B",
-      "subcategory": "第4回　痛覚伝達と鎮痛の生理",
+      "subcategory": "鎮痛薬",
       "prompt": "通常の侵害刺激に対して一次痛または二次痛を伝える代表的な末梢神経線維を選べ。",
       "choices": [
         {
@@ -5171,7 +5171,7 @@
     {
       "id": "phb-27-1",
       "category": "薬理学B",
-      "subcategory": "第4回　痛覚伝達と鎮痛の生理",
+      "subcategory": "鎮痛薬",
       "prompt": "中脳にあり、脳幹を介して下行性疼痛調節を開始する代表的な領域はどれか。",
       "choices": [
         {
@@ -5205,7 +5205,7 @@
     {
       "id": "phb-27-2",
       "category": "薬理学B",
-      "subcategory": "第4回　痛覚伝達と鎮痛の生理",
+      "subcategory": "鎮痛薬",
       "prompt": "上行性痛覚伝導路に関して、「一次体性感覚野」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -5239,7 +5239,7 @@
     {
       "id": "phb-27-3",
       "category": "薬理学B",
-      "subcategory": "第4回　痛覚伝達と鎮痛の生理",
+      "subcategory": "鎮痛薬",
       "prompt": "体幹からの一次侵害受容ニューロンが二次ニューロンに情報を渡す灰白質はどれか。",
       "choices": [
         {
@@ -5273,7 +5273,7 @@
     {
       "id": "phb-27-4",
       "category": "薬理学B",
-      "subcategory": "第4回　痛覚伝達と鎮痛の生理",
+      "subcategory": "鎮痛薬",
       "prompt": "上行性痛覚伝導路に関して、「視床」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -5307,7 +5307,7 @@
     {
       "id": "phb-27-5",
       "category": "薬理学B",
-      "subcategory": "第4回　痛覚伝達と鎮痛の生理",
+      "subcategory": "鎮痛薬",
       "prompt": "上行性痛覚伝導路について、組合せが誤っているものを選べ。",
       "choices": [
         {
@@ -5341,7 +5341,7 @@
     {
       "id": "phb-28-1",
       "category": "薬理学B",
-      "subcategory": "第4回　痛覚伝達と鎮痛の生理",
+      "subcategory": "鎮痛薬",
       "prompt": "青斑核などに由来し、脊髄後角のα₂受容体を介して痛覚を抑制する物質はどれか。",
       "choices": [
         {
@@ -5375,7 +5375,7 @@
     {
       "id": "phb-28-2",
       "category": "薬理学B",
-      "subcategory": "第4回　痛覚伝達と鎮痛の生理",
+      "subcategory": "鎮痛薬",
       "prompt": "疼痛調節に働く伝達物質に関して、「グルタミン酸」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -5409,7 +5409,7 @@
     {
       "id": "phb-28-3",
       "category": "薬理学B",
-      "subcategory": "第4回　痛覚伝達と鎮痛の生理",
+      "subcategory": "鎮痛薬",
       "prompt": "一次求心性線維から放出されNK₁受容体を刺激するペプチドはどれか。",
       "choices": [
         {
@@ -5443,7 +5443,7 @@
     {
       "id": "phb-28-4",
       "category": "薬理学B",
-      "subcategory": "第4回　痛覚伝達と鎮痛の生理",
+      "subcategory": "鎮痛薬",
       "prompt": "疼痛調節に働く伝達物質に関して、「セロトニン」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -5477,7 +5477,7 @@
     {
       "id": "phb-28-5",
       "category": "薬理学B",
-      "subcategory": "第4回　痛覚伝達と鎮痛の生理",
+      "subcategory": "鎮痛薬",
       "prompt": "疼痛調節に働く伝達物質について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -5511,7 +5511,7 @@
     {
       "id": "phb-28-6",
       "category": "薬理学B",
-      "subcategory": "第4回　痛覚伝達と鎮痛の生理",
+      "subcategory": "鎮痛薬",
       "prompt": "下行性疼痛抑制に関わり、SNRIによる再取り込み阻害の対象となるモノアミンを選べ。",
       "choices": [
         {
@@ -5545,7 +5545,7 @@
     {
       "id": "phb-29-1",
       "category": "薬理学B",
-      "subcategory": "第4回　麻薬性鎮痛薬",
+      "subcategory": "鎮痛薬",
       "prompt": "ATPからcAMPを作る酵素に対するオピオイドの急性作用はどれか。",
       "choices": [
         {
@@ -5579,7 +5579,7 @@
     {
       "id": "phb-29-2",
       "category": "薬理学B",
-      "subcategory": "第4回　麻薬性鎮痛薬",
+      "subcategory": "鎮痛薬",
       "prompt": "オピオイド受容体の細胞内シグナルに関して、「K⁺チャネルの開口」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -5613,7 +5613,7 @@
     {
       "id": "phb-29-3",
       "category": "薬理学B",
-      "subcategory": "第4回　麻薬性鎮痛薬",
+      "subcategory": "鎮痛薬",
       "prompt": "μ受容体に作動薬が結合した直後に起こる共役タンパク質の変化はどれか。",
       "choices": [
         {
@@ -5647,7 +5647,7 @@
     {
       "id": "phb-29-4",
       "category": "薬理学B",
-      "subcategory": "第4回　麻薬性鎮痛薬",
+      "subcategory": "鎮痛薬",
       "prompt": "オピオイド受容体の細胞内シグナルに関して、「興奮性伝達物質の放出低下」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -5681,7 +5681,7 @@
     {
       "id": "phb-29-5",
       "category": "薬理学B",
-      "subcategory": "第4回　麻薬性鎮痛薬",
+      "subcategory": "鎮痛薬",
       "prompt": "オピオイド受容体の細胞内シグナルについて、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -5715,7 +5715,7 @@
     {
       "id": "phb-29-6",
       "category": "薬理学B",
-      "subcategory": "第4回　麻薬性鎮痛薬",
+      "subcategory": "鎮痛薬",
       "prompt": "オピオイド受容体刺激による鎮痛機序のうち、イオンチャネル自体の機能変化を選べ。",
       "choices": [
         {
@@ -5749,7 +5749,7 @@
     {
       "id": "phb-30-1",
       "category": "薬理学B",
-      "subcategory": "第4回　麻薬性鎮痛薬",
+      "subcategory": "鎮痛薬",
       "prompt": "腸管神経からのアセチルコリン放出が抑えられ、内容物の移動が遅れる副作用はどれか。",
       "choices": [
         {
@@ -5783,7 +5783,7 @@
     {
       "id": "phb-30-2",
       "category": "薬理学B",
-      "subcategory": "第4回　麻薬性鎮痛薬",
+      "subcategory": "鎮痛薬",
       "prompt": "モルヒネの薬理作用に関して、「鎮咳」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -5817,7 +5817,7 @@
     {
       "id": "phb-30-3",
       "category": "薬理学B",
-      "subcategory": "第4回　麻薬性鎮痛薬",
+      "subcategory": "鎮痛薬",
       "prompt": "延髄の呼吸中枢でCO₂への応答が弱まり、換気量が低下する作用はどれか。",
       "choices": [
         {
@@ -5851,7 +5851,7 @@
     {
       "id": "phb-30-4",
       "category": "薬理学B",
-      "subcategory": "第4回　麻薬性鎮痛薬",
+      "subcategory": "鎮痛薬",
       "prompt": "モルヒネの薬理作用に関して、「縮瞳」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -5885,7 +5885,7 @@
     {
       "id": "phb-30-5",
       "category": "薬理学B",
-      "subcategory": "第4回　麻薬性鎮痛薬",
+      "subcategory": "鎮痛薬",
       "prompt": "モルヒネの薬理作用について、組合せが誤っているものを選べ。",
       "choices": [
         {
@@ -5919,7 +5919,7 @@
     {
       "id": "phb-30-6",
       "category": "薬理学B",
-      "subcategory": "第4回　麻薬性鎮痛薬",
+      "subcategory": "鎮痛薬",
       "prompt": "オピオイド急性中毒の古典的な三徴のうち、意識障害以外の二つを選べ。",
       "choices": [
         {
@@ -5953,7 +5953,7 @@
     {
       "id": "phb-31-1",
       "category": "薬理学B",
-      "subcategory": "第4回　麻薬性鎮痛薬",
+      "subcategory": "鎮痛薬",
       "prompt": "μ受容体作動作用とNMDA受容体拮抗作用を併せ持つ合成オピオイドはどれか。",
       "choices": [
         {
@@ -5987,7 +5987,7 @@
     {
       "id": "phb-31-2",
       "category": "薬理学B",
-      "subcategory": "第4回　麻薬性鎮痛薬",
+      "subcategory": "鎮痛薬",
       "prompt": "オピオイドの代謝と作用時間に関して、「フェンタニル」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -6021,7 +6021,7 @@
     {
       "id": "phb-31-3",
       "category": "薬理学B",
-      "subcategory": "第4回　麻薬性鎮痛薬",
+      "subcategory": "鎮痛薬",
       "prompt": "CYP2D6により一部がモルヒネへ変換され、鎮咳にも用いられる薬はどれか。",
       "choices": [
         {
@@ -6055,7 +6055,7 @@
     {
       "id": "phb-31-4",
       "category": "薬理学B",
-      "subcategory": "第4回　麻薬性鎮痛薬",
+      "subcategory": "鎮痛薬",
       "prompt": "オピオイドの代謝と作用時間に関して、「レミフェンタニル」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -6089,7 +6089,7 @@
     {
       "id": "phb-31-5",
       "category": "薬理学B",
-      "subcategory": "第4回　麻薬性鎮痛薬",
+      "subcategory": "鎮痛薬",
       "prompt": "オピオイドの代謝と作用時間について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -6123,7 +6123,7 @@
     {
       "id": "phb-32-1",
       "category": "薬理学B",
-      "subcategory": "第4回　オピオイド関連薬・拮抗薬",
+      "subcategory": "鎮痛薬",
       "prompt": "弱いμ受容体作用とセロトニン・ノルアドレナリン再取り込み阻害を併せ持つ鎮痛薬はどれか。",
       "choices": [
         {
@@ -6157,7 +6157,7 @@
     {
       "id": "phb-32-2",
       "category": "薬理学B",
-      "subcategory": "第4回　オピオイド関連薬・拮抗薬",
+      "subcategory": "鎮痛薬",
       "prompt": "オピオイド受容体に対する作用の違いに関して、「ナロキソン」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -6191,7 +6191,7 @@
     {
       "id": "phb-32-3",
       "category": "薬理学B",
-      "subcategory": "第4回　オピオイド関連薬・拮抗薬",
+      "subcategory": "鎮痛薬",
       "prompt": "μ受容体に高い親和性を持つ部分作動薬で、κ受容体には拮抗する薬はどれか。",
       "choices": [
         {
@@ -6225,7 +6225,7 @@
     {
       "id": "phb-32-4",
       "category": "薬理学B",
-      "subcategory": "第4回　オピオイド関連薬・拮抗薬",
+      "subcategory": "鎮痛薬",
       "prompt": "オピオイド受容体に対する作用の違いに関して、「ナルデメジン」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -6259,7 +6259,7 @@
     {
       "id": "phb-32-5",
       "category": "薬理学B",
-      "subcategory": "第4回　オピオイド関連薬・拮抗薬",
+      "subcategory": "鎮痛薬",
       "prompt": "オピオイド受容体に対する作用の違いについて、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -6293,7 +6293,7 @@
     {
       "id": "phb-32-6",
       "category": "薬理学B",
-      "subcategory": "第4回　オピオイド関連薬・拮抗薬",
+      "subcategory": "鎮痛薬",
       "prompt": "鎮痛を目的とした作動作用を持たず、オピオイドの有害作用を受容体遮断によって軽減する薬を選べ。",
       "choices": [
         {
@@ -6327,7 +6327,7 @@
     {
       "id": "phb-33-1",
       "category": "薬理学B",
-      "subcategory": "第4回　オピオイド関連薬・拮抗薬",
+      "subcategory": "鎮痛薬",
       "prompt": "第3段階の代表となるアヘンアルカロイドの強オピオイドはどれか。",
       "choices": [
         {
@@ -6361,7 +6361,7 @@
     {
       "id": "phb-33-2",
       "category": "薬理学B",
-      "subcategory": "第4回　オピオイド関連薬・拮抗薬",
+      "subcategory": "鎮痛薬",
       "prompt": "古典的なWHO三段階除痛ラダーに関して、「トラマドール」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -6395,7 +6395,7 @@
     {
       "id": "phb-33-3",
       "category": "薬理学B",
-      "subcategory": "第4回　オピオイド関連薬・拮抗薬",
+      "subcategory": "鎮痛薬",
       "prompt": "第1段階から用いる非オピオイドで末梢の抗炎症作用が弱い薬はどれか。",
       "choices": [
         {
@@ -6429,7 +6429,7 @@
     {
       "id": "phb-33-4",
       "category": "薬理学B",
-      "subcategory": "第4回　オピオイド関連薬・拮抗薬",
+      "subcategory": "鎮痛薬",
       "prompt": "古典的なWHO三段階除痛ラダーに関して、「コデイン」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -6463,7 +6463,7 @@
     {
       "id": "phb-33-5",
       "category": "薬理学B",
-      "subcategory": "第4回　オピオイド関連薬・拮抗薬",
+      "subcategory": "鎮痛薬",
       "prompt": "古典的なWHO三段階除痛ラダーについて、組合せが誤っているものを選べ。",
       "choices": [
         {
@@ -6497,7 +6497,7 @@
     {
       "id": "phb-33-6",
       "category": "薬理学B",
-      "subcategory": "第4回　オピオイド関連薬・拮抗薬",
+      "subcategory": "鎮痛薬",
       "prompt": "講義で扱う古典的な三段階除痛ラダーで、第2段階に位置づけられる弱オピオイドを選べ。",
       "choices": [
         {
@@ -6531,7 +6531,7 @@
     {
       "id": "phb-34-1",
       "category": "薬理学B",
-      "subcategory": "第4回　解熱鎮痛薬・NSAIDs",
+      "subcategory": "鎮痛薬",
       "prompt": "通常の使用量では抗炎症作用が弱く、過量でNAPQIによる肝障害が問題となる薬はどれか。",
       "choices": [
         {
@@ -6565,7 +6565,7 @@
     {
       "id": "phb-34-2",
       "category": "薬理学B",
-      "subcategory": "第4回　解熱鎮痛薬・NSAIDs",
+      "subcategory": "鎮痛薬",
       "prompt": "解熱鎮痛薬と抗炎症作用に関して、「イブプロフェン」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -6599,7 +6599,7 @@
     {
       "id": "phb-34-3",
       "category": "薬理学B",
-      "subcategory": "第4回　解熱鎮痛薬・NSAIDs",
+      "subcategory": "鎮痛薬",
       "prompt": "COXをアセチル化して不可逆的に阻害するサリチル酸系薬はどれか。",
       "choices": [
         {
@@ -6633,7 +6633,7 @@
     {
       "id": "phb-34-4",
       "category": "薬理学B",
-      "subcategory": "第4回　解熱鎮痛薬・NSAIDs",
+      "subcategory": "鎮痛薬",
       "prompt": "解熱鎮痛薬と抗炎症作用に関して、「インドメタシン」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -6667,7 +6667,7 @@
     {
       "id": "phb-34-5",
       "category": "薬理学B",
-      "subcategory": "第4回　解熱鎮痛薬・NSAIDs",
+      "subcategory": "鎮痛薬",
       "prompt": "解熱鎮痛薬と抗炎症作用について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -6701,7 +6701,7 @@
     {
       "id": "phb-34-6",
       "category": "薬理学B",
-      "subcategory": "第4回　解熱鎮痛薬・NSAIDs",
+      "subcategory": "鎮痛薬",
       "prompt": "講義で末梢の抗炎症作用を持つ代表的なNSAIDsとして挙げられたものを選べ。",
       "choices": [
         {
@@ -6735,7 +6735,7 @@
     {
       "id": "phb-35-1",
       "category": "薬理学B",
-      "subcategory": "第4回　解熱鎮痛薬・NSAIDs",
+      "subcategory": "鎮痛薬",
       "prompt": "肝臓でNAPQIと抱合して無毒化するトリペプチドはどれか。",
       "choices": [
         {
@@ -6769,7 +6769,7 @@
     {
       "id": "phb-35-2",
       "category": "薬理学B",
-      "subcategory": "第4回　解熱鎮痛薬・NSAIDs",
+      "subcategory": "鎮痛薬",
       "prompt": "解熱鎮痛薬の代謝と炎症性メディエーターに関して、「NAPQI」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -6803,7 +6803,7 @@
     {
       "id": "phb-35-3",
       "category": "薬理学B",
-      "subcategory": "第4回　解熱鎮痛薬・NSAIDs",
+      "subcategory": "鎮痛薬",
       "prompt": "アセトアミノフェンから反応性代謝物を生成する主な薬物代謝酵素はどれか。",
       "choices": [
         {
@@ -6837,7 +6837,7 @@
     {
       "id": "phb-35-4",
       "category": "薬理学B",
-      "subcategory": "第4回　解熱鎮痛薬・NSAIDs",
+      "subcategory": "鎮痛薬",
       "prompt": "解熱鎮痛薬の代謝と炎症性メディエーターに関して、「シクロオキシゲナーゼ（COX）」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -6871,7 +6871,7 @@
     {
       "id": "phb-35-5",
       "category": "薬理学B",
-      "subcategory": "第4回　解熱鎮痛薬・NSAIDs",
+      "subcategory": "鎮痛薬",
       "prompt": "解熱鎮痛薬の代謝と炎症性メディエーターについて、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -6905,7 +6905,7 @@
     {
       "id": "phb-36-1",
       "category": "薬理学B",
-      "subcategory": "第4回　神経障害性疼痛治療薬",
+      "subcategory": "鎮痛薬",
       "prompt": "モノアミン再取り込みを阻害し、抗コリン作用も示す三環系抗うつ薬はどれか。",
       "choices": [
         {
@@ -6939,7 +6939,7 @@
     {
       "id": "phb-36-2",
       "category": "薬理学B",
-      "subcategory": "第4回　神経障害性疼痛治療薬",
+      "subcategory": "鎮痛薬",
       "prompt": "神経障害性疼痛に使われる薬の標的に関して、「エパルレスタット」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -6973,7 +6973,7 @@
     {
       "id": "phb-36-3",
       "category": "薬理学B",
-      "subcategory": "第4回　神経障害性疼痛治療薬",
+      "subcategory": "鎮痛薬",
       "prompt": "セロトニンとノルアドレナリンの再取り込みを阻害するSNRIはどれか。",
       "choices": [
         {
@@ -7007,7 +7007,7 @@
     {
       "id": "phb-36-4",
       "category": "薬理学B",
-      "subcategory": "第4回　神経障害性疼痛治療薬",
+      "subcategory": "鎮痛薬",
       "prompt": "神経障害性疼痛に使われる薬の標的に関して、「メコバラミン」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -7041,7 +7041,7 @@
     {
       "id": "phb-36-5",
       "category": "薬理学B",
-      "subcategory": "第4回　神経障害性疼痛治療薬",
+      "subcategory": "鎮痛薬",
       "prompt": "神経障害性疼痛に使われる薬の標的について、組合せが誤っているものを選べ。",
       "choices": [
         {
@@ -7075,7 +7075,7 @@
     {
       "id": "phb-36-6",
       "category": "薬理学B",
-      "subcategory": "第4回　神経障害性疼痛治療薬",
+      "subcategory": "鎮痛薬",
       "prompt": "モノアミンの再取り込みを抑えて下行性疼痛抑制系を強める抗うつ薬を選べ。",
       "choices": [
         {
@@ -7109,7 +7109,7 @@
     {
       "id": "phb-37-1",
       "category": "薬理学B",
-      "subcategory": "第4回　神経障害性疼痛治療薬",
+      "subcategory": "鎮痛薬",
       "prompt": "メコバラミンを補酵素としてホモシステインの再メチル化を行う酵素はどれか。",
       "choices": [
         {
@@ -7143,7 +7143,7 @@
     {
       "id": "phb-37-2",
       "category": "薬理学B",
-      "subcategory": "第4回　神経障害性疼痛治療薬",
+      "subcategory": "鎮痛薬",
       "prompt": "糖尿病性末梢神経障害と神経伝達に関して、「電位依存性Na⁺チャネル」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -7177,7 +7177,7 @@
     {
       "id": "phb-37-3",
       "category": "薬理学B",
-      "subcategory": "第4回　神経障害性疼痛治療薬",
+      "subcategory": "鎮痛薬",
       "prompt": "高血糖時に末梢神経内へ蓄積しうる糖アルコールはどれか。",
       "choices": [
         {
@@ -7211,7 +7211,7 @@
     {
       "id": "phb-37-4",
       "category": "薬理学B",
-      "subcategory": "第4回　神経障害性疼痛治療薬",
+      "subcategory": "鎮痛薬",
       "prompt": "糖尿病性末梢神経障害と神経伝達に関して、「α₂δサブユニット」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -7245,7 +7245,7 @@
     {
       "id": "phb-37-5",
       "category": "薬理学B",
-      "subcategory": "第4回　神経障害性疼痛治療薬",
+      "subcategory": "鎮痛薬",
       "prompt": "糖尿病性末梢神経障害と神経伝達について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -7279,7 +7279,7 @@
     {
       "id": "phb-38-1",
       "category": "薬理学B",
-      "subcategory": "第4回　片頭痛治療薬",
+      "subcategory": "片頭痛治療薬",
       "prompt": "脳血管に作用するCa²⁺チャネル遮断薬で片頭痛の予防に使う薬はどれか。",
       "choices": [
         {
@@ -7313,7 +7313,7 @@
     {
       "id": "phb-38-2",
       "category": "薬理学B",
-      "subcategory": "第4回　片頭痛治療薬",
+      "subcategory": "片頭痛治療薬",
       "prompt": "片頭痛の発作時と予防の薬に関して、「エルゴタミン」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -7347,7 +7347,7 @@
     {
       "id": "phb-38-3",
       "category": "薬理学B",
-      "subcategory": "第4回　片頭痛治療薬",
+      "subcategory": "片頭痛治療薬",
       "prompt": "片頭痛予防に用いられる非選択的β受容体遮断薬はどれか。",
       "choices": [
         {
@@ -7381,7 +7381,7 @@
     {
       "id": "phb-38-4",
       "category": "薬理学B",
-      "subcategory": "第4回　片頭痛治療薬",
+      "subcategory": "片頭痛治療薬",
       "prompt": "片頭痛の発作時と予防の薬に関して、「スマトリプタン」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -7415,7 +7415,7 @@
     {
       "id": "phb-38-5",
       "category": "薬理学B",
-      "subcategory": "第4回　片頭痛治療薬",
+      "subcategory": "片頭痛治療薬",
       "prompt": "片頭痛の発作時と予防の薬について、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -7449,7 +7449,7 @@
     {
       "id": "phb-38-6",
       "category": "薬理学B",
-      "subcategory": "第4回　片頭痛治療薬",
+      "subcategory": "片頭痛治療薬",
       "prompt": "片頭痛発作が起きた後に使用する急性期治療薬を選べ。",
       "choices": [
         {
@@ -7483,7 +7483,7 @@
     {
       "id": "phb-39-1",
       "category": "薬理学B",
-      "subcategory": "第4回　片頭痛治療薬",
+      "subcategory": "片頭痛治療薬",
       "prompt": "CGRPそのものに結合し、片頭痛予防では初回負荷投与後に月1回投与する抗体薬はどれか。",
       "choices": [
         {
@@ -7517,7 +7517,7 @@
     {
       "id": "phb-39-2",
       "category": "薬理学B",
-      "subcategory": "第4回　片頭痛治療薬",
+      "subcategory": "片頭痛治療薬",
       "prompt": "CGRPと片頭痛予防に関して、「5-HT₁F受容体」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -7551,7 +7551,7 @@
     {
       "id": "phb-39-3",
       "category": "薬理学B",
-      "subcategory": "第4回　片頭痛治療薬",
+      "subcategory": "片頭痛治療薬",
       "prompt": "三叉神経終末から放出され血管拡張や痛覚伝達に関与する神経ペプチドはどれか。",
       "choices": [
         {
@@ -7585,7 +7585,7 @@
     {
       "id": "phb-39-4",
       "category": "薬理学B",
-      "subcategory": "第4回　片頭痛治療薬",
+      "subcategory": "片頭痛治療薬",
       "prompt": "CGRPと片頭痛予防に関して、「エレヌマブ」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -7619,7 +7619,7 @@
     {
       "id": "phb-39-5",
       "category": "薬理学B",
-      "subcategory": "第4回　片頭痛治療薬",
+      "subcategory": "片頭痛治療薬",
       "prompt": "CGRPと片頭痛予防について、組合せが誤っているものを選べ。",
       "choices": [
         {
@@ -7653,7 +7653,7 @@
     {
       "id": "phb-39-6",
       "category": "薬理学B",
-      "subcategory": "第4回　片頭痛治療薬",
+      "subcategory": "片頭痛治療薬",
       "prompt": "CGRP受容体ではなく、リガンドであるCGRP自体を捕捉する抗体薬を選べ。",
       "choices": [
         {
@@ -7687,7 +7687,7 @@
     {
       "id": "phb-40-1",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "オレキシン神経の脱落と関係し、日中の強い眠気や情動脱力発作を来す疾患はどれか。",
       "choices": [
         {
@@ -7721,7 +7721,7 @@
     {
       "id": "phb-40-2",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "睡眠段階と概日リズムに関して、「視交叉上核」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -7755,7 +7755,7 @@
     {
       "id": "phb-40-3",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "急速眼球運動と骨格筋の筋緊張低下がみられ、脳波は覚醒時に似る睡眠段階はどれか。",
       "choices": [
         {
@@ -7789,7 +7789,7 @@
     {
       "id": "phb-40-4",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "睡眠段階と概日リズムに関して、「深いノンレム睡眠（N3）」に当てはまる説明を選べ。",
       "choices": [
         {
@@ -7823,7 +7823,7 @@
     {
       "id": "phb-40-5",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "睡眠段階と概日リズムについて、組合せが正しいものを選べ。",
       "choices": [
         {
@@ -7857,7 +7857,7 @@
     {
       "id": "phb-case-1",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "化学シナプスで活動電位が神経終末に到達した。伝達物質が放出されるまでの過程について正しい記述を選べ。",
       "choices": [
         {
@@ -7891,7 +7891,7 @@
     {
       "id": "phb-case-2",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "嗅覚と視床の関係を説明した記述として正しいものを選べ。",
       "choices": [
         {
@@ -7925,7 +7925,7 @@
     {
       "id": "phb-case-3",
       "category": "薬理学B",
-      "subcategory": "第1回　中枢神経の生理学",
+      "subcategory": "中枢神経の生理学",
       "prompt": "膝蓋腱反射で大腿四頭筋が収縮するまでを考える。正しい記述を選べ。",
       "choices": [
         {
@@ -7959,7 +7959,7 @@
     {
       "id": "phb-case-4",
       "category": "薬理学B",
-      "subcategory": "第2回　吸入麻酔薬・全身麻酔の基礎",
+      "subcategory": "麻酔薬",
       "prompt": "吸入麻酔薬XのMACは1%、Yは2%である。血液／ガス分配係数はXが1.4、Yが0.6である。他の条件が同じとき、正しい推論を選べ。",
       "choices": [
         {
@@ -7993,7 +7993,7 @@
     {
       "id": "phb-case-5",
       "category": "薬理学B",
-      "subcategory": "第2回　吸入麻酔薬・全身麻酔の基礎",
+      "subcategory": "麻酔薬",
       "prompt": "亜酸化窒素と揮発性吸入麻酔薬を比較した。正しい記述を選べ。",
       "choices": [
         {
@@ -8027,7 +8027,7 @@
     {
       "id": "phb-case-6",
       "category": "薬理学B",
-      "subcategory": "第2回　静脈麻酔薬・麻酔補助薬",
+      "subcategory": "麻酔薬",
       "prompt": "麻酔中の意識消失、鎮痛、筋弛緩を区別したとき、正しい記述を選べ。",
       "choices": [
         {
@@ -8061,7 +8061,7 @@
     {
       "id": "phb-case-7",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "睡眠薬の服用後の出来事を覚えていない。翌日には眠気がなく、薬は中止していない。最もよく当てはまる現象を選べ。",
       "choices": [
         {
@@ -8095,7 +8095,7 @@
     {
       "id": "phb-case-8",
       "category": "薬理学B",
-      "subcategory": "第2回　催眠薬・睡眠の生理",
+      "subcategory": "催眠薬",
       "prompt": "GABAが存在する条件でベンゾジアゼピン系薬を加えた。典型的な成熟ニューロンで起こる変化を選べ。",
       "choices": [
         {
@@ -8129,7 +8129,7 @@
     {
       "id": "phb-case-9",
       "category": "薬理学B",
-      "subcategory": "第3回　抗不安薬",
+      "subcategory": "抗不安薬",
       "prompt": "不安に対する薬物の効果発現と有害作用について、正しい記述を選べ。",
       "choices": [
         {
@@ -8163,7 +8163,7 @@
     {
       "id": "phb-case-10",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "数秒間動作が止まり、直後に元の活動を再開する。脳波で全般性の約3 Hz棘徐波を認めた。この発作について正しい記述を選べ。",
       "choices": [
         {
@@ -8197,7 +8197,7 @@
     {
       "id": "phb-case-11",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "抗てんかん薬によるGABA作動性伝達の増強について正しい記述を選べ。",
       "choices": [
         {
@@ -8231,7 +8231,7 @@
     {
       "id": "phb-case-12",
       "category": "薬理学B",
-      "subcategory": "第3回　抗てんかん薬",
+      "subcategory": "抗てんかん薬",
       "prompt": "難治性てんかんと薬物の安全性について正しい記述を選べ。",
       "choices": [
         {
@@ -8265,7 +8265,7 @@
     {
       "id": "phb-case-13",
       "category": "薬理学B",
-      "subcategory": "第4回　痛覚伝達と鎮痛の生理",
+      "subcategory": "鎮痛薬",
       "prompt": "右足に針が刺さった。体幹・四肢の痛覚の伝導路に関して正しい記述を選べ。",
       "choices": [
         {
@@ -8299,7 +8299,7 @@
     {
       "id": "phb-case-14",
       "category": "薬理学B",
-      "subcategory": "第4回　麻薬性鎮痛薬",
+      "subcategory": "鎮痛薬",
       "prompt": "脊髄後角でμ受容体を刺激した直後に、痛覚伝達を弱める方向に働く変化を選べ。",
       "choices": [
         {
@@ -8333,7 +8333,7 @@
     {
       "id": "phb-case-15",
       "category": "薬理学B",
-      "subcategory": "第4回　オピオイド関連薬・拮抗薬",
+      "subcategory": "鎮痛薬",
       "prompt": "オピオイドによる中枢性鎮痛をなるべく保ちながら腸管のμ受容体作用を抑えたい。最も適した薬理学的性質を選べ。",
       "choices": [
         {
@@ -8367,7 +8367,7 @@
     {
       "id": "phb-case-16",
       "category": "薬理学B",
-      "subcategory": "第4回　解熱鎮痛薬・NSAIDs",
+      "subcategory": "鎮痛薬",
       "prompt": "アセトアミノフェンの過量による肝細胞障害の機序として正しい記述を選べ。",
       "choices": [
         {
@@ -8401,7 +8401,7 @@
     {
       "id": "phb-case-17",
       "category": "薬理学B",
-      "subcategory": "第4回　神経障害性疼痛治療薬",
+      "subcategory": "鎮痛薬",
       "prompt": "神経障害性疼痛治療薬のうち、電位依存性Ca²⁺チャネルのα₂δサブユニットに結合するものを選べ。",
       "choices": [
         {
@@ -8435,7 +8435,7 @@
     {
       "id": "phb-case-18",
       "category": "薬理学B",
-      "subcategory": "第4回　片頭痛治療薬",
+      "subcategory": "片頭痛治療薬",
       "prompt": "片頭痛治療薬の血管作用とCGRPに関する記述で正しいものを選べ。",
       "choices": [
         {
