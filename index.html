@@ -353,7 +353,22 @@ async function route(){
   if($('reload'))$('reload').onclick=()=>{guides=null;route()}
  }
 }
-async function remote(){let r=await fetch('questions.json',{cache:'no-cache'});if(!r.ok)throw Error('questions.json を取得できません。');return validate(await r.json())}
+async function remote(){
+ async function read(path){
+  const r=await fetch(path,{cache:'no-cache'});
+  if(!r.ok)throw Error(path+' を取得できません。');
+  return r.json()
+ }
+ const [base,extra]=await Promise.all([read('questions.json'),read('questions-b.json').catch(()=>null)]);
+ validate(base);
+ try{
+  if(!Array.isArray(extra)||!extra.length)throw Error();
+  return validate({...base,questions:base.questions.concat(extra)})
+ }catch{
+  $('notice').textContent='追加問題を読み込めませんでした。第6回までの問題で演習できます。再読み込みをお試しください。';
+  return base
+ }
+}
 async function init(){
  try{historyMap=new Map(JSON.parse(localStorage.getItem(key+'history')||'[]'))}catch{}
  try{db=await remote();if(db.categories.length===1)cat=db.categories[0];window.addEventListener('hashchange',route);route()}catch(e){app.textContent='問題を読み込めませんでした。'+e.message}
