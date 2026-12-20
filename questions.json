@@ -8542,6 +8542,1091 @@
       ],
       "source": "薬理学B 第4回 配布資料 PDF p.29-31",
       "selection": "all"
+    },
+    {
+      "id": "phb-tf-01-01",
+      "category": "薬理学B",
+      "subcategory": "中枢神経の生理学",
+      "prompt": "末梢神経系を機能で分けると、体性神経系は交感神経系と副交感神経系に分かれる。",
+      "source": "2025年度 薬理学B 本試験 問1の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "交感神経系と副交感神経系は自律神経系に属する。体性神経系は体性感覚や骨格筋の運動を担う。"
+    },
+    {
+      "id": "phb-tf-01-02",
+      "category": "薬理学B",
+      "subcategory": "中枢神経の生理学",
+      "prompt": "アセチルコリンの合成では、アセチルCoAのアセチル基がコリンに転移される。",
+      "source": "2025年度 薬理学B 本試験 問1の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "神経終末のコリンアセチルトランスフェラーゼが触媒する。アセチルコリンエステラーゼは分解酵素である。"
+    },
+    {
+      "id": "phb-tf-01-03",
+      "category": "薬理学B",
+      "subcategory": "中枢神経の生理学",
+      "prompt": "コリンアセチルトランスフェラーゼは、シナプス間隙のアセチルコリンを分解する酵素である。",
+      "source": "2025年度 薬理学B 再試験 問1の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "分解を担うのはアセチルコリンエステラーゼ。合成を担う酵素はコリンアセチルトランスフェラーゼという。"
+    },
+    {
+      "id": "phb-tf-01-04",
+      "category": "薬理学B",
+      "subcategory": "中枢神経の生理学",
+      "prompt": "細胞体から伸びる比較的短い突起が多数に枝分かれし、他の神経細胞から入力を受ける。この突起は樹状突起である。",
+      "source": "2023年度 薬理学B 本試験 問1の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "樹状突起は多くのシナプス入力を受ける。活動電位を遠方の終末まで伝える突起は一般に軸索である。"
+    },
+    {
+      "id": "phb-tf-01-05",
+      "category": "薬理学B",
+      "subcategory": "中枢神経の生理学",
+      "prompt": "一次体性感覚野は、中心溝の前方にある中心前回に位置する。",
+      "source": "2025年度 薬理学B 再試験 問1の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "一次体性感覚野は頭頂葉の中心後回にあり、前頭葉の中心前回には一次運動野がある。"
+    },
+    {
+      "id": "phb-tf-01-06",
+      "category": "薬理学B",
+      "subcategory": "中枢神経の生理学",
+      "prompt": "足の皮膚から入った痛覚情報は、脊髄後角で中継された後、視床を経て一次体性感覚野に達する経路をもつ。",
+      "source": "2025年度 薬理学B 本試験 問1の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "脊髄視床路を通る経路で、刺激の部位や強さの識別に関わる。"
+    },
+    {
+      "id": "phb-tf-01-07",
+      "category": "薬理学B",
+      "subcategory": "中枢神経の生理学",
+      "prompt": "小脳の髄質にみられる樹枝状の白質が、意識水準の維持を担う脳幹網様体である。",
+      "source": "2025年度 薬理学B 本試験 問1の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "脳幹網様体が広がるのは延髄・橋・中脳である。小脳の樹枝状白質とは位置も機能も異なる。"
+    },
+    {
+      "id": "phb-tf-01-08",
+      "category": "薬理学B",
+      "subcategory": "中枢神経の生理学",
+      "prompt": "延髄の最後野にある化学受容器引金帯は、血液中の催吐性物質の影響を受けやすい。",
+      "source": "2023年度 薬理学B 本試験 問1の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "最後野では血液脳関門の制約が弱く、薬物などを検出して嘔吐に関わる神経回路へ信号を送る。"
+    },
+    {
+      "id": "phb-tf-01-09",
+      "category": "薬理学B",
+      "subcategory": "中枢神経の生理学",
+      "prompt": "橋の青斑核を起始とする神経は、脳の広い領域にノルアドレナリンを供給する。",
+      "source": "2021年度 薬理学B 本試験 問1の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "青斑核は覚醒や注意に関与し、脊髄へ向かう投射は疼痛調節にも関わる。"
+    },
+    {
+      "id": "phb-tf-01-10",
+      "category": "薬理学B",
+      "subcategory": "中枢神経の生理学",
+      "prompt": "パーキンソン病で変性する黒質緻密部の主な神経細胞は、橋にあるセロトニン作動性ニューロンである。",
+      "source": "2023年度 薬理学B 本試験 問2の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "黒質は中脳にあり、黒質緻密部から線条体へ投射するドパミン作動性ニューロンが変性する。"
+    },
+    {
+      "id": "phb-tf-01-11",
+      "category": "薬理学B",
+      "subcategory": "中枢神経の生理学",
+      "prompt": "小脳は随意運動の誤差を修正し、繰り返す練習による運動学習に関与する。",
+      "source": "2023年度 薬理学B 本試験 問2の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "小脳は運動指令と実際の運動結果に関する情報を利用して、運動の精度を高める。"
+    },
+    {
+      "id": "phb-tf-01-12",
+      "category": "薬理学B",
+      "subcategory": "中枢神経の生理学",
+      "prompt": "橋の青斑核と脳幹の縫線核群は、いずれも主にセロトニンを放出する。",
+      "source": "2025年度 薬理学B 再試験 問1の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "主にセロトニンを放出するのは縫線核群である。青斑核は主にノルアドレナリンを放出する。"
+    },
+    {
+      "id": "phb-tf-02-01",
+      "category": "薬理学B",
+      "subcategory": "麻酔薬",
+      "prompt": "講義の不規則性下行性抑制では、脊髄反射が抑えられた段階でも延髄の呼吸中枢の機能が残りうる。",
+      "source": "2025年度 薬理学B 本試験 問2の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "脊髄の抑制が延髄の高度な抑制に先行するため、呼吸中枢の麻痺より先に筋弛緩が得られる。"
+    },
+    {
+      "id": "phb-tf-02-02",
+      "category": "薬理学B",
+      "subcategory": "麻酔薬",
+      "prompt": "全身麻酔の古典的な抑制順序では、脊髄より先に延髄が麻痺する方が手術に適する。",
+      "source": "2023年度 薬理学B 本試験 問3の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "この順序では筋弛緩や反射抑制が十分になる前に、生命維持に必要な呼吸機能が失われる危険がある。"
+    },
+    {
+      "id": "phb-tf-02-03",
+      "category": "薬理学B",
+      "subcategory": "麻酔薬",
+      "prompt": "最小肺胞濃度は、吸入開始から半数の患者が覚醒するまでの時間を示す。",
+      "source": "2025年度 薬理学B 再試験 問2の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "MACは侵害刺激で半数が体動を示さなくなる肺胞内濃度で、不動化作用の力価を比較する指標である。"
+    },
+    {
+      "id": "phb-tf-02-04",
+      "category": "薬理学B",
+      "subcategory": "麻酔薬",
+      "prompt": "同じ条件でMACが0.8%の薬は、MACが1.6%の薬より低い肺胞濃度で同じ不動化率に達する。",
+      "source": "2021年度 薬理学B 本試験 問2の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "MACが半分なので、MACを指標とする不動化作用の力価は約2倍である。"
+    },
+    {
+      "id": "phb-tf-02-05",
+      "category": "薬理学B",
+      "subcategory": "麻酔薬",
+      "prompt": "MACが小さい吸入麻酔薬は、血液／ガス分配係数も必ず小さい。",
+      "source": "2021年度 薬理学B 本試験 問2の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "MACは力価、血液／ガス分配係数は血液への溶けやすさを表す。一方から他方を決めることはできない。"
+    },
+    {
+      "id": "phb-tf-02-06",
+      "category": "薬理学B",
+      "subcategory": "麻酔薬",
+      "prompt": "他の条件が等しければ、血液／ガス分配係数の小さい吸入麻酔薬では、投与中止後に肺胞分圧が速く低下する。",
+      "source": "2025年度 薬理学B 本試験 問2の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "血液に溶け込む量が少ないため、一般に導入だけでなく覚醒も速い。"
+    },
+    {
+      "id": "phb-tf-02-07",
+      "category": "薬理学B",
+      "subcategory": "麻酔薬",
+      "prompt": "常温・常圧の亜酸化窒素は、セボフルランと同様に液体を気化器で気化して使う。",
+      "source": "2025年度 薬理学B 本試験 問2の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "亜酸化窒素は常温・常圧で気体である。セボフルランは揮発性の液体で、気化器を用いる。"
+    },
+    {
+      "id": "phb-tf-02-08",
+      "category": "薬理学B",
+      "subcategory": "麻酔薬",
+      "prompt": "ケタミンは興奮性アミノ酸の受容体を遮断し、鎮痛を伴う解離性麻酔をもたらす。",
+      "source": "2025年度 薬理学B 再試験 問2の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "グルタミン酸のNMDA受容体を非競合的に遮断する。GABA-A受容体機能の増強が主体の薬と区別する。"
+    },
+    {
+      "id": "phb-tf-02-09",
+      "category": "薬理学B",
+      "subcategory": "麻酔薬",
+      "prompt": "プロポフォールは、ベンゾジアゼピン結合部位を選択的に刺激することで催眠作用を示す。",
+      "source": "2023年度 薬理学B 本試験 問3の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "GABA-A受容体を増強する点は共通だが、プロポフォールの結合部位はベンゾジアゼピン結合部位と異なる。"
+    },
+    {
+      "id": "phb-tf-02-10",
+      "category": "薬理学B",
+      "subcategory": "麻酔薬",
+      "prompt": "チオペンタールの単回静注後に作用が短時間で弱まっても、薬が体内から速やかに消失したとは限らない。",
+      "source": "薬理学B 第2回 講義内容から作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "脳から筋などへの再分布で脳内濃度が下がる。代謝が完了したことを意味しない。"
+    },
+    {
+      "id": "phb-tf-02-11",
+      "category": "薬理学B",
+      "subcategory": "麻酔薬",
+      "prompt": "レミマゾラムとレミフェンタニルはいずれも加水分解で作用が消失しやすいが、主な受容体は異なる。",
+      "source": "薬理学B 第2回 講義内容から作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "前者はGABA-A受容体のベンゾジアゼピン結合部位、後者はオピオイドμ受容体に作用する。"
+    },
+    {
+      "id": "phb-tf-02-12",
+      "category": "薬理学B",
+      "subcategory": "麻酔薬",
+      "prompt": "神経遮断性鎮痛法でドロペリドールが担うのは、μ受容体刺激による強い鎮痛である。",
+      "source": "薬理学B 第2回 講義内容から作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "μ受容体刺激による鎮痛はフェンタニルが担う。ドロペリドールはD₂受容体遮断によって鎮静や制吐に寄与する。"
+    },
+    {
+      "id": "phb-tf-03-01",
+      "category": "薬理学B",
+      "subcategory": "催眠薬",
+      "prompt": "デクスメデトミジンは青斑核のα₂A受容体を刺激し、ノルアドレナリン神経の活動を低下させる。",
+      "source": "2023年度 薬理学B 本試験 問4の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "抑制性のα₂受容体を介して覚醒を支える神経活動が低下し、鎮静が生じる。"
+    },
+    {
+      "id": "phb-tf-03-02",
+      "category": "薬理学B",
+      "subcategory": "催眠薬",
+      "prompt": "デクスメデトミジンは、ノルアドレナリンの再取り込みを阻害することにより鎮静作用を示す。",
+      "source": "2025年度 薬理学B 再試験 問3の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "主な機序は中枢性α₂受容体の刺激である。再取り込み阻害とは作用点が異なる。"
+    },
+    {
+      "id": "phb-tf-03-03",
+      "category": "薬理学B",
+      "subcategory": "催眠薬",
+      "prompt": "ゾルピデムはα₂サブユニットを含むGABA-A受容体に特に高い選択性を示す。",
+      "source": "2025年度 薬理学B 本試験 問3の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "選択性が比較的高いのはα₁サブユニットを含む受容体で、ω₁と呼ばれる結合部位に対応する。"
+    },
+    {
+      "id": "phb-tf-03-04",
+      "category": "薬理学B",
+      "subcategory": "催眠薬",
+      "prompt": "ゾルピデムは非ベンゾジアゼピン系に分類されるが、ベンゾジアゼピン結合部位を介して催眠作用を示す。",
+      "source": "2023年度 薬理学B 本試験 問4の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "化学構造による分類と作用部位による分類は異なる。ゾルピデムもGABAの作用を増強する。"
+    },
+    {
+      "id": "phb-tf-03-05",
+      "category": "薬理学B",
+      "subcategory": "催眠薬",
+      "prompt": "トリアゾラムを服用した後の出来事が思い出せない現象は、逆向性健忘にあたる。",
+      "source": "2021年度 薬理学B 本試験 問3の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "これは前向性健忘である。逆向性健忘は原因となった時点より前の記憶が失われる現象を指す。"
+    },
+    {
+      "id": "phb-tf-03-06",
+      "category": "薬理学B",
+      "subcategory": "催眠薬",
+      "prompt": "トリアゾラムは超短時間型に分類され、中止後に一時的な不眠の悪化が起こりうる。",
+      "source": "2021年度 薬理学B 本試験 問3の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "薬効が速く消失する催眠薬では、反跳性不眠が問題になることがある。"
+    },
+    {
+      "id": "phb-tf-03-07",
+      "category": "薬理学B",
+      "subcategory": "催眠薬",
+      "prompt": "ラメルテオンはMT₁受容体を刺激する一方、MT₂受容体には拮抗する。",
+      "source": "2025年度 薬理学B 再試験 問3の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "MT₁、MT₂の両方に作動する。メラトニンの作用を模倣して入眠を促す。"
+    },
+    {
+      "id": "phb-tf-03-08",
+      "category": "薬理学B",
+      "subcategory": "催眠薬",
+      "prompt": "スボレキサントの催眠作用は、覚醒を促すペプチドの作用を弱めることで説明できる。",
+      "source": "2025年度 薬理学B 本試験 問3の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "オレキシンのOX₁・OX₂受容体を遮断する。オレキシンの産生自体を止める機序ではない。"
+    },
+    {
+      "id": "phb-tf-03-09",
+      "category": "薬理学B",
+      "subcategory": "催眠薬",
+      "prompt": "GABAが存在しない実験系でも、高濃度のバルビツール酸系薬はGABA-A受容体のチャネルを直接開きうる。",
+      "source": "2023年度 薬理学B 本試験 問7の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "高濃度での直接開口は、GABA存在下での作用増強に依存する通常のベンゾジアゼピン系薬との重要な相違点である。"
+    },
+    {
+      "id": "phb-tf-03-10",
+      "category": "薬理学B",
+      "subcategory": "催眠薬",
+      "prompt": "ベンゾジアゼピン系薬の方がバルビツール酸系薬よりも、単独で用量に応じて深い中枢抑制を生じやすい。",
+      "source": "2023年度 薬理学B 本試験 問7の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "講義の用量反応曲線では逆である。バルビツール酸系薬では高濃度での直接開口が強い抑制に関わる。"
+    },
+    {
+      "id": "phb-tf-03-11",
+      "category": "薬理学B",
+      "subcategory": "催眠薬",
+      "prompt": "ベンゾジアゼピン系催眠薬は、深いノンレム睡眠を選択的に延長することで総睡眠時間を延ばす。",
+      "source": "薬理学B 第2回 講義内容から作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "一般に浅いノンレム睡眠のN2が増え、深い徐波睡眠は減る傾向がある。総睡眠時間と睡眠段階は区別する。"
+    },
+    {
+      "id": "phb-tf-03-12",
+      "category": "薬理学B",
+      "subcategory": "催眠薬",
+      "prompt": "フルマゼニルがベンゾジアゼピン系薬に拮抗しても、オレキシン受容体の遮断まで解除されるわけではない。",
+      "source": "薬理学B 第2回 講義内容から作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "フルマゼニルはベンゾジアゼピン結合部位で競合する。オレキシン受容体は別の標的である。"
+    },
+    {
+      "id": "phb-tf-04-01",
+      "category": "薬理学B",
+      "subcategory": "抗不安薬",
+      "prompt": "ジアゼパムは5-HT₁A受容体を選択的に刺激し、不安を速やかに軽減する。",
+      "source": "2023年度 薬理学B 本試験 問5の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "ジアゼパムはGABA-A受容体機能を増強する。5-HT₁A受容体に部分作動するのはタンドスピロンである。"
+    },
+    {
+      "id": "phb-tf-04-02",
+      "category": "薬理学B",
+      "subcategory": "抗不安薬",
+      "prompt": "タンドスピロンはセロトニン受容体のうち、Gi/oタンパク質に共役する5-HT₁A受容体に作用する。",
+      "source": "2025年度 薬理学B 本試験 問3の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "5-HT₁A受容体の部分作動薬である。イオンチャネル型の5-HT₃受容体とは異なる。"
+    },
+    {
+      "id": "phb-tf-04-03",
+      "category": "薬理学B",
+      "subcategory": "抗不安薬",
+      "prompt": "セロトニン神経の細胞体や樹状突起にある5-HT₁A自己受容体を急性に刺激すると、同じ神経の発火は抑えられる。",
+      "source": "2021年度 薬理学B 本試験 問4の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "自己受容体を介する負のフィードバックが働く。持続刺激後の脱感作と区別する。"
+    },
+    {
+      "id": "phb-tf-04-04",
+      "category": "薬理学B",
+      "subcategory": "抗不安薬",
+      "prompt": "タンドスピロンによる5-HT₁A自己受容体の脱感作は、セロトニン神経への負のフィードバックを強める。",
+      "source": "2021年度 薬理学B 本試験 問4の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "脱感作により抑制が弱まり、セロトニン神経の活動が回復しやすくなる。"
+    },
+    {
+      "id": "phb-tf-04-05",
+      "category": "薬理学B",
+      "subcategory": "抗不安薬",
+      "prompt": "タンドスピロンはベンゾジアゼピン系抗不安薬と同程度に、服用直後から強い筋弛緩をもたらす。",
+      "source": "2025年度 薬理学B 再試験 問3の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "タンドスピロンは筋弛緩が弱く、抗不安効果の発現には時間がかかる。"
+    },
+    {
+      "id": "phb-tf-04-06",
+      "category": "薬理学B",
+      "subcategory": "抗不安薬",
+      "prompt": "ヒドロキシジンには抗アレルギー作用と中枢抑制作用があり、不安や緊張の軽減に用いられる。",
+      "source": "2023年度 薬理学B 本試験 問5の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "第一世代のH₁受容体拮抗薬で、中枢へ移行して鎮静を示す。"
+    },
+    {
+      "id": "phb-tf-04-07",
+      "category": "薬理学B",
+      "subcategory": "抗不安薬",
+      "prompt": "エチゾラムはチオフェン環を含むので、GABA-A受容体の機能を抑えて抗不安作用を示す。",
+      "source": "2023年度 薬理学B 本試験 問5の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "チエノジアゼピン系という構造上の特徴は正しいが、薬理作用はGABAによる抑制の増強である。"
+    },
+    {
+      "id": "phb-tf-04-08",
+      "category": "薬理学B",
+      "subcategory": "抗不安薬",
+      "prompt": "ロラゼパムは抗不安作用と抗けいれん作用に共通して、GABA-A受容体の正のアロステリック調節を利用する。",
+      "source": "2023年度 薬理学B 本試験 問5の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "ベンゾジアゼピン結合部位に作用し、GABAによる抑制性神経伝達を強める。"
+    },
+    {
+      "id": "phb-tf-04-09",
+      "category": "薬理学B",
+      "subcategory": "抗不安薬",
+      "prompt": "SSRIでセロトニンの回収が阻害され始める時期と、不安症状の改善が明らかになる時期は一致しないことがある。",
+      "source": "2021年度 薬理学B 本試験 問4の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "トランスポーターの阻害は早く起こるが、神経系の適応には時間を要する。"
+    },
+    {
+      "id": "phb-tf-04-10",
+      "category": "薬理学B",
+      "subcategory": "抗不安薬",
+      "prompt": "ベンゾジアゼピン系薬を繰り返し使って同じ量で効きにくくなったことだけで、身体依存の成立が証明される。",
+      "source": "薬理学B 第3回 講義内容から作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "同じ量で効果が弱まる現象は耐性である。身体依存は中止時の離脱症状などで捉える。"
+    },
+    {
+      "id": "phb-tf-04-11",
+      "category": "薬理学B",
+      "subcategory": "抗不安薬",
+      "prompt": "タンドスピロンとSSRIの共通点は、どちらもセロトニントランスポーターを直接阻害することである。",
+      "source": "薬理学B 第3回 講義内容から作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "SSRIは再取り込みを阻害する。タンドスピロンは5-HT₁A受容体に部分作動する。"
+    },
+    {
+      "id": "phb-tf-04-12",
+      "category": "薬理学B",
+      "subcategory": "抗不安薬",
+      "prompt": "ベンゾジアゼピン系薬で高齢者の転倒が問題になる理由には、鎮静に加えて筋弛緩もある。",
+      "source": "薬理学B 第3回 講義内容から作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "眠気や注意力低下に加え、姿勢の保持が難しくなるため、転倒につながりうる。"
+    },
+    {
+      "id": "phb-tf-05-01",
+      "category": "薬理学B",
+      "subcategory": "抗てんかん薬",
+      "prompt": "バルプロ酸はGABAトランスアミナーゼを活性化することにより、脳内GABA濃度を高める。",
+      "source": "2025年度 薬理学B 本試験 問4の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "分解酵素の活性化ではなく、分解の抑制がGABA濃度の上昇に寄与する。ほかにイオンチャネルへの作用もある。"
+    },
+    {
+      "id": "phb-tf-05-02",
+      "category": "薬理学B",
+      "subcategory": "抗てんかん薬",
+      "prompt": "カルバマゼピンとラモトリギンは、ともに電位依存性Na⁺チャネルへの作用によって反復発火を抑える。",
+      "source": "2025年度 薬理学B 本試験 問4の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "両薬の機序にNa⁺チャネル抑制が含まれる。薬の構造や発作型に対する有効性まで同一という意味ではない。"
+    },
+    {
+      "id": "phb-tf-05-03",
+      "category": "薬理学B",
+      "subcategory": "抗てんかん薬",
+      "prompt": "ラモトリギンは主としてK⁺チャネルを開口させ、過分極を起こして発作を抑制する。",
+      "source": "2023年度 薬理学B 本試験 問6の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "主な機序は電位依存性Na⁺チャネルの抑制であり、興奮性伝達物質の放出が減る。"
+    },
+    {
+      "id": "phb-tf-05-04",
+      "category": "薬理学B",
+      "subcategory": "抗てんかん薬",
+      "prompt": "けいれん重積状態で用いられるジアゼパムは、GABAの結合部位とは異なる部位に結合する。",
+      "source": "2025年度 薬理学B 再試験 問4の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "GABA-A受容体のベンゾジアゼピン結合部位に作用し、GABAの効果を増強する。"
+    },
+    {
+      "id": "phb-tf-05-05",
+      "category": "薬理学B",
+      "subcategory": "抗てんかん薬",
+      "prompt": "レベチラセタムとガバペンチンの主要な結合標的は、いずれもシナプス小胞タンパク質SV2Aである。",
+      "source": "2025年度 薬理学B 本試験 問4の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "SV2Aに結合するのはレベチラセタム。ガバペンチンの主な標的はCa²⁺チャネルのα₂δサブユニットである。"
+    },
+    {
+      "id": "phb-tf-05-06",
+      "category": "薬理学B",
+      "subcategory": "抗てんかん薬",
+      "prompt": "ペランパネルはグルタミン酸による興奮性伝達を、AMPA受容体の非競合的遮断により弱める。",
+      "source": "2025年度 薬理学B 再試験 問4の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "GABA作動性の抑制を直接強める薬とは異なり、シナプス後膜の興奮性入力を減らす。"
+    },
+    {
+      "id": "phb-tf-05-07",
+      "category": "薬理学B",
+      "subcategory": "抗てんかん薬",
+      "prompt": "ドラベ症候群で用いるスチリペントールの主な作用は、AMPA受容体の選択的非競合遮断である。",
+      "source": "2025年度 薬理学B 本試験 問4の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "この作用はペランパネルに対応する。スチリペントールにはGABA-A受容体機能の増強や併用薬の代謝阻害が関わる。"
+    },
+    {
+      "id": "phb-tf-05-08",
+      "category": "薬理学B",
+      "subcategory": "抗てんかん薬",
+      "prompt": "エトスクシミドは視床ニューロンの低閾値Ca²⁺電流を抑え、典型欠神発作の抑制に寄与する。",
+      "source": "2023年度 薬理学B 本試験 問6の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "低閾値で活性化されるT型Ca²⁺チャネルが視床皮質回路の律動的な活動に関わる。"
+    },
+    {
+      "id": "phb-tf-05-09",
+      "category": "薬理学B",
+      "subcategory": "抗てんかん薬",
+      "prompt": "ラコサミドとフェニトインは、どちらも主にNa⁺チャネルの緩徐な不活化を促進する。",
+      "source": "薬理学B 第3回 講義内容から作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "緩徐な不活化の促進がラコサミドの特徴である。フェニトインは速い不活化の状態を安定化する。"
+    },
+    {
+      "id": "phb-tf-05-10",
+      "category": "薬理学B",
+      "subcategory": "抗てんかん薬",
+      "prompt": "ガバペンチンの名称や構造がGABAに似ていても、GABA-A受容体の直接作動薬とはいえない。",
+      "source": "薬理学B 第3回 講義内容から作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "Ca²⁺チャネルのα₂δサブユニットに結合し、興奮性伝達物質の放出を抑える。"
+    },
+    {
+      "id": "phb-tf-05-11",
+      "category": "薬理学B",
+      "subcategory": "抗てんかん薬",
+      "prompt": "フェノバルビタールは、催眠作用を示すよりも少ない量で抗けいれん作用を示しうる。",
+      "source": "薬理学B 第3回 講義内容から作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "抗けいれん作用が発現するために睡眠状態になる必要はない。作用ごとに必要な量が異なる。"
+    },
+    {
+      "id": "phb-tf-05-12",
+      "category": "薬理学B",
+      "subcategory": "抗てんかん薬",
+      "prompt": "焦点発作に有効なカルバマゼピンは、典型欠神発作に対しても同様に有効である。",
+      "source": "薬理学B 第3回 講義内容から作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "発作型によって有効性は異なる。カルバマゼピンは欠神発作を悪化させることがある。"
+    },
+    {
+      "id": "phb-tf-06-01",
+      "category": "薬理学B",
+      "subcategory": "鎮痛薬",
+      "prompt": "脳幹から脊髄後角への下行性疼痛抑制には、ノルアドレナリン作動性神経とセロトニン作動性神経が関わる。",
+      "source": "2025年度 薬理学B 本試験 問5の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "青斑核や縫線核群などからの投射が関与する。グルタミン酸は一次求心性神経からの興奮性伝達で重要である。"
+    },
+    {
+      "id": "phb-tf-06-02",
+      "category": "薬理学B",
+      "subcategory": "鎮痛薬",
+      "prompt": "モルヒネがμ受容体を刺激すると、Gi/oを介してアデニル酸シクラーゼ活性が上昇する。",
+      "source": "2025年度 薬理学B 本試験 問5の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "Gi/oを介した急性の作用は活性の低下であり、cAMP産生は減少する。"
+    },
+    {
+      "id": "phb-tf-06-03",
+      "category": "薬理学B",
+      "subcategory": "鎮痛薬",
+      "prompt": "中脳でモルヒネがGABA放出を減らすと、抑制されていた下行性疼痛抑制系が活動しやすくなる。",
+      "source": "2023年度 薬理学B 本試験 問8の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "抑制性ニューロンからの入力が弱まり、標的ニューロンの活動が高まる現象を脱抑制という。"
+    },
+    {
+      "id": "phb-tf-06-04",
+      "category": "薬理学B",
+      "subcategory": "鎮痛薬",
+      "prompt": "脊髄後角でμ受容体を刺激すると、一次求心性神経終末からのサブスタンスP放出が増える。",
+      "source": "2025年度 薬理学B 再試験 問5の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "シナプス前膜でのCa²⁺流入が抑制され、サブスタンスPなどの放出は減る。"
+    },
+    {
+      "id": "phb-tf-06-05",
+      "category": "薬理学B",
+      "subcategory": "鎮痛薬",
+      "prompt": "がん疼痛の管理で、鎮痛不足や副作用を理由にモルヒネからオキシコドンへ切り替えることは、オピオイドローテーションに該当する。",
+      "source": "2025年度 薬理学B 本試験 問5の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "鎮痛と副作用のバランス改善を目指してオピオイドの種類を替えることをいう。"
+    },
+    {
+      "id": "phb-tf-06-06",
+      "category": "薬理学B",
+      "subcategory": "鎮痛薬",
+      "prompt": "プレガバリンが糖尿病性神経障害に伴う疼痛に作用するのは、アルドース還元酵素を阻害するためである。",
+      "source": "2025年度 薬理学B 本試験 問5の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "アルドース還元酵素を阻害するのはエパルレスタット。プレガバリンはCa²⁺チャネルのα₂δに結合する。"
+    },
+    {
+      "id": "phb-tf-06-07",
+      "category": "薬理学B",
+      "subcategory": "鎮痛薬",
+      "prompt": "エパルレスタットはグルコースからソルビトールへの変換を抑え、末梢神経内のソルビトール蓄積を軽減する。",
+      "source": "2025年度 薬理学B 再試験 問5の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "ポリオール経路のアルドース還元酵素を阻害するためである。"
+    },
+    {
+      "id": "phb-tf-06-08",
+      "category": "薬理学B",
+      "subcategory": "鎮痛薬",
+      "prompt": "ペチジンとレミフェンタニルは、いずれも血中の非特異的エステラーゼによって極めて速やかに不活性化される。",
+      "source": "2021年度 薬理学B 本試験 問5の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "この消失機序で超短時間作用を示すのはレミフェンタニルである。ペチジンは主に肝臓で代謝される。"
+    },
+    {
+      "id": "phb-tf-06-09",
+      "category": "薬理学B",
+      "subcategory": "鎮痛薬",
+      "prompt": "ナルデメジンは中枢へ移行しやすいため、急性オピオイド中毒による呼吸抑制の解除に用いられる。",
+      "source": "薬理学B 第4回 講義内容から作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "ナルデメジンは主に末梢に作用して便秘を改善する。中枢の呼吸抑制に拮抗する代表薬はナロキソンである。"
+    },
+    {
+      "id": "phb-tf-06-10",
+      "category": "薬理学B",
+      "subcategory": "鎮痛薬",
+      "prompt": "トラマドールとタペンタドールはいずれも、μ受容体刺激とノルアドレナリン再取り込み阻害を鎮痛機序に含む。",
+      "source": "薬理学B 第4回 講義内容から作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "トラマドールにはさらにセロトニン再取り込み阻害も関与する。両者のモノアミン系への作用は同一ではない。"
+    },
+    {
+      "id": "phb-tf-06-11",
+      "category": "薬理学B",
+      "subcategory": "鎮痛薬",
+      "prompt": "アセトアミノフェン由来のNAPQIに対する解毒能力は、グルタチオンの枯渇によって低下する。",
+      "source": "薬理学B 第4回 講義内容から作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "通常はグルタチオンとの抱合で無毒化される。過剰に生成すると肝細胞のタンパク質を傷害しうる。"
+    },
+    {
+      "id": "phb-tf-06-12",
+      "category": "薬理学B",
+      "subcategory": "鎮痛薬",
+      "prompt": "イブプロフェンとアスピリンは、いずれも血小板COXを不可逆的にアセチル化する。",
+      "source": "薬理学B 第4回 講義内容から作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "不可逆的アセチル化はアスピリンの特徴で、イブプロフェンによるCOX阻害は可逆的である。"
+    },
+    {
+      "id": "phb-tf-07-01",
+      "category": "薬理学B",
+      "subcategory": "片頭痛治療薬",
+      "prompt": "トリプタン系薬の頭蓋血管収縮作用は、ドパミンD₂受容体の刺激に由来する。",
+      "source": "2025年度 薬理学B 再試験 問5の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "主にセロトニン5-HT₁B受容体の刺激による。D₂受容体はこの血管作用の標的ではない。"
+    },
+    {
+      "id": "phb-tf-07-02",
+      "category": "薬理学B",
+      "subcategory": "片頭痛治療薬",
+      "prompt": "トリプタン系薬は、セロトニン5-HT₁B・5-HT₁D受容体に対して作動薬として働く。",
+      "source": "2023年度 薬理学B 本試験 問8の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "5-HT₁B受容体を介する血管収縮や、三叉神経終末での神経ペプチド放出抑制に関わる。"
+    },
+    {
+      "id": "phb-tf-07-03",
+      "category": "薬理学B",
+      "subcategory": "片頭痛治療薬",
+      "prompt": "スマトリプタンはCGRPの放出を促進するため、発作時の痛みを軽減する。",
+      "source": "2025年度 薬理学B 再試験 問5の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "放出の方向が逆で、三叉神経終末からのCGRP放出を抑制する。"
+    },
+    {
+      "id": "phb-tf-07-04",
+      "category": "薬理学B",
+      "subcategory": "片頭痛治療薬",
+      "prompt": "エレヌマブが直接認識するのは、CGRPというペプチドを受け取る受容体である。",
+      "source": "2025年度 薬理学B 本試験 問5の論点をもとに作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "エレヌマブは抗CGRP受容体抗体である。CGRPそのものを認識する抗体と区別する。"
+    },
+    {
+      "id": "phb-tf-07-05",
+      "category": "薬理学B",
+      "subcategory": "片頭痛治療薬",
+      "prompt": "ガルカネズマブとエレヌマブは、同じ分子に結合することで片頭痛を予防する。",
+      "source": "2025年度 薬理学B 本試験 問5の論点をもとに作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "ガルカネズマブはCGRP、エレヌマブはCGRP受容体に結合する。同じ経路に作用しても分子標的は異なる。"
+    },
+    {
+      "id": "phb-tf-07-06",
+      "category": "薬理学B",
+      "subcategory": "片頭痛治療薬",
+      "prompt": "フレマネズマブはCGRPと結合して、CGRPが受容体を活性化する過程を妨げる。",
+      "source": "薬理学B 第4回 講義内容から作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "抗体がリガンドを中和する。受容体自体を刺激する作用ではない。"
+    },
+    {
+      "id": "phb-tf-07-07",
+      "category": "薬理学B",
+      "subcategory": "片頭痛治療薬",
+      "prompt": "ラスミジタンは5-HT₁F受容体への作用により、5-HT₁B受容体刺激による直接の血管収縮を必要とせずに作用する。",
+      "source": "薬理学B 第4回 講義内容から作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "三叉神経系の活動を抑える。トリプタン系薬との重要な相違点である。"
+    },
+    {
+      "id": "phb-tf-07-08",
+      "category": "薬理学B",
+      "subcategory": "片頭痛治療薬",
+      "prompt": "ラスミジタンとタンドスピロンは、ともに5-HT₁A受容体を主標的とする。",
+      "source": "薬理学B 第4回 講義内容から作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "ラスミジタンは5-HT₁F受容体作動薬である。抗不安薬タンドスピロンの主な標的は5-HT₁A受容体である。"
+    },
+    {
+      "id": "phb-tf-07-09",
+      "category": "薬理学B",
+      "subcategory": "片頭痛治療薬",
+      "prompt": "ロメリジンはCa²⁺チャネルを遮断し、片頭痛発作を起こりにくくする目的で用いられる。",
+      "source": "薬理学B 第4回 講義内容から作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "発作予防薬である。起きた発作を抑えるトリプタン系薬とは使用目的が異なる。"
+    },
+    {
+      "id": "phb-tf-07-10",
+      "category": "薬理学B",
+      "subcategory": "片頭痛治療薬",
+      "prompt": "プロプラノロールは片頭痛発作時にβ₂受容体を刺激し、速やかに痛みを取り除く。",
+      "source": "薬理学B 第4回 講義内容から作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "非選択的β受容体遮断薬であり、片頭痛に対しては予防目的で使用する。"
+    },
+    {
+      "id": "phb-tf-07-11",
+      "category": "薬理学B",
+      "subcategory": "片頭痛治療薬",
+      "prompt": "エルゴタミンは5-HT₁F受容体だけを選択的に刺激するため、血管収縮作用を示さない。",
+      "source": "薬理学B 第4回 講義内容から作成",
+      "type": "truefalse",
+      "answer": false,
+      "explanation": "エルゴタミンは複数の受容体に作用する麦角アルカロイドで、血管収縮作用がある。5-HT₁F選択性はラスミジタンの特徴である。"
+    },
+    {
+      "id": "phb-tf-07-12",
+      "category": "薬理学B",
+      "subcategory": "片頭痛治療薬",
+      "prompt": "CGRPは抗体薬の標的になる一方、発作時に用いる薬によって三叉神経終末からの放出が抑えられることもある。",
+      "source": "薬理学B 第4回 講義内容から作成",
+      "type": "truefalse",
+      "answer": true,
+      "explanation": "抗体薬による中和と、トリプタン系薬などによる放出抑制は、同じ経路の異なる段階に働く。"
+    },
+    {
+      "id": "phb-exam-01",
+      "category": "薬理学B",
+      "subcategory": "中枢神経の生理学",
+      "prompt": "黒質緻密部の変性に伴って線条体への入力が低下した。変性した神経細胞の細胞体がある脳の区分と、主な伝達物質の組合せを選べ。",
+      "source": "2023年度 薬理学B 本試験 問2の論点をもとに作成",
+      "choices": [
+        {
+          "text": "中脳 ― ドパミン",
+          "correct": true,
+          "explanation": "黒質緻密部は中脳にあり、線条体へドパミン作動性線維を送る。"
+        },
+        {
+          "text": "中脳 ― ノルアドレナリン",
+          "correct": false,
+          "explanation": "部位は合うが、黒質線条体路の主な伝達物質はドパミンである。"
+        },
+        {
+          "text": "橋 ― ノルアドレナリン",
+          "correct": false,
+          "explanation": "橋の青斑核とその投射に対応する組合せである。"
+        },
+        {
+          "text": "延髄 ― セロトニン",
+          "correct": false,
+          "explanation": "延髄の縫線核群などにセロトニン神経があるが、黒質の位置とは異なる。"
+        },
+        {
+          "text": "小脳 ― GABA",
+          "correct": false,
+          "explanation": "小脳皮質のプルキンエ細胞に対応する。黒質緻密部の投射とは異なる。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-exam-02",
+      "category": "薬理学B",
+      "subcategory": "麻酔薬",
+      "prompt": "吸入麻酔薬P、Q、Rの（MAC［%］、血液／ガス分配係数）はそれぞれP（0.8、2.4）、Q（1.2、1.4）、R（105、0.47）であった。亜酸化窒素に相当する薬と、同じ条件で導入が最も遅いと予想される薬を順に選べ。",
+      "source": "2021年度 薬理学B 本試験 問2の論点をもとに作成",
+      "choices": [
+        {
+          "text": "R ― P",
+          "correct": true,
+          "explanation": "亜酸化窒素はMACが非常に高い。血液への溶解度が最大のPでは、肺胞分圧の上昇が最も遅い。"
+        },
+        {
+          "text": "R ― Q",
+          "correct": false,
+          "explanation": "亜酸化窒素はRでよいが、QよりPの方が分配係数は大きい。"
+        },
+        {
+          "text": "P ― R",
+          "correct": false,
+          "explanation": "Pは最も低い濃度で不動化をもたらす。Rの分配係数は最小で導入は速い。"
+        },
+        {
+          "text": "Q ― P",
+          "correct": false,
+          "explanation": "導入が遅いのはPである。亜酸化窒素に対応するのはMACが100%を超えるRである。"
+        },
+        {
+          "text": "Q ― R",
+          "correct": false,
+          "explanation": "QのMACは亜酸化窒素より大幅に小さい。Rは最も速い導入が予想される。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-exam-03",
+      "category": "薬理学B",
+      "subcategory": "催眠薬",
+      "prompt": "中枢抑制の強さを縦軸、用量を横軸にとる。単独投与で、曲線Xは催眠・鎮静域付近で頭打ちになり、曲線Yはさらに深い麻酔域まで上昇した。この古典的な比較について、正しい記述をすべて選べ。",
+      "source": "2023年度 薬理学B 本試験 問7の論点をもとに作成",
+      "choices": [
+        {
+          "text": "Xはベンゾジアゼピン系薬に対応する。",
+          "correct": true,
+          "explanation": "通常はGABAの存在下で作用を増強するため、単独での中枢抑制に天井がみられる。"
+        },
+        {
+          "text": "Yはバルビツール酸系薬に対応する。",
+          "correct": true,
+          "explanation": "高濃度でGABAがなくてもチャネルを直接開きうるため、強い中枢抑制に至りうる。"
+        },
+        {
+          "text": "Xの頭打ちは、XがGABA結合部位を競合的に遮断するためである。",
+          "correct": false,
+          "explanation": "ベンゾジアゼピン系薬は別の結合部位からGABA作用を増強する。"
+        },
+        {
+          "text": "Yは用量を増してもGABA非存在下ではチャネルを開口できない。",
+          "correct": false,
+          "explanation": "高濃度での直接開口が、両群を区別する重要な点である。"
+        },
+        {
+          "text": "Xの曲線から、ほかの中枢抑制薬を併用しても呼吸抑制は起こらないと断定できる。",
+          "correct": false,
+          "explanation": "単独の曲線を併用時に当てはめることはできない。併用により中枢抑制が強まる場合がある。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-exam-04",
+      "category": "薬理学B",
+      "subcategory": "抗不安薬",
+      "prompt": "ある抗不安薬は5-HT₁A受容体に部分作動し、反復投与後に自己受容体の感受性が変化する。薬物名、自己受容体の感受性の変化、セロトニン神経に対する負のフィードバックの変化を順に選べ。",
+      "source": "2021年度 薬理学B 本試験 問4の論点をもとに作成",
+      "choices": [
+        {
+          "text": "タンドスピロン ― 低下 ― 減弱",
+          "correct": true,
+          "explanation": "抑制性の自己受容体が脱感作すると、発火に対するブレーキが弱まる。"
+        },
+        {
+          "text": "タンドスピロン ― 低下 ― 増強",
+          "correct": false,
+          "explanation": "感受性が下がると同じ刺激で生じる抑制は弱くなる。"
+        },
+        {
+          "text": "タンドスピロン ― 上昇 ― 減弱",
+          "correct": false,
+          "explanation": "感受性の上昇なら抑制はむしろ強まる。持続刺激による脱感作とは逆である。"
+        },
+        {
+          "text": "ジアゼパム ― 低下 ― 減弱",
+          "correct": false,
+          "explanation": "ジアゼパムはGABA-A受容体機能を増強するベンゾジアゼピン系薬である。"
+        },
+        {
+          "text": "ヒドロキシジン ― 上昇 ― 増強",
+          "correct": false,
+          "explanation": "ヒドロキシジンの主な作用点はヒスタミンH₁受容体である。"
+        }
+      ],
+      "selection": "single"
+    },
+    {
+      "id": "phb-exam-05",
+      "category": "薬理学B",
+      "subcategory": "抗てんかん薬",
+      "prompt": "抗てんかん薬について、【　】内の語句を矢印の右の語句に置き換えると、正しい記述になるものをすべて選べ。",
+      "source": "2025年度 薬理学B 本試験 問4の論点をもとに作成",
+      "choices": [
+        {
+          "text": "レベチラセタムは【α₂δ】に結合する。→ SV2A",
+          "correct": true,
+          "explanation": "シナプス小胞タンパク質SV2Aと結合する。α₂δはガバペンチンなどの標的である。"
+        },
+        {
+          "text": "バルプロ酸はGABAの分解を【促進】する。→ 抑制",
+          "correct": true,
+          "explanation": "GABAの代謝を抑えてGABA系の抑制性伝達を強める機序がある。"
+        },
+        {
+          "text": "ジアゼパムは【GABA-A】受容体機能を増強する。→ NMDA",
+          "correct": false,
+          "explanation": "元の記述が正しい。NMDA受容体はジアゼパムの主な標的ではない。"
+        },
+        {
+          "text": "カルバマゼピンは電位依存性【Na⁺】チャネルを主に抑える。→ T型Ca²⁺",
+          "correct": false,
+          "explanation": "元の記述が正しい。T型Ca²⁺チャネルの抑制はエトスクシミドの代表的な作用である。"
+        },
+        {
+          "text": "ペランパネルは【NMDA】受容体を非競合的に遮断する。→ AMPA",
+          "correct": true,
+          "explanation": "AMPA受容体の非競合的拮抗薬である。NMDA受容体遮断薬の例はケタミンである。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-exam-06",
+      "category": "薬理学B",
+      "subcategory": "鎮痛薬",
+      "prompt": "脳幹のGABA作動性神経終末にモルヒネが作用すると、下行性疼痛抑制系が脱抑制される。この機序に合う変化をすべて選べ。",
+      "source": "2023年度 薬理学B 本試験 問8の論点をもとに作成",
+      "choices": [
+        {
+          "text": "μ受容体に共役するGi/oが活性化する。",
+          "correct": true,
+          "explanation": "μ受容体はGi/o共役型受容体で、モルヒネは作動薬として作用する。"
+        },
+        {
+          "text": "アデニル酸シクラーゼの活性が上昇する。",
+          "correct": false,
+          "explanation": "急性のGi/oシグナルではアデニル酸シクラーゼ活性が低下する。"
+        },
+        {
+          "text": "神経終末へのCa²⁺流入が増える。",
+          "correct": false,
+          "explanation": "シナプス前膜の電位依存性Ca²⁺チャネルが抑えられる。"
+        },
+        {
+          "text": "神経終末からのGABA放出が減る。",
+          "correct": true,
+          "explanation": "小胞の開口放出に必要なCa²⁺流入が減少するためである。"
+        },
+        {
+          "text": "GABAによる抑制を受けていた出力ニューロンが発火しやすくなる。",
+          "correct": true,
+          "explanation": "抑制性入力の減少によって標的ニューロンの活動が高まる。これを脱抑制という。"
+        }
+      ],
+      "selection": "all"
+    },
+    {
+      "id": "phb-exam-07",
+      "category": "薬理学B",
+      "subcategory": "片頭痛治療薬",
+      "prompt": "次のうち、片頭痛治療薬について作用の向きまで正しい記述をすべて選べ。",
+      "source": "2025年度 薬理学B 再試験 問5の論点をもとに作成",
+      "choices": [
+        {
+          "text": "スマトリプタンは5-HT₁B受容体を刺激し、頭蓋血管の収縮に関与する。",
+          "correct": true,
+          "explanation": "血管平滑筋の5-HT₁B受容体刺激が関与する。"
+        },
+        {
+          "text": "スマトリプタンは三叉神経終末からのCGRP放出を促進する。",
+          "correct": false,
+          "explanation": "放出を抑制する。血管への作用と神経終末への作用を区別する。"
+        },
+        {
+          "text": "ラスミジタンは5-HT₁F受容体を遮断する。",
+          "correct": false,
+          "explanation": "標的は合っているが、作用は刺激である。"
+        },
+        {
+          "text": "エレヌマブはCGRP受容体を刺激して発作を予防する。",
+          "correct": false,
+          "explanation": "受容体に結合し、CGRPによるシグナル伝達を阻害する。"
+        },
+        {
+          "text": "ガルカネズマブはCGRP受容体に結合し、受容体を遮断する。",
+          "correct": false,
+          "explanation": "ガルカネズマブが結合するのはCGRP自体である。受容体を標的にするのはエレヌマブである。"
+        }
+      ],
+      "selection": "all"
     }
   ]
 }
