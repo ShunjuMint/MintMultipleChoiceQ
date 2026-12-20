@@ -1,46 +1,172 @@
 {
-  "categories": ["分析化学", "化学英語"],
+  "categories": [
+    "分析化学",
+    "化学英語"
+  ],
   "questions": [
     {
       "id": "analysis-01",
       "category": "分析化学",
       "prompt": "吸光光度法で、吸光度が 0.30 の溶液を溶媒で 2 倍に希釈した。希釈後の吸光度はどれか。測定波長と光路長は一定で、ランベルト・ベールの法則が成立するものとする。",
       "choices": [
-        {"text":"0.075","correct":false,"explanation":"元の吸光度の 1/4。濃度を 1/4 にする 4 倍希釈のときの値。"},
-        {"text":"0.15","correct":true,"explanation":"吸光度 A = εcl は濃度 c に比例する。2 倍希釈で濃度が半分になるので、0.30 ÷ 2 = 0.15。"},
-        {"text":"0.30","correct":false,"explanation":"希釈前の値。光路長が一定でも、濃度が下がれば吸光度も下がる。"},
-        {"text":"0.60","correct":false,"explanation":"濃度を 2 倍にした場合の値。2 倍希釈では溶液の体積が 2 倍になる。"},
-        {"text":"1.20","correct":false,"explanation":"吸光度が 4 倍になっている。測定条件が同じなら、濃度が元の 4 倍のときに得られる値。"}
-      ]
+        {
+          "text": "0.075",
+          "correct": false,
+          "explanation": "元の吸光度の 1/4。濃度を 1/4 にする 4 倍希釈のときの値。"
+        },
+        {
+          "text": "0.15",
+          "correct": true,
+          "explanation": "吸光度 A = εcl は濃度 c に比例する。2 倍希釈で濃度が半分になるので、0.30 ÷ 2 = 0.15。"
+        },
+        {
+          "text": "0.30",
+          "correct": false,
+          "explanation": "希釈前の値。光路長が一定でも、濃度が下がれば吸光度も下がる。"
+        },
+        {
+          "text": "0.60",
+          "correct": false,
+          "explanation": "濃度を 2 倍にした場合の値。2 倍希釈では溶液の体積が 2 倍になる。"
+        },
+        {
+          "text": "1.20",
+          "correct": false,
+          "explanation": "吸光度が 4 倍になっている。測定条件が同じなら、濃度が元の 4 倍のときに得られる値。"
+        }
+      ],
+      "subcategory": "吸光光度法"
     },
     {
-      "id":"analysis-02","category":"分析化学","prompt":"波長 500 nm の光を試料に当てたところ、透過光の強度は入射光の 1% だった。吸光度はどれか。",
-      "choices":[
-        {"text":"0.01","correct":false,"explanation":"これは透過率 T の値。吸光度に換算するには常用対数を使う。"},
-        {"text":"0.1","correct":false,"explanation":"吸光度 0.1 は透過率約 79% に相当する。"},
-        {"text":"1","correct":false,"explanation":"吸光度 1 のとき、透過率は 10⁻¹、すなわち 10%。"},
-        {"text":"2","correct":true,"explanation":"透過率 T = 0.01 = 10⁻² なので、A = −log₁₀ T = 2。"},
-        {"text":"100","correct":false,"explanation":"100 は入射光強度を透過光強度で割った比。吸光度はこの比の常用対数。"}
-      ]
+      "id": "analysis-02",
+      "category": "分析化学",
+      "prompt": "波長 500 nm の光を試料に当てたところ、透過光の強度は入射光の 1% だった。吸光度はどれか。",
+      "choices": [
+        {
+          "text": "0.01",
+          "correct": false,
+          "explanation": "これは透過率 T の値。吸光度に換算するには常用対数を使う。"
+        },
+        {
+          "text": "0.1",
+          "correct": false,
+          "explanation": "吸光度 0.1 は透過率約 79% に相当する。"
+        },
+        {
+          "text": "1",
+          "correct": false,
+          "explanation": "吸光度 1 のとき、透過率は 10⁻¹、すなわち 10%。"
+        },
+        {
+          "text": "2",
+          "correct": true,
+          "explanation": "透過率 T = 0.01 = 10⁻² なので、A = −log₁₀ T = 2。"
+        },
+        {
+          "text": "100",
+          "correct": false,
+          "explanation": "100 は入射光強度を透過光強度で割った比。吸光度はこの比の常用対数。"
+        }
+      ],
+      "subcategory": "吸光光度法"
     },
     {
-      "id":"analysis-03","category":"分析化学","prompt":"一定の電流 20 mA を 50 秒間流した。流れた電気量は何 C か。",
-      "choices":[
-        {"text":"1 C","correct":true,"explanation":"Q = It に I = 0.020 A、t = 50 s を代入すると 1 C。"},
-        {"text":"10 C","correct":false,"explanation":"50 秒で 10 C を流すには、200 mA の電流が必要。"},
-        {"text":"100 C","correct":false,"explanation":"100 C ÷ 50 s = 2 A。問題の電流の 100 倍に相当する。"},
-        {"text":"1,000 C","correct":false,"explanation":"20 × 50 の単位は mC。1,000 mC を C に直すと 1 C。"},
-        {"text":"0.02 C","correct":false,"explanation":"0.020 A の電流が 1 秒間に運ぶ電気量。今回は 50 秒間流れている。"}
-      ]
+      "id": "analysis-03",
+      "category": "分析化学",
+      "prompt": "一定の電流 20 mA を 50 秒間流した。流れた電気量は何 C か。",
+      "choices": [
+        {
+          "text": "1 C",
+          "correct": true,
+          "explanation": "Q = It に I = 0.020 A、t = 50 s を代入すると 1 C。"
+        },
+        {
+          "text": "10 C",
+          "correct": false,
+          "explanation": "50 秒で 10 C を流すには、200 mA の電流が必要。"
+        },
+        {
+          "text": "100 C",
+          "correct": false,
+          "explanation": "100 C ÷ 50 s = 2 A。問題の電流の 100 倍に相当する。"
+        },
+        {
+          "text": "1,000 C",
+          "correct": false,
+          "explanation": "20 × 50 の単位は mC。1,000 mC を C に直すと 1 C。"
+        },
+        {
+          "text": "0.02 C",
+          "correct": false,
+          "explanation": "0.020 A の電流が 1 秒間に運ぶ電気量。今回は 50 秒間流れている。"
+        }
+      ],
+      "subcategory": "電気量"
     },
     {
-      "id":"english-01","category":"化学英語","prompt":"「The reaction rate is proportional to the concentration.」の中の語句「is proportional to」の意味はどれか。",
-      "choices":[
-        {"text":"～に反比例する","correct":false,"explanation":"反比例は is inversely proportional to と表す。"},
-        {"text":"～に等しい","correct":false,"explanation":"等しいは is equal to。比例定数が 1 とは限らない。"},
-        {"text":"～に比例する","correct":true,"explanation":"濃度が 2 倍になると反応速度も 2 倍になる関係を表す。"},
-        {"text":"～に依存しない","correct":false,"explanation":"依存しないは is independent of と表す。"},
-        {"text":"～より大きい","correct":false,"explanation":"大きさの比較には is greater than を使う。"}
+      "id": "english-01",
+      "category": "化学英語",
+      "prompt": "「The reaction rate is proportional to the concentration.」の中の語句「is proportional to」の意味はどれか。",
+      "choices": [
+        {
+          "text": "～に反比例する",
+          "correct": false,
+          "explanation": "反比例は is inversely proportional to と表す。"
+        },
+        {
+          "text": "～に等しい",
+          "correct": false,
+          "explanation": "等しいは is equal to。比例定数が 1 とは限らない。"
+        },
+        {
+          "text": "～に比例する",
+          "correct": true,
+          "explanation": "濃度が 2 倍になると反応速度も 2 倍になる関係を表す。"
+        },
+        {
+          "text": "～に依存しない",
+          "correct": false,
+          "explanation": "依存しないは is independent of と表す。"
+        },
+        {
+          "text": "～より大きい",
+          "correct": false,
+          "explanation": "大きさの比較には is greater than を使う。"
+        }
+      ],
+      "subcategory": "反応速度"
+    },
+    {
+      "id": "analysis-04",
+      "category": "分析化学",
+      "subcategory": "電気量",
+      "prompt": "電気量が 2 C になる条件を選べ。電流は一定とする。",
+      "choices": [
+        {
+          "text": "1 A を 2 秒間流す",
+          "correct": true,
+          "explanation": "1 A × 2 s = 2 C。"
+        },
+        {
+          "text": "20 mA を 10 秒間流す",
+          "correct": false,
+          "explanation": "20 mA は 0.020 A。10 秒間では 0.20 C。"
+        },
+        {
+          "text": "500 mA を 4 秒間流す",
+          "correct": true,
+          "explanation": "500 mA は 0.5 A。0.5 A × 4 s = 2 C。"
+        },
+        {
+          "text": "2 A を 2 秒間流す",
+          "correct": false,
+          "explanation": "2 A × 2 s = 4 C。"
+        },
+        {
+          "text": "100 mA を 1 分間流す",
+          "correct": false,
+          "explanation": "1 分は 60 秒。0.1 A × 60 s = 6 C。"
+        }
       ]
     }
   ]
