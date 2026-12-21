@@ -45,6 +45,25 @@
 .library th{background:#eff8f5;color:#096752;padding:9px 12px;font-size:15px}.library td{padding:7px 12px 0}
 .library td:before{content:attr(data-heading);display:block;font-size:12px;color:#536b65;font-weight:600}
 }
+#quickProgress{display:none}
+.dashboard{display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start;margin:12px auto}
+.dashboard .panel{margin:0;padding:clamp(20px,3vw,32px);max-width:none}
+.dashboard .setup label.row{margin-top:14px}
+#priorityNote{display:block;margin:4px 0 0 26px}
+#begin{margin-top:18px}
+#progress h2{margin:0;font-size:19px}
+#progress .scope{margin:4px 0 15px}
+.totals{display:flex;align-items:baseline;gap:5px;font-size:13px;color:#526c65}
+.totals b{font-size:26px;color:#096752;font-variant-numeric:tabular-nums}
+.totals strong{margin-left:auto;color:#193731;font-size:18px}
+.grass{display:grid;grid-template-columns:repeat(auto-fill,minmax(9px,1fr));gap:3px;margin:12px 0 16px}
+.tile{display:block;aspect-ratio:1;border-radius:2px;background:#e2e8e7}
+.tile.hit{background:#13936c}.tile.miss{background:#da5956}.tile.skip{background:#efa929}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;margin-bottom:12px}
+.legend button{display:flex;align-items:center;gap:6px;font-size:13px;padding:8px;font-weight:500}
+.legend .tile{width:10px;flex:none}.legend b{margin-left:auto}
+#statusFilter{font-size:16px;margin:10px 0 0}
+@media(max-width:800px){#quickProgress{display:flex;justify-content:space-between;align-items:center;gap:4px;width:100%;font-size:13px;color:#096752;padding:7px 9px;background:#f4faf7} .dashboard{grid-template-columns:1fr;max-width:560px;gap:14px}.grass{grid-template-columns:repeat(auto-fill,minmax(7px,1fr));gap:2px}.legend{gap:6px}.legend button{padding:8px 5px;font-size:12px}}
 </style>
 <header><nav><div class="logo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#08755f"/><path d="M7 22V10l9 9 9-9v12" stroke="white" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="16" cy="9" r="2.4" fill="#99efc9"/></svg>Mint Quiz</div><div class="row audio"><button id="mute" aria-label="効果音" aria-pressed="true">🔊 効果音</button><input type="range" min="0" max="100" value="35" aria-label="効果音の音量" id="volume"></div></nav></header>
 <main><div id="notice" role="status"></div><div id="app">問題を読み込んでいます…</div></main>
@@ -78,28 +97,43 @@ function playSound(kind,run=0){
   }
   if(audioCtx.state!=='running')audioCtx.resume().catch(()=>{});
   const now=audioCtx.currentTime+.008;
-  function tone(midi,offset,length,level,wave='sine'){
+  function tone(midi,offset,length,level,wave='sine',bend=0){
    const osc=audioCtx.createOscillator(),env=audioCtx.createGain();
    const at=now+offset;
-   osc.type=wave;osc.frequency.value=440*2**((midi-69)/12);
+   osc.type=wave;
+   const hz=440*2**((midi-69)/12);
+   osc.frequency.setValueAtTime(hz,at);
+   if(bend)osc.frequency.exponentialRampToValueAtTime(hz*2**(bend/12),at+Math.min(.075,length*.5));
    env.gain.setValueAtTime(0,at);env.gain.linearRampToValueAtTime(level,at+.006);
    env.gain.exponentialRampToValueAtTime(.0001,at+length);
    osc.connect(env);env.connect(master);osc.start(at);osc.stop(at+length+.01)
   }
   if(kind==='tap'){tone(76,0,.065,.11);return}
   if(kind==='miss'){tone(55,0,.19,.23,'triangle');tone(50,.095,.25,.18,'triangle');return}
-  let notes,step=.077;
-  if(kind==='perfect'){notes=[72,76,79,84,83,86,91];step=.105}
-  else if(kind==='finish'){notes=[67,72,76,79];step=.095}
-  else if(run>0&&run%5===0)notes=[72,76,79,84,88];
-  else if(run>=3)notes=[72,76,79,84];
-  else notes=run===2?[72,76,81]:[72,79];
-  notes.forEach((m,i)=>{
-   const end=i===notes.length-1;
-   tone(m,i*step,end ? .47 : .235,.22);
-   tone(m+12,i*step,.12,.032)
+  // 音量を上げ続けず、音程と楽器の重なりで連続正解を表す。
+  const perfect=kind==='perfect',finish=kind==='finish';
+  const combo=Math.max(1,run);
+  const big=perfect||combo%10===0;
+  const bonus=big||finish||combo%5===0;
+  const root=finish||perfect?60:60+[0,2,4,5,7,7,9,9,11,12][Math.min(combo,10)-1];
+  const melody=big?[0,4,7,12,16,19,16,24]:bonus?[0,4,7,12,16,19]:
+    combo>=3?[0,7,12,16]:combo===2?[0,7,12]:[0,12];
+  const beat=perfect ? .082 : big ? .062 : bonus ? .056 : .053;
+  const end=(melody.length-1)*beat;
+  // 短い低音と、立ち上がりで音程が跳ねるベル。
+  tone(root+2,0,.19,.21,'sine',-14);
+  melody.forEach((interval,i)=>{
+   const at=i*beat,note=root+interval,last=i===melody.length-1;
+   tone(note,at,last ? .49 : .25,.21,'triangle');
+   tone(note+12,at,last ? .32 : .15,.085);
+   if(i===0)tone(note+7,at,.095,.09,'sine',5);
+   if(combo>=3||bonus)tone(note+12,at+.093,.20,.038)
   });
-  if(kind==='perfect'||kind==='finish') [60,64,67].forEach(m=>tone(m,(notes.length-1)*step,.76,.115))
+  if(bonus){
+   [0,4,7,12].forEach((m,i)=>tone(root+m,end+i*.009,.72,.083));
+   tone(root-12,end,.45,.155,'triangle');
+   if(big)[19,24,28].forEach((m,i)=>tone(root+m,end+.08+i*.048,.33,.06))
+  }
  }catch{} // 音声が利用できない環境でも解答を続ける
 }
 mute.onclick=()=>{
@@ -143,11 +177,43 @@ function needsReview(q){
 function pool(){
  return db.questions.filter(q=>inScope(q)&&(mode!=='review'||needsReview(q)))
 }
+let prioritize=false, statusFilter='';
+const states=[
+ ['fresh','未回答'],['hit','正解'],['miss','不正解'],['skip','わからない']
+];
+function statusOf(q){
+ const v=historyMap.get(q.id);
+ return v===undefined?'fresh':v===null?'skip':v?'hit':'miss'
+}
+function showProgress(items){
+ const totals={fresh:0,hit:0,miss:0,skip:0};
+ const tiles=items.map((q,i)=>{
+  const state=statusOf(q);
+  totals[state]++;
+  const label=states.find(([k])=>k===state)[1];
+  return `<span class="tile ${state}" title="${i+1}問目 · ${label} · ${esc(q.subcategory||q.category)}"></span>`
+ }).join('');
+ const n=items.length,answered=n-totals.fresh;
+ const scope=[sub||cat||'全カテゴリ',format==='mixed'?'全形式':format==='tf'?'○×のみ':'5択のみ'];
+ $('quickProgress').innerHTML=`<span>回答済み ${answered} / ${n}問</span><span>進捗を見る ↓</span>`;
+ $('quickProgress').onclick=()=>{$('progress').focus({preventScroll:true});$('progress').scrollIntoView({block:'start'})};
+ $('progress').innerHTML=`<h2>学習の進捗</h2>
+ <p class="scope muted">${esc(scope.join(' · '))}</p>
+ <div class="totals">回答済み <b>${answered}</b> / ${n}問 <strong>${n?Math.floor(100*answered/n)+'%':'—'}</strong></div>
+ <div class="grass" aria-hidden="true">${tiles}</div>
+ <div class="legend">${states.map(([k,name])=>`<button type="button" data-state="${k}" ${totals[k]?'':'disabled'}><span class="tile ${k}"></span>${name}<b>${totals[k]}</b></button>`).join('')}</div>
+ <small>1マスが1問です。色はこのブラウザでの直近の結果を表します。状態を選ぶと問題一覧を開けます。</small>`;
+ $('progress').querySelectorAll('button').forEach(b=>b.onclick=()=>{
+  statusFilter=b.dataset.state;query='';returnY=0;catalog()
+ });
+ return totals
+}
 function catalog(){
  direct=false;
  app.innerHTML=`<section class="panel catalog">
  <div class="between"><h1>問題一覧</h1><button id="settingsBack">出題設定に戻る</button></div>
  <p class="muted">${esc([cat||'全カテゴリ',sub,format==='mixed'?'':format==='tf'?'○×のみ':'5択のみ',mode==='review'?'復習のみ':''].filter(Boolean).join(' › '))}</p>
+ <select id="statusFilter" aria-label="回答状況で絞り込む"><option value="">すべての回答状況</option>${states.map(([k,name])=>`<option value="${k}">${name}</option>`).join('')}</select>
  <input type="search" id="search" aria-label="問題文で検索" placeholder="問題文で検索">
  <div class="between"><b id="found" aria-live="polite"></b><small>問題を選んで1問ずつ解けます</small></div>
  <div id="entries"></div></section>`;
@@ -155,7 +221,7 @@ function catalog(){
  function render(){
   const normalize=t=>t.normalize('NFKC').toLowerCase();
   const term=normalize(query.trim());
-  const matches=items.filter(q=>normalize(q.prompt).includes(term));
+  const matches=items.filter(q=>(!statusFilter||statusOf(q)===statusFilter)&&normalize(q.prompt).includes(term));
   $('found').textContent=matches.length+'問';
   $('entries').innerHTML=matches.map(q=>{
    const last=historyMap.get(q.id);
@@ -168,6 +234,8 @@ function catalog(){
   });
  }
  $('settingsBack').onclick=setup;
+ $('statusFilter').value=statusFilter;
+ $('statusFilter').onchange=e=>{statusFilter=e.target.value;render()};
  $('search').value=query;
  $('search').oninput=e=>{query=e.target.value;render()};
  render();window.scrollTo(0,returnY)
@@ -175,9 +243,10 @@ function catalog(){
 function setup(){
  direct=false;
  window.scrollTo(0,0);
- app.innerHTML=`<section class="panel setup">
+ app.innerHTML=`<div class="dashboard"><section class="panel setup">
  <h1>出題設定</h1>
  <p class="muted">選んだ範囲から、一覧で1問を選ぶか、ランダムに演習できます。</p>
+ <button type="button" id="quickProgress" aria-controls="progress"></button>
  <form id="settings">
  <label for="cat">大カテゴリ</label>
  <select id="cat">${options(cat,db.categories.length>1)}</select>
@@ -190,14 +259,21 @@ function setup(){
  <div class="between"><label for="count">出題数</label><small id="available"></small></div>
  <div class="row"><input id="count" type="number" inputmode="numeric" min="1" required step="1" aria-describedby="available">問
  <button type="button" id="all">全問</button></div>
+ <label class="row"><input type="checkbox" id="priority" aria-describedby="priorityNote">未回答の問題を優先する</label>
+ <small id="priorityNote"></small>
  <button class="primary" id="begin">ランダム演習を始める</button>
- </form></section>`;
+ </form></section><section id="progress" tabindex="-1" class="panel"></section></div>`;
  $('cat').value=cat;loadSubcategories();
  function refresh(){
   cat=$('cat').value;sub=$('sub').value;mode=$('review').checked?'review':'all';
   $('articles').href=articlesURL(cat);
   $('readLabel').textContent=(cat?cat+'の':'')+'解説記事を読む';
-  const n=pool().length;
+  const items=pool(),n=items.length;
+  const totals=showProgress(items);
+  const review=mode==='review';
+  $('priority').disabled=review;
+  $('priority').checked=!review&&prioritize;
+  $('priorityNote').textContent=review?'復習中は未回答の問題を出題しません。':'未回答 '+totals.fresh+'問。足りない分は回答済みから出題します。';
   $('reviewCount').textContent='（'+db.questions.filter(q=>inScope(q)&&needsReview(q)).length+'問）';
   $('available').textContent=n?'1〜'+n+'問まで指定できます':'対象の問題がありません';
   $('count').max=n;$('count').value=n?Math.min(count,n):'';
@@ -207,7 +283,8 @@ function setup(){
  $('format').value=format;$('format').onchange=e=>{format=e.target.value;refresh()};
  $('sub').onchange=$('review').onchange=refresh;
  $('count').oninput=e=>{if(e.target.validity.valid)count=e.target.valueAsNumber};
- $('browse').onclick=()=>{query='';returnY=0;catalog()};
+ $('priority').onchange=e=>{prioritize=e.target.checked;save('priority',prioritize)};
+ $('browse').onclick=()=>{statusFilter='';query='';returnY=0;catalog()};
  $('all').onclick=()=>{count=pool().length;$('count').value=count};
  $('settings').onsubmit=e=>{e.preventDefault();if(pool().length){count=$('count').valueAsNumber;start()}};
  refresh()
@@ -226,10 +303,19 @@ function prepareQuestion(q){
  return {...q,choices:shuffled(q.choices)}
 }
 function draw(){
- const items=shuffled(pool()), selected=items.slice(0,count);
+ const items=shuffled(pool());
+ const prefer=prioritize&&mode!=='review';
+ const seen=q=>historyMap.has(q.id);
+ // 安定ソートで未回答・回答済みそれぞれのランダム順を保つ。
+ if(prefer)items.sort((a,b)=>Number(seen(a))-Number(seen(b)));
+ const selected=items.slice(0,count);
  if(format==='mixed'&&selected.length>1&&selected.every(q=>isTF(q)===isTF(selected[0]))){
   const other=items.find(q=>isTF(q)!==isTF(selected[0]));
-  if(other)selected[Math.floor(Math.random()*selected.length)]=other
+  // 形式を混ぜるために未回答を回答済みで置き換えない。
+  if(other){
+   const eligible=selected.filter(q=>!prefer||seen(q)===seen(other));
+   if(eligible.length)selected[selected.indexOf(eligible[Math.floor(Math.random()*eligible.length)])]=other
+  }
  }
  return selected.map(prepareQuestion)
 }
@@ -370,6 +456,7 @@ async function remote(){
  }
 }
 async function init(){
+ try{prioritize=localStorage.getItem(key+'priority')==='true'}catch{}
  try{historyMap=new Map(JSON.parse(localStorage.getItem(key+'history')||'[]'))}catch{}
  try{db=await remote();if(db.categories.length===1)cat=db.categories[0];window.addEventListener('hashchange',route);route()}catch(e){app.textContent='問題を読み込めませんでした。'+e.message}
 }
