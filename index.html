@@ -64,6 +64,16 @@
 .legend .tile{width:10px;flex:none}.legend b{margin-left:auto}
 #statusFilter{font-size:16px;margin:10px 0 0}
 @media(max-width:800px){#quickProgress{display:flex;justify-content:space-between;align-items:center;gap:4px;width:100%;font-size:13px;color:#096752;padding:7px 9px;background:#f4faf7} .dashboard{grid-template-columns:1fr;max-width:560px;gap:14px}.grass{grid-template-columns:repeat(auto-fill,minmax(7px,1fr));gap:2px}.legend{gap:6px}.legend button{padding:8px 5px;font-size:12px}}
+
+#previewMode{width:100%;margin-top:18px;color:#075746;background:#ecf7f3;border-color:#92c6b8;font-size:16px}
+#previewMode:hover{background:#dcf2ea}
+#begin{margin-top:9px}
+.preview progress{display:block;width:100%;height:7px;accent-color:#08755f;margin:16px 0}
+.preview select{margin-bottom:12px}
+.preview .deeper{background:#f7faf9;color:inherit}
+.preview .foot{flex-wrap:wrap;gap:10px}
+.preview h1:focus{outline:none}
+.preview{overflow-wrap:anywhere}
 </style>
 <header><nav><div class="logo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#08755f"/><path d="M7 22V10l9 9 9-9v12" stroke="white" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="16" cy="9" r="2.4" fill="#99efc9"/></svg>Mint Quiz</div><div class="row audio"><button id="mute" aria-label="効果音" aria-pressed="true">🔊 効果音</button><input type="range" min="0" max="100" value="35" aria-label="効果音の音量" id="volume"></div></nav></header>
 <main><div id="notice" role="status"></div><div id="app">問題を読み込んでいます…</div></main>
@@ -169,6 +179,7 @@ function loadSubcategories(){
  select.disabled=!names.length;
  select.value=names.includes(sub)?sub:''
 }
+let onePreview=false;
 let direct=false,query='',returnY=0;
 function needsReview(q){
  const value=historyMap.get(q.id);
@@ -216,7 +227,7 @@ function catalog(){
  <select id="statusFilter" aria-label="回答状況で絞り込む"><option value="">すべての回答状況</option>${states.map(([k,name])=>`<option value="${k}">${name}</option>`).join('')}</select>
  <input type="search" id="search" aria-label="問題文で検索" placeholder="問題文で検索">
  <div class="between"><b id="found" aria-live="polite"></b><small>問題を選んで1問ずつ解けます</small></div>
- <div id="entries"></div></section>`;
+ <label class="row"><input type="checkbox" id="onePreview">選んだ問題を解く前に事前学習する</label><div id="entries"></div></section>`;
  const items=pool();
  function render(){
   const normalize=t=>t.normalize('NFKC').toLowerCase();
@@ -230,9 +241,11 @@ function catalog(){
   }).join('')||'<p>対象の問題がありません。検索語や出題設定を変更してください。</p>';
   app.querySelectorAll('.entry').forEach((b,i)=>b.onclick=()=>{
    returnY=window.scrollY;direct=true;list=[prepareQuestion(matches[i])];
-   pos=0;marks=[];pick=new Set();study();window.scrollTo(0,0)
+   if($('onePreview').checked)prelearn();else beginSet()
   });
  }
+ $('onePreview').checked=onePreview;
+ $('onePreview').onchange=e=>{onePreview=e.target.checked};
  $('settingsBack').onclick=setup;
  $('statusFilter').value=statusFilter;
  $('statusFilter').onchange=e=>{statusFilter=e.target.value;render()};
@@ -261,6 +274,7 @@ function setup(){
  <button type="button" id="all">全問</button></div>
  <label class="row"><input type="checkbox" id="priority" aria-describedby="priorityNote">未回答の問題を優先する</label>
  <small id="priorityNote"></small>
+ <button type="button" id="previewMode">事前学習してから解く</button><small>今回の問題に関連する要点を分野ごとに確認できます。</small>
  <button class="primary" id="begin">ランダム演習を始める</button>
  </form></section><section id="progress" tabindex="-1" class="panel"></section></div>`;
  $('cat').value=cat;loadSubcategories();
@@ -277,7 +291,7 @@ function setup(){
   $('reviewCount').textContent='（'+db.questions.filter(q=>inScope(q)&&needsReview(q)).length+'問）';
   $('available').textContent=n?'1〜'+n+'問まで指定できます':'対象の問題がありません';
   $('count').max=n;$('count').value=n?Math.min(count,n):'';
-  for(const id of ['count','all','begin','browse'])$(id).disabled=!n
+  for(const id of ['count','all','begin','browse','previewMode'])$(id).disabled=!n
  }
  $('cat').onchange=()=>{cat=$('cat').value;sub='';loadSubcategories();refresh()};
  $('format').value=format;$('format').onchange=e=>{format=e.target.value;refresh()};
@@ -286,6 +300,7 @@ function setup(){
  $('priority').onchange=e=>{prioritize=e.target.checked;save('priority',prioritize)};
  $('browse').onclick=()=>{statusFilter='';query='';returnY=0;catalog()};
  $('all').onclick=()=>{count=pool().length;$('count').value=count};
+ $('previewMode').onclick=()=>{if($('settings').reportValidity()&&pool().length){count=$('count').valueAsNumber;start(true)}};
  $('settings').onsubmit=e=>{e.preventDefault();if(pool().length){count=$('count').valueAsNumber;start()}};
  refresh()
 }
@@ -319,9 +334,99 @@ function draw(){
  }
  return selected.map(prepareQuestion)
 }
-function start(){
+function start(preview=false){
  list=draw();
  if(!list.length)return setup();
+ if(preview===true)prelearn();else beginSet()
+}
+async function loadGuides(){
+ if(guides)return guides;
+ const r=await fetch('articles.json',{cache:'no-cache'});
+ if(!r.ok)throw Error();
+ const data=await r.json();
+ if(!Array.isArray(data))throw Error();
+ return guides=data
+}
+
+// 解答・正誤は参照せず、設問と全選択肢の語句から関連する解説を探す。
+function previewTopics(article,questions){
+ const normalize=t=>String(t).normalize('NFKC').toLowerCase().replace(/[\s、。・（）()]/g,'');
+ const grams=t=>{
+  const s=normalize(t),keys=new Set();
+  for(const k of s.match(/[a-z][a-z0-9]+/g)||[])keys.add(k);
+  for(let i=0;i<s.length-2;i++)keys.add(s.slice(i,i+3));
+  return keys
+ };
+ const words=new Map();
+ for(const q of questions){
+  for(const [str,weight] of [[q.prompt,4],...(isTF(q)?[]:q.choices.map(c=>[c.text,1]))]){
+   for(const k of grams(str))words.set(k,(words.get(k)||0)+weight)
+  }
+ }
+ function score(str){
+  const keys=grams(str);
+  let sum=0;
+  for(const k of keys)sum+=Math.log1p(words.get(k)||0);
+  return sum/Math.sqrt(keys.size||1)
+ }
+ const sections=article.sections.slice();
+ return sections.map(s=>{
+  const rows=(s.table?.slice(1)||[]).map(row=>({row,value:score(row.join(' '))+score(row[0])})).sort((a,b)=>b.value-a.value);
+  return {s,rows,value:score(s.heading)+score(s.text||'')+rows.slice(0,3).reduce((n,r,i)=>n+r.value/(i+1),0)}
+ }).sort((a,b)=>b.value-a.value)
+}
+async function prelearn(){
+ window.scrollTo(0,0);
+ app.innerHTML='<p role="status">事前学習の内容を準備しています…</p>';
+ const pending=app.firstChild;
+ const leave=()=>direct?catalog():setup();
+ let articles;
+ try{articles=await loadGuides()}catch{
+  if(pending!==app.firstChild)return;
+  app.innerHTML='<section class="panel"><p>学習用の記事を読み込めませんでした。</p><div class="row"><button id="prevExit">戻る</button><button id="prevRetry">再読み込み</button><button id="goQuiz">演習に進む</button></div></section>';
+  $('prevExit').onclick=leave;$('prevRetry').onclick=prelearn;$('goQuiz').onclick=beginSet;return
+ }
+ if(pending!==app.firstChild)return;
+ const groups=new Map();
+ for(const q of list){
+  const key=JSON.stringify([q.category,q.subcategory]);
+  if(!groups.has(key))groups.set(key,[]);
+  groups.get(key).push(q)
+ }
+ const pages=[...groups.values()].map(items=>{
+  const q=items[0],a=articles.find(g=>g.category===q.category&&g.subcategory===q.subcategory);
+  return {name:q.subcategory||q.category,items,a,topics:a?previewTopics(a,items):[]}
+ });
+ let page=0;
+ function render(){
+  const {name,a,items,topics}=pages[page];
+  const last=page===pages.length-1;
+  const section=({s,rows},compact)=>'<section><h2>'+esc(s.heading)+'</h2>'+
+   (s.text?'<p>'+esc(s.text)+'</p>':'')+
+   (rows.length?articleTable([s.table[0],...(compact?rows.slice(0,3):rows).map(r=>r.row)]):'')+'</section>';
+  app.innerHTML=`<article class="panel library preview">
+   <div class="between"><b>事前学習　${page+1} / ${pages.length}</b><button id="prevExit">${direct?'問題一覧':'出題設定'}に戻る</button></div>
+   <progress aria-label="学習範囲" max="${pages.length}" value="${page+1}"></progress>
+   ${pages.length>1?`<select id="topic" aria-label="学習する分野">${pages.map((p,i)=>'<option value="'+i+'" '+(page===i?'selected':'')+'>'+esc(p.name)+'（'+p.items.length+'問）</option>').join('')}</select>`:''}
+   <small>今回の${list.length}問のうち、この分野は${items.length}問</small>
+   <h1 tabindex="-1" id="topicTitle">${esc(name)}</h1>
+   ${a?`<p class="overview">${esc(a.intro)}</p>
+   ${topics.slice(0,2).map(t=>section(t,true)).join('')}
+   ${a.check?.length===2?`<details><summary>確認してみよう　${esc(a.check[0])}</summary><p>${esc(a.check[1])}</p></details>`:''}
+   <details class="deeper"><summary>この分野をもう少し詳しく読む</summary>${a.sections.map(s=>'<section><h2>'+esc(s.heading)+'</h2>'+(s.text?'<p>'+esc(s.text)+'</p>':'')+(s.table?articleTable(s.table):'')+'</section>').join('')}</details>`:'<p>この分野の解説記事は準備中です。</p>'}
+   <div class="between foot"><button id="prevTopic" ${page?'':'disabled'}>前へ</button>
+   ${last?'':'<button class="primary" id="nextTopic">次の分野へ</button>'}
+   <button class="${last?'primary':''}" id="goQuiz">演習を始める（${list.length}問）</button></div></article>`;
+  $('prevExit').onclick=leave;
+  $('goQuiz').onclick=beginSet;
+  if($('topic'))$('topic').onchange=e=>{page=Number(e.target.value);render()};
+  $('prevTopic').onclick=()=>{if(page){page--;render()}};
+  if(!last)$('nextTopic').onclick=()=>{page++;render()};
+  $('topicTitle').focus({preventScroll:true});window.scrollTo(0,0)
+ }
+ render()
+}
+function beginSet(){
  marks=[];pos=0;pick=new Set();study();window.scrollTo(0,0)
 }
 function study(){
@@ -425,12 +530,7 @@ async function route(){
  try{
   const [,key,id]=hash.split('/').map(decodeURIComponent);
   const category=db.categories.includes(key)?key:db.categories[0];
-  if(!guides){
-   const r=await fetch('articles.json',{cache:'no-cache'});
-   if(!r.ok)throw Error();
-   const data=await r.json();if(!Array.isArray(data))throw Error();
-   guides=data
-  }
+  await loadGuides();
   if(hash!==location.hash)return;
   const a=guides.find(x=>x.category===category&&x.id===id);
   if(a)readGuide(a);else guideList(category)
