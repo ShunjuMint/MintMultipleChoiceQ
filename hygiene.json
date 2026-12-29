@@ -1,0 +1,2106 @@
+{
+  "categories": [
+    "衛生薬学A"
+  ],
+  "questions": [
+    {
+      "id": "hygA-1-1",
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "prompt": "主食を重ねて食べる習慣が体脂肪の増加につながる条件を説明しよう。",
+      "overview": "比率は重量比ではない。消費量が大きければ、主食の組み合わせだけで肥満になるとはいえない。",
+      "source": "衛生薬学A 第1回 p.3–5",
+      "type": "cloze",
+      "passage": "講義で示された糖質・脂質・タンパク質のエネルギー比は{}である。主食を重ねて摂取エネルギーが消費量を{}状態が続くと、余剰の糖質は脂肪酸の合成などを経て{}として脂肪組織に蓄えられる。",
+      "blanks": [
+        {
+          "answer": "60：25：15",
+          "options": [
+            "60：25：15",
+            "60：15：25",
+            "25：60：15"
+          ]
+        },
+        {
+          "answer": "上回る",
+          "options": [
+            "上回る",
+            "下回る",
+            "超えない"
+          ]
+        },
+        {
+          "answer": "中性脂肪",
+          "options": [
+            "中性脂肪",
+            "胆汁酸",
+            "グリコーゲン"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-1-2",
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "prompt": "乳糖を含む食品を摂ると腹部が張り、水様便が出る理由を説明しよう。",
+      "overview": "下痢は水分、膨満感はガスに結びつける。乳糖は加水分解されるとグルコースとガラクトースになる。",
+      "source": "衛生薬学A 第1回 p.9–10",
+      "type": "cloze",
+      "passage": "小腸刷子縁膜の{}の活性が低いと乳糖が残る。腸管内の{}が上がり、水分が腸管内に保持されると下痢が起こる。さらに大腸で{}が進むとガスが生じる。",
+      "blanks": [
+        {
+          "answer": "ラクターゼ",
+          "options": [
+            "ラクターゼ",
+            "スクラーゼ",
+            "マルターゼ"
+          ]
+        },
+        {
+          "answer": "浸透圧",
+          "options": [
+            "浸透圧",
+            "血圧",
+            "酸素分圧"
+          ]
+        },
+        {
+          "answer": "細菌による発酵",
+          "options": [
+            "細菌による発酵",
+            "胆汁酸による乳化",
+            "膵酵素による消化"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-1-3",
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "prompt": "小腸の管腔から血液まで、グルコースの経路を説明しよう。",
+      "overview": "側底膜のNa⁺ポンプがATPを使って勾配を維持するため、管腔側の取り込みは二次性能動輸送に分類される。",
+      "source": "衛生薬学A 第1回 p.11–13",
+      "type": "cloze",
+      "passage": "刷子縁膜の{}は{}の電気化学的勾配を利用してグルコースを取り込む。側底膜では{}を介した{}により血液側へ移動する。",
+      "blanks": [
+        {
+          "answer": "SGLT1",
+          "options": [
+            "SGLT1",
+            "GLUT2",
+            "GLUT5"
+          ]
+        },
+        {
+          "answer": "Na⁺",
+          "options": [
+            "Na⁺",
+            "K⁺",
+            "H⁺"
+          ]
+        },
+        {
+          "answer": "GLUT2",
+          "options": [
+            "GLUT2",
+            "GLUT4",
+            "GLUT5"
+          ]
+        },
+        {
+          "answer": "促進拡散",
+          "options": [
+            "促進拡散",
+            "一次性能動輸送",
+            "二次性能動輸送"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-1-4",
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "prompt": "チオシクリトールの作用と摂取後に起こり得る症状を説明しよう。",
+      "overview": "酵素阻害で単糖の供給が遅れる。すでに単糖であるブドウ糖にはこの消化段階がない。",
+      "source": "衛生薬学A 第1回 p.15–17、33",
+      "type": "cloze",
+      "passage": "{}が阻害されると、二糖類から{}への分解が遅れ、食後血糖値の上昇が緩やかになる。残った糖が水を引き込むと{}が、発酵でガスが増えると{}が起こり得る。",
+      "blanks": [
+        {
+          "answer": "α-グルコシダーゼ",
+          "options": [
+            "α-グルコシダーゼ",
+            "ラクターゼ",
+            "膵リパーゼ"
+          ]
+        },
+        {
+          "answer": "単糖",
+          "options": [
+            "単糖",
+            "多糖",
+            "脂肪酸"
+          ]
+        },
+        {
+          "answer": "下痢",
+          "options": [
+            "下痢",
+            "口渇のみ",
+            "便の硬化"
+          ]
+        },
+        {
+          "answer": "腹部膨満",
+          "options": [
+            "腹部膨満",
+            "浮腫",
+            "黄疸"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-1-5",
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "prompt": "同じ献立でも野菜を先に食べた群で血糖上昇が緩やかになった理由を説明しよう。",
+      "overview": "グラフの傾きの違いに加え、胃から小腸への移動速度が変化する理由を書く。",
+      "source": "衛生薬学A 第1回 p.22–24",
+      "type": "cloze",
+      "passage": "野菜に含まれる粘性のある{}は胃内容物の排出を{}。そのため糖質が{}に届く速度が低下し、吸収が緩やかになる。",
+      "blanks": [
+        {
+          "answer": "水溶性食物繊維",
+          "options": [
+            "水溶性食物繊維",
+            "遊離アミノ酸",
+            "中鎖脂肪酸"
+          ]
+        },
+        {
+          "answer": "遅らせる",
+          "options": [
+            "遅らせる",
+            "速める",
+            "停止させる"
+          ]
+        },
+        {
+          "answer": "小腸",
+          "options": [
+            "小腸",
+            "大腸",
+            "食道"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-1-6",
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "prompt": "ヒトの消化酵素で分解されない食物繊維の一部がエネルギー源になる理由を説明しよう。",
+      "overview": "ヒトの消化酵素で分解できるかと、細菌が発酵に利用できるかは別の性質である。",
+      "source": "衛生薬学A 第1回 p.25–27",
+      "type": "cloze",
+      "passage": "発酵性の食物繊維は主に{}で腸内細菌に利用され、酢酸などの{}を生じる。このうち{}は大腸上皮細胞の主要なエネルギー源となる。",
+      "blanks": [
+        {
+          "answer": "大腸",
+          "options": [
+            "大腸",
+            "胃",
+            "食道"
+          ]
+        },
+        {
+          "answer": "短鎖脂肪酸",
+          "options": [
+            "短鎖脂肪酸",
+            "胆汁酸",
+            "分枝アミノ酸"
+          ]
+        },
+        {
+          "answer": "酪酸",
+          "options": [
+            "酪酸",
+            "乳糖",
+            "尿素"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-1-7",
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "prompt": "食後に上がった血糖値が筋肉への取り込みによって下がる過程を説明しよう。",
+      "overview": "短時間で起こるのは輸送体の局在変化である。輸送自体は濃度勾配に従う促進拡散である。",
+      "source": "衛生薬学A 第1回 p.28–30",
+      "type": "cloze",
+      "passage": "血糖値が上がると膵β細胞から{}が分泌される。骨格筋では{}が細胞内小胞から{}へ移行し、グルコースの取り込みが増える。",
+      "blanks": [
+        {
+          "answer": "インスリン",
+          "options": [
+            "インスリン",
+            "グルカゴン",
+            "アドレナリン"
+          ]
+        },
+        {
+          "answer": "GLUT4",
+          "options": [
+            "GLUT4",
+            "GLUT5",
+            "SGLT1"
+          ]
+        },
+        {
+          "answer": "細胞膜",
+          "options": [
+            "細胞膜",
+            "核膜",
+            "ミトコンドリア内膜"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-1-8",
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "prompt": "2,000 kcalのうち糖質を60%とする。糖質は何g必要か。",
+      "overview": "総エネルギーに比率を掛け、糖質の係数4 kcal/gで割る。",
+      "source": "衛生薬学A 第1回 p.3",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "300 g",
+          "correct": true,
+          "explanation": "1,200÷4＝300。"
+        },
+        {
+          "text": "120 g",
+          "correct": false,
+          "explanation": "総エネルギーの6%に相当する重量。"
+        },
+        {
+          "text": "133 g",
+          "correct": false,
+          "explanation": "脂質の係数9を使った場合の概算。"
+        },
+        {
+          "text": "500 g",
+          "correct": false,
+          "explanation": "全エネルギーを糖質で摂る場合の量。"
+        },
+        {
+          "text": "1,200 g",
+          "correct": false,
+          "explanation": "1,200は糖質由来のkcal。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-1-9",
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "prompt": "スクロースの膜消化で生じる単糖の組み合わせはどれか。",
+      "overview": "乳糖、麦芽糖、ショ糖はいずれもグルコースを含み、もう一方の単糖が違う。",
+      "source": "衛生薬学A 第1回 p.8–10",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "グルコースとフルクトース",
+          "correct": true,
+          "explanation": "スクラーゼが作用する。"
+        },
+        {
+          "text": "グルコースとガラクトース",
+          "correct": false,
+          "explanation": "乳糖の分解産物。"
+        },
+        {
+          "text": "グルコースとグルコース",
+          "correct": false,
+          "explanation": "麦芽糖の分解産物。"
+        },
+        {
+          "text": "フルクトースとガラクトース",
+          "correct": false,
+          "explanation": "スクロースにガラクトースはない。"
+        },
+        {
+          "text": "フルクトースとフルクトース",
+          "correct": false,
+          "explanation": "構成単糖の一方はグルコース。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-1-10",
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "prompt": "刷子縁膜でNa⁺の勾配が失われても、濃度勾配に従って果糖を取り込める輸送体はどれか。",
+      "overview": "膜のどちら側か、何を運ぶか、どの勾配を利用するかを分けて考える。",
+      "source": "衛生薬学A 第1回 p.11–13",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "GLUT5",
+          "correct": true,
+          "explanation": "小腸の管腔側から果糖を取り込む。"
+        },
+        {
+          "text": "GLUT2",
+          "correct": false,
+          "explanation": "講義の模式図では血液側の出口。"
+        },
+        {
+          "text": "SGLT1",
+          "correct": false,
+          "explanation": "Na⁺依存性で果糖を運ばない。"
+        },
+        {
+          "text": "GLUT4",
+          "correct": false,
+          "explanation": "筋や脂肪組織でインスリンに応答する。"
+        },
+        {
+          "text": "PEPT1",
+          "correct": false,
+          "explanation": "ジ・トリペプチドを輸送する。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-1-11",
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "prompt": "α-グルコシダーゼの阻害による消化の遅れを最も直接受けるものはどれか。",
+      "overview": "阻害される酵素の基質かどうかが判断の鍵となる。",
+      "source": "衛生薬学A 第1回 p.15–17",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "マルトース",
+          "correct": true,
+          "explanation": "単糖になるにはマルターゼ活性が必要。"
+        },
+        {
+          "text": "グルコース",
+          "correct": false,
+          "explanation": "すでに単糖である。"
+        },
+        {
+          "text": "フルクトース",
+          "correct": false,
+          "explanation": "分解せずGLUT5で取り込まれる。"
+        },
+        {
+          "text": "ガラクトース",
+          "correct": false,
+          "explanation": "分解せずSGLT1で取り込まれる。"
+        },
+        {
+          "text": "ラクトース",
+          "correct": false,
+          "explanation": "分解にはラクターゼが働く。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-1-12",
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "prompt": "食物繊維の一般的な効用として講義の整理に最も当てはまりにくいものはどれか。",
+      "overview": "個々の食物繊維で作用は異なる。旧課程で繰り返し問われた効用の区別を確認する。",
+      "source": "衛生薬学A 第1回 p.22–24",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "ミネラル吸収の一律の促進",
+          "correct": true,
+          "explanation": "吸収への影響は繊維やミネラルの種類で異なる。"
+        },
+        {
+          "text": "排便の促進",
+          "correct": false,
+          "explanation": "便のかさの増加が関係する。"
+        },
+        {
+          "text": "食後血糖上昇の緩和",
+          "correct": false,
+          "explanation": "粘性による胃排出遅延などが関係する。"
+        },
+        {
+          "text": "血中コレステロールの低下",
+          "correct": false,
+          "explanation": "胆汁酸の再吸収低下などが関係する。"
+        },
+        {
+          "text": "腸内環境の改善",
+          "correct": false,
+          "explanation": "発酵性の繊維は細菌の基質になる。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-1-13",
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "prompt": "血糖値のグラフで8.0 mmol/Lの点は何mg/dLに相当するか。グルコースの分子量は180とする。",
+      "overview": "1 mmolは180 mg。1 Lは10 dLなので、mmol/Lの値に18を掛ける。",
+      "source": "衛生薬学A 第1回 p.24",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "144",
+          "correct": true,
+          "explanation": "8×180÷10で求まる。"
+        },
+        {
+          "text": "80",
+          "correct": false,
+          "explanation": "分子量の換算が必要。"
+        },
+        {
+          "text": "14.4",
+          "correct": false,
+          "explanation": "LからdLへの換算で10を余分に割っている。"
+        },
+        {
+          "text": "1,440",
+          "correct": false,
+          "explanation": "これはmg/Lでの値。"
+        },
+        {
+          "text": "180",
+          "correct": false,
+          "explanation": "10 mmol/Lに対応する。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-1-14",
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "prompt": "インスリン刺激直後の骨格筋でグルコース取り込み増加を直接説明する変化はどれか。",
+      "overview": "輸送体の総量を増やさなくても膜表面の数を変えれば取り込み速度は変化する。",
+      "source": "衛生薬学A 第1回 p.28–30",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "膜表面のGLUT4が増える",
+          "correct": true,
+          "explanation": "細胞内の小胞が細胞膜と融合する。"
+        },
+        {
+          "text": "膜表面のGLUT4が減る",
+          "correct": false,
+          "explanation": "取り込み能力が低下する。"
+        },
+        {
+          "text": "GLUT4がNa⁺共輸送を始める",
+          "correct": false,
+          "explanation": "GLUT4は促進拡散を担う。"
+        },
+        {
+          "text": "GLUT2が小胞から移動する",
+          "correct": false,
+          "explanation": "骨格筋で応答する中心はGLUT4。"
+        },
+        {
+          "text": "SGLT1が細胞膜へ移動する",
+          "correct": false,
+          "explanation": "主に小腸吸収に関わる。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-1-15",
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "prompt": "マルトースを例に、膜消化の場所が吸収に有利な理由を説明しよう。",
+      "overview": "糖を分解する酵素と、分解産物を取り込む輸送体が同じ側にあることが重要。",
+      "source": "衛生薬学A 第1回 p.9–13",
+      "type": "cloze",
+      "passage": "小腸の{}でマルトースが分解されると、生成した{}を近くの{}が取り込めるため、最終消化と吸収が連続して進む。",
+      "blanks": [
+        {
+          "answer": "刷子縁膜",
+          "options": [
+            "刷子縁膜",
+            "側底膜",
+            "核膜"
+          ]
+        },
+        {
+          "answer": "グルコース",
+          "options": [
+            "グルコース",
+            "ガラクトース",
+            "フルクトース"
+          ]
+        },
+        {
+          "answer": "SGLT1",
+          "options": [
+            "SGLT1",
+            "GLUT5",
+            "GLUT4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-1-16",
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "prompt": "生きた菌を含む食品と、菌の栄養源を含む食品の違いを説明しよう。",
+      "overview": "菌そのものと、菌に利用される基質を区別する。両者を組み合わせて宿主に利益をもたらすものがシンバイオティクスである。",
+      "source": "衛生薬学A 第1回 p.26–27",
+      "type": "cloze",
+      "passage": "適切な量で宿主に利益をもたらす生きた微生物を{}という。宿主の微生物に選択的に利用されて健康上の利益をもたらす基質を{}という。",
+      "blanks": [
+        {
+          "answer": "プロバイオティクス",
+          "options": [
+            "プロバイオティクス",
+            "プレバイオティクス",
+            "シンバイオティクス"
+          ]
+        },
+        {
+          "answer": "プレバイオティクス",
+          "options": [
+            "プレバイオティクス",
+            "プロバイオティクス",
+            "シンバイオティクス"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-1-17",
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "prompt": "膵α-アミラーゼでアミロペクチンを消化しても分岐部分が残る理由はどれか。",
+      "overview": "結合位置と酵素の基質特異性を対応させる。",
+      "source": "衛生薬学A 第1回 p.9",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "α-1,6結合を切断できない",
+          "correct": true,
+          "explanation": "分岐点を含む限界デキストリンが残る。"
+        },
+        {
+          "text": "α-1,4結合を切断できない",
+          "correct": false,
+          "explanation": "これが主な切断対象。"
+        },
+        {
+          "text": "分岐点がβ-1,4結合である",
+          "correct": false,
+          "explanation": "これはセルロースにみられる。"
+        },
+        {
+          "text": "末端から単糖だけを外す",
+          "correct": false,
+          "explanation": "鎖の内部を切る酵素である。"
+        },
+        {
+          "text": "胃内の低pHでのみ働く",
+          "correct": false,
+          "explanation": "膵酵素は小腸で働く。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-1-18",
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "prompt": "食後の急激な血糖上昇を緩和する食品の働きは、講義の4機能のどれに当たるか。",
+      "overview": "一次は栄養、二次は感覚、三次は生体調節という区別を押さえる。",
+      "source": "衛生薬学A 第1回 p.2",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "生体調節機能",
+          "correct": true,
+          "explanation": "血糖応答などの調節に関わる。"
+        },
+        {
+          "text": "感覚機能",
+          "correct": false,
+          "explanation": "味や香りによる満足に関係する。"
+        },
+        {
+          "text": "栄養機能",
+          "correct": false,
+          "explanation": "身体の材料やエネルギーを供給する。"
+        },
+        {
+          "text": "コミュニケーション機能",
+          "correct": false,
+          "explanation": "共食や交流に関わる。"
+        },
+        {
+          "text": "緩衝機能",
+          "correct": false,
+          "explanation": "講義の4分類には含まれない。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-2-1",
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "prompt": "脂質が長期のエネルギー貯蔵に適する理由を説明しよう。",
+      "overview": "化学的なエネルギー密度と、貯蔵するときの水の重量の両方から説明する。",
+      "source": "衛生薬学A 第2回 p.2–3",
+      "type": "cloze",
+      "passage": "脂肪酸は糖質に比べて還元度が{}、脂質1 gから約{}kcalを得られる。また中性脂肪は{}が強く、貯蔵時に伴う水が少ない。",
+      "blanks": [
+        {
+          "answer": "高く",
+          "options": [
+            "高く",
+            "低く",
+            "等しく"
+          ]
+        },
+        {
+          "answer": "9",
+          "options": [
+            "9",
+            "4",
+            "7"
+          ]
+        },
+        {
+          "answer": "疎水性",
+          "options": [
+            "疎水性",
+            "親水性",
+            "両親媒性"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-2-2",
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "prompt": "同じ炭素数で、オレイン酸の融点がステアリン酸より低い理由を説明しよう。",
+      "overview": "二重結合の数だけでなく幾何配置が分子の形と融点に影響する。",
+      "source": "衛生薬学A 第2回 p.4–9",
+      "type": "cloze",
+      "passage": "オレイン酸には{}があり、炭素鎖が折れ曲がる。分子は密に{}ため、分子間の引力は相対的に{}。",
+      "blanks": [
+        {
+          "answer": "cis型二重結合",
+          "options": [
+            "cis型二重結合",
+            "trans型二重結合",
+            "分枝鎖"
+          ]
+        },
+        {
+          "answer": "並びにくくなる",
+          "options": [
+            "並びにくくなる",
+            "並びやすくなる",
+            "固定される"
+          ]
+        },
+        {
+          "answer": "弱くなる",
+          "options": [
+            "弱くなる",
+            "強くなる",
+            "変わらない"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-2-3",
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "prompt": "長鎖脂肪酸からなる中性脂肪が小腸で消化される過程を説明しよう。",
+      "overview": "乳化は油滴を分散させる過程で、共有結合を切る反応はリパーゼが担う。",
+      "source": "衛生薬学A 第2回 p.11–15",
+      "type": "cloze",
+      "passage": "油滴が{}で乳化されると、膵リパーゼが主に{}を加水分解する。生じた脂肪酸と2-モノアシルグリセロールは{}を形成して刷子縁に届く。",
+      "blanks": [
+        {
+          "answer": "胆汁酸",
+          "options": [
+            "胆汁酸",
+            "膵リパーゼ",
+            "ペプシン"
+          ]
+        },
+        {
+          "answer": "1位と3位",
+          "options": [
+            "1位と3位",
+            "1位と2位",
+            "2位と3位"
+          ]
+        },
+        {
+          "answer": "混合ミセル",
+          "options": [
+            "混合ミセル",
+            "キロミクロン",
+            "VLDL"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-2-4",
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "prompt": "長鎖脂肪酸と中鎖脂肪酸が吸収された後の経路を比較しよう。",
+      "overview": "中鎖脂肪酸は比較的水に溶けやすい。肝臓までの主経路はグルコースと共通する。",
+      "source": "衛生薬学A 第2回 p.11–18",
+      "type": "cloze",
+      "passage": "長鎖脂肪酸は小腸上皮細胞で中性脂肪に再合成され、{}に組み込まれて{}に入る。一方、炭素数8の中鎖脂肪酸は主に{}を通り肝臓に届く。",
+      "blanks": [
+        {
+          "answer": "キロミクロン",
+          "options": [
+            "キロミクロン",
+            "LDL",
+            "HDL"
+          ]
+        },
+        {
+          "answer": "リンパ管",
+          "options": [
+            "リンパ管",
+            "門脈",
+            "胆管"
+          ]
+        },
+        {
+          "answer": "門脈",
+          "options": [
+            "門脈",
+            "胸管",
+            "胆管"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-2-5",
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "prompt": "野菜由来の2成分がコレステロール吸収を抑える仕組みを説明しよう。",
+      "overview": "管腔内で脂質を可溶化する段階と、上皮細胞に取り込む段階を分ける。",
+      "source": "衛生薬学A 第2回 p.13–16",
+      "type": "cloze",
+      "passage": "一部の水溶性食物繊維は{}を吸着し、{}の形成を妨げる。また植物ステロールは{}を介するステロールの取り込みで競合する。",
+      "blanks": [
+        {
+          "answer": "胆汁酸",
+          "options": [
+            "胆汁酸",
+            "インスリン",
+            "アルブミン"
+          ]
+        },
+        {
+          "answer": "混合ミセル",
+          "options": [
+            "混合ミセル",
+            "キロミクロン",
+            "グリコーゲン"
+          ]
+        },
+        {
+          "answer": "NPC1L1",
+          "options": [
+            "NPC1L1",
+            "GLUT5",
+            "PEPT1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-2-6",
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "prompt": "リノール酸とα-リノレン酸を食事から得る必要がある理由を説明しよう。",
+      "overview": "オレイン酸は合成できる。アラキドン酸は食事由来のリノール酸を材料に合成できる。",
+      "source": "衛生薬学A 第2回 p.5、21",
+      "type": "cloze",
+      "passage": "ヒトには{}の不飽和化酵素がない。このため{}系のリノール酸と、{}系のα-リノレン酸を新たに合成できない。",
+      "blanks": [
+        {
+          "answer": "Δ12とΔ15",
+          "options": [
+            "Δ12とΔ15",
+            "Δ5とΔ6",
+            "Δ6とΔ9"
+          ]
+        },
+        {
+          "answer": "n-6",
+          "options": [
+            "n-6",
+            "n-3",
+            "n-9"
+          ]
+        },
+        {
+          "answer": "n-3",
+          "options": [
+            "n-3",
+            "n-6",
+            "n-9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-2-7",
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "prompt": "極端な糖質制限でケトン体が増える仕組みを説明しよう。",
+      "overview": "原料の供給増加とクエン酸回路での利用制限が重なる。栄養上の予防では極端な糖質不足を避ける。",
+      "source": "衛生薬学A 第2回 p.19–20",
+      "type": "cloze",
+      "passage": "脂肪組織から動員された脂肪酸が肝臓で{}を受け、{}が増える。一方、糖新生のため{}が使われ、クエン酸回路で処理しきれない分からケトン体が作られる。",
+      "blanks": [
+        {
+          "answer": "β酸化",
+          "options": [
+            "β酸化",
+            "糖新生",
+            "解糖"
+          ]
+        },
+        {
+          "answer": "アセチルCoA",
+          "options": [
+            "アセチルCoA",
+            "ピルビン酸",
+            "乳酸"
+          ]
+        },
+        {
+          "answer": "オキサロ酢酸",
+          "options": [
+            "オキサロ酢酸",
+            "アセト酢酸",
+            "酪酸"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-2-8",
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "prompt": "フェノール性酸化防止剤がラジカル連鎖を抑える仕組みを説明しよう。",
+      "overview": "ROO•＋ArOH → ROOH＋ArO•。新しい脂肪酸ラジカルの生成を抑えるのが要点。",
+      "source": "衛生薬学A 第2回 p.22–24",
+      "type": "cloze",
+      "passage": "フェノール性水酸基がペルオキシラジカルに{}を与える。生じた{}は{}で安定化し、別の脂肪酸から水素を奪いにくい。",
+      "blanks": [
+        {
+          "answer": "水素原子",
+          "options": [
+            "水素原子",
+            "酸素分子",
+            "メチル基"
+          ]
+        },
+        {
+          "answer": "フェノキシラジカル",
+          "options": [
+            "フェノキシラジカル",
+            "脂肪酸ラジカル",
+            "ヒドロキシラジカル"
+          ]
+        },
+        {
+          "answer": "共鳴",
+          "options": [
+            "共鳴",
+            "乳化",
+            "加水分解"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-2-9",
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "prompt": "α-リノレン酸を多く含む油脂として最も適切なものはどれか。",
+      "overview": "同じ植物油でも主成分の系列は異なる。",
+      "source": "衛生薬学A 第2回 p.4–9",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "エゴマ油",
+          "correct": true,
+          "explanation": "n-3系の18：3を多く含む。"
+        },
+        {
+          "text": "オリーブ油",
+          "correct": false,
+          "explanation": "オレイン酸が多い。"
+        },
+        {
+          "text": "コーン油",
+          "correct": false,
+          "explanation": "リノール酸が多い。"
+        },
+        {
+          "text": "牛脂",
+          "correct": false,
+          "explanation": "飽和脂肪酸やオレイン酸が多い。"
+        },
+        {
+          "text": "ヤシ油",
+          "correct": false,
+          "explanation": "ラウリン酸などの飽和脂肪酸が多い。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-2-10",
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "prompt": "アラキドン酸の合成に使われ、同じn系列に属する炭素数18の脂肪酸はどれか。",
+      "overview": "旧試験で扱う3種のうち、リノール酸とアラキドン酸がn-6系、α-リノレン酸がn-3系。",
+      "source": "衛生薬学A 第2回 p.5、21",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "リノール酸",
+          "correct": true,
+          "explanation": "18：2、n-6系。"
+        },
+        {
+          "text": "α-リノレン酸",
+          "correct": false,
+          "explanation": "18：3、n-3系。"
+        },
+        {
+          "text": "オレイン酸",
+          "correct": false,
+          "explanation": "18：1、n-9系。"
+        },
+        {
+          "text": "EPA",
+          "correct": false,
+          "explanation": "20：5、n-3系。"
+        },
+        {
+          "text": "DHA",
+          "correct": false,
+          "explanation": "22：6、n-3系。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-2-11",
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "prompt": "小腸から吸収される際、主に胸管と左静脈角を経て血流に入るものはどれか。",
+      "overview": "吸収後の粒子の大きさと再合成の有無が経路を決める。",
+      "source": "衛生薬学A 第2回 p.11–15",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "長鎖脂肪酸由来の再合成TG",
+          "correct": true,
+          "explanation": "キロミクロンに組み込まれる。"
+        },
+        {
+          "text": "オクタン酸",
+          "correct": false,
+          "explanation": "炭素数8の中鎖脂肪酸で主に門脈へ入る。"
+        },
+        {
+          "text": "グルコース",
+          "correct": false,
+          "explanation": "小腸から門脈へ入る。"
+        },
+        {
+          "text": "ガラクトース",
+          "correct": false,
+          "explanation": "血液側へはGLUT2を介して移動する。"
+        },
+        {
+          "text": "アラニン",
+          "correct": false,
+          "explanation": "アミノ酸として主に門脈へ移行する。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-2-12",
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "prompt": "肝臓で合成された中性脂肪を末梢組織へ運ぶ主な粒子はどれか。",
+      "overview": "運ぶ物質と出発点をセットで区別する。",
+      "source": "衛生薬学A 第2回 p.18",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "VLDL",
+          "correct": true,
+          "explanation": "肝臓から内因性TGを運ぶ。"
+        },
+        {
+          "text": "キロミクロン",
+          "correct": false,
+          "explanation": "小腸から食事由来のTGを運ぶ。"
+        },
+        {
+          "text": "LDL",
+          "correct": false,
+          "explanation": "主にコレステロールを供給する。"
+        },
+        {
+          "text": "HDL",
+          "correct": false,
+          "explanation": "コレステロール逆輸送に関わる。"
+        },
+        {
+          "text": "混合ミセル",
+          "correct": false,
+          "explanation": "腸管内で脂質の吸収を助ける。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-2-13",
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "prompt": "糖質制限中の呼気に特徴的な臭いを生じる揮発性物質はどれか。",
+      "overview": "ケトン体3種のうち呼気への排出を問う場合は揮発性が手掛かり。",
+      "source": "衛生薬学A 第2回 p.19–20",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "アセトン",
+          "correct": true,
+          "explanation": "アセト酢酸の脱炭酸で生じる。"
+        },
+        {
+          "text": "アセト酢酸",
+          "correct": false,
+          "explanation": "アセトンの前駆体。"
+        },
+        {
+          "text": "β-ヒドロキシ酪酸",
+          "correct": false,
+          "explanation": "末梢でエネルギー源となるケトン体。"
+        },
+        {
+          "text": "オキサロ酢酸",
+          "correct": false,
+          "explanation": "クエン酸回路の中間体。"
+        },
+        {
+          "text": "アセチルCoA",
+          "correct": false,
+          "explanation": "ケトン体の合成材料。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-2-14",
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "prompt": "天然のメチレン中断型の構造を想定したとき、二重結合に挟まれたメチレン基が最も多い脂肪酸はどれか。",
+      "overview": "両隣が二重結合の位置では水素の引き抜きが起こりやすい。",
+      "source": "衛生薬学A 第2回 p.22",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "DHA",
+          "correct": true,
+          "explanation": "二重結合6個で該当部位は5個。"
+        },
+        {
+          "text": "EPA",
+          "correct": false,
+          "explanation": "該当部位は4個。"
+        },
+        {
+          "text": "アラキドン酸",
+          "correct": false,
+          "explanation": "該当部位は3個。"
+        },
+        {
+          "text": "α-リノレン酸",
+          "correct": false,
+          "explanation": "該当部位は2個。"
+        },
+        {
+          "text": "リノール酸",
+          "correct": false,
+          "explanation": "該当部位は1個。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-2-15",
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "prompt": "脂質をRHと表す。ROO•が別の脂質から水素を引き抜く連鎖成長反応の生成物はどれか。",
+      "overview": "酸化の一次生成物と、次の反応を引き起こすラジカルを両方追う。",
+      "source": "衛生薬学A 第2回 p.22–24",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "ROOHとR•",
+          "correct": true,
+          "explanation": "新たな脂質ラジカルが生じる。"
+        },
+        {
+          "text": "ROOHとArO•",
+          "correct": false,
+          "explanation": "フェノールArOHから水素を得た場合。"
+        },
+        {
+          "text": "ROO•のみ",
+          "correct": false,
+          "explanation": "R•に酸素が付加した段階。"
+        },
+        {
+          "text": "R−Rのみ",
+          "correct": false,
+          "explanation": "アルキルラジカル同士が結合した場合。"
+        },
+        {
+          "text": "ROORのみ",
+          "correct": false,
+          "explanation": "異なるラジカルが結合する停止反応の例。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-2-16",
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "prompt": "ブドウ糖30%を1,200 mL、アミノ酸10%を200 mL、脂質20%を100 mL用いる。各濃度をg／100 mLとし、Atwater係数で総エネルギーを求めよ。",
+      "source": "衛生薬学A 第2回 p.2–3",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "1,700 kcal",
+          "correct": true,
+          "explanation": "1,440＋80＋180。"
+        },
+        {
+          "text": "1,440 kcal",
+          "correct": false,
+          "explanation": "ブドウ糖の分だけ。"
+        },
+        {
+          "text": "1,520 kcal",
+          "correct": false,
+          "explanation": "脂質の180 kcalが未算入。"
+        },
+        {
+          "text": "1,600 kcal",
+          "correct": false,
+          "explanation": "脂質にも4を用いている。"
+        },
+        {
+          "text": "1,620 kcal",
+          "correct": false,
+          "explanation": "アミノ酸の80 kcalが未算入。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-2-17",
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "prompt": "旧課程の設問で扱われた脂肪酸3種を系列ごとに整理しよう。",
+      "overview": "系列はメチル基末端から最初の二重結合までの位置で決まる。両系列を偏りなく摂る理由まで説明しよう。",
+      "source": "衛生薬学A 第2回 p.5、21",
+      "type": "cloze",
+      "passage": "リノール酸と、これを原料に合成できる{}は{}系である。一方、α-リノレン酸は{}系である。両系列は代謝酵素の一部を共有し、異なる生理活性物質の材料になる。",
+      "blanks": [
+        {
+          "answer": "アラキドン酸",
+          "options": [
+            "アラキドン酸",
+            "EPA",
+            "DHA"
+          ]
+        },
+        {
+          "answer": "n-6",
+          "options": [
+            "n-6",
+            "n-3",
+            "n-9"
+          ]
+        },
+        {
+          "answer": "n-3",
+          "options": [
+            "n-3",
+            "n-6",
+            "n-9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-2-18",
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "prompt": "油脂の自動酸化の連鎖を抑える際、トコフェロールが水素を供与する主な部位はどれか。",
+      "overview": "脂質側の酸化されやすい位置と、酸化防止剤側の水素供与部位を区別する。",
+      "source": "衛生薬学A 第2回 p.22–24",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "フェノール性水酸基",
+          "correct": true,
+          "explanation": "供与後のラジカルは共鳴で安定化する。"
+        },
+        {
+          "text": "エステル結合",
+          "correct": false,
+          "explanation": "脂肪酸とグリセロールの結合などにみられる。"
+        },
+        {
+          "text": "カルボキシ基",
+          "correct": false,
+          "explanation": "遊離脂肪酸の酸性を担う基。"
+        },
+        {
+          "text": "ビスアリル位のメチレン基",
+          "correct": false,
+          "explanation": "むしろ多価不飽和脂肪酸が酸化されやすい部位。"
+        },
+        {
+          "text": "末端メチル基",
+          "correct": false,
+          "explanation": "脂肪酸のn系列を数える起点。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-3-1",
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "prompt": "膵臓がタンパク質分解酵素を不活性な形で分泌する理由と活性化の流れを説明しよう。",
+      "overview": "特定のペプチド結合の切断が活性化の引き金になる。",
+      "source": "衛生薬学A 第3回 p.3",
+      "type": "cloze",
+      "passage": "自己消化を防ぐため、不活性な{}として分泌する。小腸の{}がトリプシノーゲンを限定分解し、生成した{}が他の前駆体を活性化する。",
+      "blanks": [
+        {
+          "answer": "チモーゲン",
+          "options": [
+            "チモーゲン",
+            "ミセル",
+            "アポタンパク質"
+          ]
+        },
+        {
+          "answer": "エンテロペプチダーゼ",
+          "options": [
+            "エンテロペプチダーゼ",
+            "ペプシン",
+            "膵リパーゼ"
+          ]
+        },
+        {
+          "answer": "トリプシン",
+          "options": [
+            "トリプシン",
+            "ペプシン",
+            "ラクターゼ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-3-2",
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "prompt": "ジペプチドが腸管から肝臓へ届くまでの形態変化を説明しよう。",
+      "overview": "糖質は単糖まで分解するが、タンパク質は短いペプチドでも吸収される。",
+      "source": "衛生薬学A 第3回 p.3–4",
+      "type": "cloze",
+      "passage": "刷子縁膜の{}は{}とともにジペプチドを取り込む。細胞内で主に{}に分解され、{}を通って肝臓へ向かう。",
+      "blanks": [
+        {
+          "answer": "PEPT1",
+          "options": [
+            "PEPT1",
+            "SGLT1",
+            "GLUT2"
+          ]
+        },
+        {
+          "answer": "H⁺",
+          "options": [
+            "H⁺",
+            "Na⁺",
+            "K⁺"
+          ]
+        },
+        {
+          "answer": "遊離アミノ酸",
+          "options": [
+            "遊離アミノ酸",
+            "脂肪酸",
+            "単糖"
+          ]
+        },
+        {
+          "answer": "門脈",
+          "options": [
+            "門脈",
+            "胸管",
+            "胆管"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-3-3",
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "prompt": "分枝アミノ酸の代謝部位と食事中の役割を説明しよう。",
+      "overview": "主菜を主食より先に摂る理由を考える際は、胃排出や満腹感に関わる消化管ホルモンに注目する。",
+      "source": "衛生薬学A 第3回 p.7、22",
+      "type": "cloze",
+      "passage": "BCAAは肝臓で初期代謝されにくく、主に{}などで代謝される。講義のブタ空腸の実験では{}を介して{}の分泌を促し、満腹感の形成に関係することが示唆された。",
+      "blanks": [
+        {
+          "answer": "骨格筋",
+          "options": [
+            "骨格筋",
+            "赤血球",
+            "胆嚢"
+          ]
+        },
+        {
+          "answer": "うま味受容体",
+          "options": [
+            "うま味受容体",
+            "甘味受容体",
+            "苦味受容体"
+          ]
+        },
+        {
+          "answer": "CCK",
+          "options": [
+            "CCK",
+            "ガストリン",
+            "グルカゴン"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-3-4",
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "prompt": "肝機能低下時に骨格筋がアンモニア処理を助ける仕組みを説明しよう。",
+      "overview": "グルタミン合成酵素はATPを消費する。筋での窒素の一時的な固定と肝での尿素合成を区別する。",
+      "source": "衛生薬学A 第3回 p.9–11",
+      "type": "cloze",
+      "passage": "肝臓の{}による処理が低下すると血中アンモニアが増えやすい。筋ではBCAAのアミノ基がα-ケトグルタル酸に移り{}ができる。これにアンモニアを固定して{}を作る。",
+      "blanks": [
+        {
+          "answer": "尿素回路",
+          "options": [
+            "尿素回路",
+            "解糖系",
+            "ペントースリン酸経路"
+          ]
+        },
+        {
+          "answer": "グルタミン酸",
+          "options": [
+            "グルタミン酸",
+            "グルタミン",
+            "アスパラギン"
+          ]
+        },
+        {
+          "answer": "グルタミン",
+          "options": [
+            "グルタミン",
+            "尿素",
+            "アラニン"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-3-5",
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "prompt": "タンパク質の摂取不足が浮腫につながる過程を説明しよう。",
+      "overview": "血管内に水を保つ力が弱くなる。浮腫はクワシオルコルで特徴的な所見。",
+      "source": "衛生薬学A 第3回 p.11–13",
+      "type": "cloze",
+      "passage": "肝臓での{}合成量が減ると血漿の{}が低下し、{}に水分が蓄積しやすくなる。",
+      "blanks": [
+        {
+          "answer": "アルブミン",
+          "options": [
+            "アルブミン",
+            "ヘモグロビン",
+            "インスリン"
+          ]
+        },
+        {
+          "answer": "膠質浸透圧",
+          "options": [
+            "膠質浸透圧",
+            "酸素分圧",
+            "動脈圧"
+          ]
+        },
+        {
+          "answer": "組織間隙",
+          "options": [
+            "組織間隙",
+            "赤血球内",
+            "消化管腔"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-3-6",
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "prompt": "生物価と正味タンパク質利用率で同じ食品の値が違う理由を説明しよう。",
+      "overview": "吸収前の損失まで含めるのがNPU。生物価に消化吸収率を小数で掛けると得られる。",
+      "source": "衛生薬学A 第3回 p.14–16",
+      "type": "cloze",
+      "passage": "両指標の分子は{}である。生物価は{}を分母とし、正味タンパク質利用率は{}を分母とするため、後者には消化吸収率も反映される。",
+      "blanks": [
+        {
+          "answer": "体内保留窒素量",
+          "options": [
+            "体内保留窒素量",
+            "吸収窒素量",
+            "摂取窒素量"
+          ]
+        },
+        {
+          "answer": "吸収窒素量",
+          "options": [
+            "吸収窒素量",
+            "摂取窒素量",
+            "尿中窒素量"
+          ]
+        },
+        {
+          "answer": "摂取窒素量",
+          "options": [
+            "摂取窒素量",
+            "吸収窒素量",
+            "糞中窒素量"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-3-7",
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "prompt": "米と豆類を組み合わせるとタンパク質の利用効率が上がり得る理由を説明しよう。",
+      "overview": "第一制限アミノ酸の充足率を上げる組み合わせを考える。",
+      "source": "衛生薬学A 第3回 p.17–20",
+      "type": "cloze",
+      "passage": "穀類で不足しやすい{}を豆類が補い、豆類に相対的に少ない{}を穀類が補う。このような組み合わせによる改善を{}という。",
+      "blanks": [
+        {
+          "answer": "リシン",
+          "options": [
+            "リシン",
+            "ロイシン",
+            "メチオニン"
+          ]
+        },
+        {
+          "answer": "含硫アミノ酸",
+          "options": [
+            "含硫アミノ酸",
+            "分枝アミノ酸",
+            "芳香族アミノ酸"
+          ]
+        },
+        {
+          "answer": "補足効果",
+          "options": [
+            "補足効果",
+            "節約作用",
+            "窒素平衡"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-3-8",
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "prompt": "ブドウ糖液とアミノ酸液を二室に分けて保存する理由を説明しよう。",
+      "overview": "反応名に加え、外観と栄養価の両方に触れる。タンパク質ではリシンのε-アミノ基も反応しやすい。",
+      "source": "衛生薬学A 第3回 p.31–33",
+      "type": "cloze",
+      "passage": "還元糖の{}とアミノ基の間で{}が進むと、{}などが生じて褐変し、利用可能なアミノ酸が減る。",
+      "blanks": [
+        {
+          "answer": "カルボニル基",
+          "options": [
+            "カルボニル基",
+            "カルボキシ基",
+            "リン酸基"
+          ]
+        },
+        {
+          "answer": "メイラード反応",
+          "options": [
+            "メイラード反応",
+            "酵素的褐変",
+            "脂質の自動酸化"
+          ]
+        },
+        {
+          "answer": "メラノイジン",
+          "options": [
+            "メラノイジン",
+            "メラニン",
+            "グリコーゲン"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-3-9",
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "prompt": "ジャガイモの高温調理で生じる物質について、生成から遺伝毒性まで説明しよう。",
+      "overview": "食品中の生成反応と体内の代謝反応を区別する。DNAへの結合まで書くと有害性の理由を説明できる。",
+      "source": "衛生薬学A 第3回 p.34",
+      "type": "cloze",
+      "passage": "還元糖と{}の反応で生じたアクリルアミドの一部は、{}で{}に代謝活性化される。これがDNA付加体を形成し、突然変異につながり得る。",
+      "blanks": [
+        {
+          "answer": "アスパラギン",
+          "options": [
+            "アスパラギン",
+            "アスパラギン酸",
+            "グルタミン酸"
+          ]
+        },
+        {
+          "answer": "CYP2E1",
+          "options": [
+            "CYP2E1",
+            "ラクターゼ",
+            "ペプシン"
+          ]
+        },
+        {
+          "answer": "グリシドアミド",
+          "options": [
+            "グリシドアミド",
+            "メラノイジン",
+            "アセトン"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hygA-3-10",
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "prompt": "BCAAのうち筋タンパク質の合成促進・分解抑制に特に強く関わるものはどれか。",
+      "overview": "BCAAはバリン、ロイシン、イソロイシンの3種類。",
+      "source": "衛生薬学A 第3回 p.7、22",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "ロイシン",
+          "correct": true,
+          "explanation": "mTORC1の活性化に関わる。"
+        },
+        {
+          "text": "バリン",
+          "correct": false,
+          "explanation": "BCAAだが、設問で問う作用の代表はロイシン。"
+        },
+        {
+          "text": "イソロイシン",
+          "correct": false,
+          "explanation": "BCAAで糖原性とケト原性を併せ持つ。"
+        },
+        {
+          "text": "リシン",
+          "correct": false,
+          "explanation": "塩基性必須アミノ酸。"
+        },
+        {
+          "text": "メチオニン",
+          "correct": false,
+          "explanation": "含硫必須アミノ酸。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-3-11",
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "prompt": "アミノ基転移反応で使われるピリドキサールリン酸の由来はどれか。",
+      "overview": "窒素をグルタミン酸に集める反応と補酵素を対応させる。",
+      "source": "衛生薬学A 第3回 p.9–10",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "ビタミンB₆",
+          "correct": true,
+          "explanation": "アミノ基転移酵素の補酵素となる。"
+        },
+        {
+          "text": "ビタミンB₁",
+          "correct": false,
+          "explanation": "チアミン二リン酸として働く。"
+        },
+        {
+          "text": "ビタミンB₂",
+          "correct": false,
+          "explanation": "FADやFMNの構成成分。"
+        },
+        {
+          "text": "ナイアシン",
+          "correct": false,
+          "explanation": "NAD⁺などの構成成分。"
+        },
+        {
+          "text": "葉酸",
+          "correct": false,
+          "explanation": "一炭素単位の転移に関わる。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-3-12",
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "prompt": "窒素摂取量が1日10 g、総排泄量が1日13 gだった。出納と体タンパク質の変化の組み合わせはどれか。",
+      "overview": "窒素出納は摂取量から排泄量を引く。",
+      "source": "衛生薬学A 第3回 p.12–13",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "−3 g・減少",
+          "correct": true,
+          "explanation": "排泄が摂取を上回る。"
+        },
+        {
+          "text": "−3 g・増加",
+          "correct": false,
+          "explanation": "負の出納は体内窒素の減少を示す。"
+        },
+        {
+          "text": "＋3 g・減少",
+          "correct": false,
+          "explanation": "差を取る順序が逆。"
+        },
+        {
+          "text": "＋3 g・増加",
+          "correct": false,
+          "explanation": "摂取量が多い場合の組み合わせ。"
+        },
+        {
+          "text": "0 g・維持",
+          "correct": false,
+          "explanation": "平衡なら摂取と排泄が等しい。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-3-13",
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "prompt": "摂取窒素500 mg、糞中120 mg、尿中50 mg。無タンパク質食では糞中20 mg、尿中10 mg。生物価はいくらか。",
+      "overview": "吸収量は500−(120−20)＝400 mg。体内保留量は400−(50−10)＝360 mg。",
+      "source": "衛生薬学A 第3回 p.14–16、37",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "90",
+          "correct": true,
+          "explanation": "360÷400×100。"
+        },
+        {
+          "text": "72",
+          "correct": false,
+          "explanation": "摂取量を分母にしたNPU。"
+        },
+        {
+          "text": "80",
+          "correct": false,
+          "explanation": "吸収量を摂取量で割った消化吸収率。"
+        },
+        {
+          "text": "87.5",
+          "correct": false,
+          "explanation": "尿中の内因性窒素を補正していない。"
+        },
+        {
+          "text": "92",
+          "correct": false,
+          "explanation": "摂取量から尿中損失だけを引いた値。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-3-14",
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "prompt": "摂取窒素400 mg、糞中120 mg、尿中50 mg。無タンパク質食では糞中・尿中とも20 mg。正味タンパク質利用率は何％か。",
+      "overview": "吸収量300 mgから補正後の尿中窒素30 mgを引き、保留量270 mgを得る。",
+      "source": "衛生薬学A 第3回 p.14–16",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "67.5",
+          "correct": true,
+          "explanation": "270÷400×100。"
+        },
+        {
+          "text": "90",
+          "correct": false,
+          "explanation": "これは生物価。"
+        },
+        {
+          "text": "75",
+          "correct": false,
+          "explanation": "これは消化吸収率。"
+        },
+        {
+          "text": "62.5",
+          "correct": false,
+          "explanation": "尿中50 mgを補正せず引いた値。"
+        },
+        {
+          "text": "57.5",
+          "correct": false,
+          "explanation": "糞中と尿中の両方を未補正にした値。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-3-15",
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "prompt": "含量と評点パターンの組がLys 240対300、Met＋Cys 110対220、Thr 210対250で、他はすべて充足している。アミノ酸スコアはどれか。",
+      "overview": "各含量を対応する基準値で割る。最小比を100倍し、上限は100。",
+      "source": "衛生薬学A 第3回 p.17–20、37",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "50",
+          "correct": true,
+          "explanation": "含硫アミノ酸の充足率が最小。"
+        },
+        {
+          "text": "80",
+          "correct": false,
+          "explanation": "リシンだけの充足率。"
+        },
+        {
+          "text": "84",
+          "correct": false,
+          "explanation": "スレオニンだけの充足率。"
+        },
+        {
+          "text": "100",
+          "correct": false,
+          "explanation": "全項目が基準以上の場合。"
+        },
+        {
+          "text": "71",
+          "correct": false,
+          "explanation": "3組の平均に近いが平均は使わない。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-3-16",
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "prompt": "リシンが微生物による脱炭酸を受けたときに生じるアミンはどれか。",
+      "overview": "カルボキシ基が外れた後の炭素鎖や側鎖の構造を確認する。",
+      "source": "衛生薬学A 第3回 p.26–27",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "カダベリン",
+          "correct": true,
+          "explanation": "リシンからCO₂が外れたジアミン。"
+        },
+        {
+          "text": "プトレシン",
+          "correct": false,
+          "explanation": "オルニチン由来。"
+        },
+        {
+          "text": "ヒスタミン",
+          "correct": false,
+          "explanation": "ヒスチジン由来。"
+        },
+        {
+          "text": "チラミン",
+          "correct": false,
+          "explanation": "チロシン由来。"
+        },
+        {
+          "text": "アグマチン",
+          "correct": false,
+          "explanation": "アルギニン由来。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-3-17",
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "prompt": "切ったリンゴの断面が空気中で褐変する際の最初の反応はどれか。",
+      "overview": "リンゴの褐変は酵素的。パンの焼き色では非酵素的な反応が関与する。",
+      "source": "衛生薬学A 第3回 p.31–33",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "ポリフェノールの酵素的酸化",
+          "correct": true,
+          "explanation": "酸素を使ってキノン類を生成する。"
+        },
+        {
+          "text": "還元糖とアミノ基の縮合",
+          "correct": false,
+          "explanation": "メイラード反応の初期段階。"
+        },
+        {
+          "text": "不飽和脂肪酸の自動酸化",
+          "correct": false,
+          "explanation": "油脂の酸敗に関連する。"
+        },
+        {
+          "text": "アミノ酸の脱炭酸",
+          "correct": false,
+          "explanation": "腐敗アミンなどを生じる。"
+        },
+        {
+          "text": "糖の加熱分解",
+          "correct": false,
+          "explanation": "カラメル化に関係する。"
+        }
+      ]
+    },
+    {
+      "id": "hygA-3-18",
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "prompt": "胃内で第二級アミンがN-ニトロソ化を受ける際、酸性条件でニトロソ化剤のもとになるのはどれか。",
+      "overview": "硝酸から亜硝酸への還元と、その後のニトロソ化を分けて考える。",
+      "source": "衛生薬学A 第3回 p.35",
+      "selection": "single",
+      "choices": [
+        {
+          "text": "亜硝酸イオン",
+          "correct": true,
+          "explanation": "酸性下でニトロソ化に関わる化学種を生じる。"
+        },
+        {
+          "text": "硝酸イオン",
+          "correct": false,
+          "explanation": "口腔内細菌などによる還元を経る前の形。"
+        },
+        {
+          "text": "硫酸イオン",
+          "correct": false,
+          "explanation": "窒素を含まない。"
+        },
+        {
+          "text": "アンモニウムイオン",
+          "correct": false,
+          "explanation": "この反応のニトロソ化剤の供給源ではない。"
+        },
+        {
+          "text": "炭酸水素イオン",
+          "correct": false,
+          "explanation": "酸を中和する方向に作用する。"
+        }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "category": "衛生薬学A",
+      "subcategory": "第1回　食品成分・糖質",
+      "id": "hyg-1",
+      "label": "記述対策",
+      "title": "第1回　食品成分・糖質",
+      "intro": "糖の分解、吸収、血中から組織への移動を順に追おう。",
+      "sections": [
+        {
+          "heading": "主食を重ねて食べる習慣が体脂肪の増加につながる条件を説明しよう。",
+          "text": "講義で示された糖質・脂質・タンパク質のエネルギー比は60：25：15である。主食を重ねて摂取エネルギーが消費量を上回る状態が続くと、余剰の糖質は脂肪酸の合成などを経て中性脂肪として脂肪組織に蓄えられる。比率は重量比ではない。消費量が大きければ、主食の組み合わせだけで肥満になるとはいえない。"
+        },
+        {
+          "heading": "乳糖を含む食品を摂ると腹部が張り、水様便が出る理由を説明しよう。",
+          "text": "小腸刷子縁膜のラクターゼの活性が低いと乳糖が残る。腸管内の浸透圧が上がり、水分が腸管内に保持されると下痢が起こる。さらに大腸で細菌による発酵が進むとガスが生じる。下痢は水分、膨満感はガスに結びつける。乳糖は加水分解されるとグルコースとガラクトースになる。"
+        },
+        {
+          "heading": "小腸の管腔から血液まで、グルコースの経路を説明しよう。",
+          "text": "刷子縁膜のSGLT1はNa⁺の電気化学的勾配を利用してグルコースを取り込む。側底膜ではGLUT2を介した促進拡散により血液側へ移動する。側底膜のNa⁺ポンプがATPを使って勾配を維持するため、管腔側の取り込みは二次性能動輸送に分類される。"
+        },
+        {
+          "heading": "チオシクリトールの作用と摂取後に起こり得る症状を説明しよう。",
+          "text": "α-グルコシダーゼが阻害されると、二糖類から単糖への分解が遅れ、食後血糖値の上昇が緩やかになる。残った糖が水を引き込むと下痢が、発酵でガスが増えると腹部膨満が起こり得る。酵素阻害で単糖の供給が遅れる。すでに単糖であるブドウ糖にはこの消化段階がない。"
+        },
+        {
+          "heading": "同じ献立でも野菜を先に食べた群で血糖上昇が緩やかになった理由を説明しよう。",
+          "text": "野菜に含まれる粘性のある水溶性食物繊維は胃内容物の排出を遅らせる。そのため糖質が小腸に届く速度が低下し、吸収が緩やかになる。グラフの傾きの違いに加え、胃から小腸への移動速度が変化する理由を書く。"
+        },
+        {
+          "heading": "ヒトの消化酵素で分解されない食物繊維の一部がエネルギー源になる理由を説明しよう。",
+          "text": "発酵性の食物繊維は主に大腸で腸内細菌に利用され、酢酸などの短鎖脂肪酸を生じる。このうち酪酸は大腸上皮細胞の主要なエネルギー源となる。ヒトの消化酵素で分解できるかと、細菌が発酵に利用できるかは別の性質である。"
+        },
+        {
+          "heading": "食後に上がった血糖値が筋肉への取り込みによって下がる過程を説明しよう。",
+          "text": "血糖値が上がると膵β細胞からインスリンが分泌される。骨格筋ではGLUT4が細胞内小胞から細胞膜へ移行し、グルコースの取り込みが増える。短時間で起こるのは輸送体の局在変化である。輸送自体は濃度勾配に従う促進拡散である。"
+        },
+        {
+          "heading": "マルトースを例に、膜消化の場所が吸収に有利な理由を説明しよう。",
+          "text": "小腸の刷子縁膜でマルトースが分解されると、生成したグルコースを近くのSGLT1が取り込めるため、最終消化と吸収が連続して進む。糖を分解する酵素と、分解産物を取り込む輸送体が同じ側にあることが重要。"
+        },
+        {
+          "heading": "生きた菌を含む食品と、菌の栄養源を含む食品の違いを説明しよう。",
+          "text": "適切な量で宿主に利益をもたらす生きた微生物をプロバイオティクスという。宿主の微生物に選択的に利用されて健康上の利益をもたらす基質をプレバイオティクスという。菌そのものと、菌に利用される基質を区別する。両者を組み合わせて宿主に利益をもたらすものがシンバイオティクスである。"
+        }
+      ]
+    },
+    {
+      "category": "衛生薬学A",
+      "subcategory": "第2回　脂質",
+      "id": "hyg-2",
+      "label": "記述対策",
+      "title": "第2回　脂質",
+      "intro": "脂肪酸の構造と、食べた後の経路を区別しよう。",
+      "sections": [
+        {
+          "heading": "脂質が長期のエネルギー貯蔵に適する理由を説明しよう。",
+          "text": "脂肪酸は糖質に比べて還元度が高く、脂質1 gから約9kcalを得られる。また中性脂肪は疎水性が強く、貯蔵時に伴う水が少ない。化学的なエネルギー密度と、貯蔵するときの水の重量の両方から説明する。"
+        },
+        {
+          "heading": "同じ炭素数で、オレイン酸の融点がステアリン酸より低い理由を説明しよう。",
+          "text": "オレイン酸にはcis型二重結合があり、炭素鎖が折れ曲がる。分子は密に並びにくくなるため、分子間の引力は相対的に弱くなる。二重結合の数だけでなく幾何配置が分子の形と融点に影響する。"
+        },
+        {
+          "heading": "長鎖脂肪酸からなる中性脂肪が小腸で消化される過程を説明しよう。",
+          "text": "油滴が胆汁酸で乳化されると、膵リパーゼが主に1位と3位を加水分解する。生じた脂肪酸と2-モノアシルグリセロールは混合ミセルを形成して刷子縁に届く。乳化は油滴を分散させる過程で、共有結合を切る反応はリパーゼが担う。"
+        },
+        {
+          "heading": "長鎖脂肪酸と中鎖脂肪酸が吸収された後の経路を比較しよう。",
+          "text": "長鎖脂肪酸は小腸上皮細胞で中性脂肪に再合成され、キロミクロンに組み込まれてリンパ管に入る。一方、炭素数8の中鎖脂肪酸は主に門脈を通り肝臓に届く。中鎖脂肪酸は比較的水に溶けやすい。肝臓までの主経路はグルコースと共通する。"
+        },
+        {
+          "heading": "野菜由来の2成分がコレステロール吸収を抑える仕組みを説明しよう。",
+          "text": "一部の水溶性食物繊維は胆汁酸を吸着し、混合ミセルの形成を妨げる。また植物ステロールはNPC1L1を介するステロールの取り込みで競合する。管腔内で脂質を可溶化する段階と、上皮細胞に取り込む段階を分ける。"
+        },
+        {
+          "heading": "リノール酸とα-リノレン酸を食事から得る必要がある理由を説明しよう。",
+          "text": "ヒトにはΔ12とΔ15の不飽和化酵素がない。このためn-6系のリノール酸と、n-3系のα-リノレン酸を新たに合成できない。オレイン酸は合成できる。アラキドン酸は食事由来のリノール酸を材料に合成できる。"
+        },
+        {
+          "heading": "極端な糖質制限でケトン体が増える仕組みを説明しよう。",
+          "text": "脂肪組織から動員された脂肪酸が肝臓でβ酸化を受け、アセチルCoAが増える。一方、糖新生のためオキサロ酢酸が使われ、クエン酸回路で処理しきれない分からケトン体が作られる。原料の供給増加とクエン酸回路での利用制限が重なる。栄養上の予防では極端な糖質不足を避ける。"
+        },
+        {
+          "heading": "フェノール性酸化防止剤がラジカル連鎖を抑える仕組みを説明しよう。",
+          "text": "フェノール性水酸基がペルオキシラジカルに水素原子を与える。生じたフェノキシラジカルは共鳴で安定化し、別の脂肪酸から水素を奪いにくい。ROO•＋ArOH → ROOH＋ArO•。新しい脂肪酸ラジカルの生成を抑えるのが要点。"
+        },
+        {
+          "heading": "旧課程の設問で扱われた脂肪酸3種を系列ごとに整理しよう。",
+          "text": "リノール酸と、これを原料に合成できるアラキドン酸はn-6系である。一方、α-リノレン酸はn-3系である。両系列は代謝酵素の一部を共有し、異なる生理活性物質の材料になる。系列はメチル基末端から最初の二重結合までの位置で決まる。両系列を偏りなく摂る理由まで説明しよう。"
+        }
+      ]
+    },
+    {
+      "category": "衛生薬学A",
+      "subcategory": "第3回　タンパク質・食品の変質",
+      "id": "hyg-3",
+      "label": "記述対策",
+      "title": "第3回　タンパク質・食品の変質",
+      "intro": "窒素の行き先と、食品の成分が変わる反応を確認しよう。",
+      "sections": [
+        {
+          "heading": "膵臓がタンパク質分解酵素を不活性な形で分泌する理由と活性化の流れを説明しよう。",
+          "text": "自己消化を防ぐため、不活性なチモーゲンとして分泌する。小腸のエンテロペプチダーゼがトリプシノーゲンを限定分解し、生成したトリプシンが他の前駆体を活性化する。特定のペプチド結合の切断が活性化の引き金になる。"
+        },
+        {
+          "heading": "ジペプチドが腸管から肝臓へ届くまでの形態変化を説明しよう。",
+          "text": "刷子縁膜のPEPT1はH⁺とともにジペプチドを取り込む。細胞内で主に遊離アミノ酸に分解され、門脈を通って肝臓へ向かう。糖質は単糖まで分解するが、タンパク質は短いペプチドでも吸収される。"
+        },
+        {
+          "heading": "分枝アミノ酸の代謝部位と食事中の役割を説明しよう。",
+          "text": "BCAAは肝臓で初期代謝されにくく、主に骨格筋などで代謝される。講義のブタ空腸の実験ではうま味受容体を介してCCKの分泌を促し、満腹感の形成に関係することが示唆された。主菜を主食より先に摂る理由を考える際は、胃排出や満腹感に関わる消化管ホルモンに注目する。"
+        },
+        {
+          "heading": "肝機能低下時に骨格筋がアンモニア処理を助ける仕組みを説明しよう。",
+          "text": "肝臓の尿素回路による処理が低下すると血中アンモニアが増えやすい。筋ではBCAAのアミノ基がα-ケトグルタル酸に移りグルタミン酸ができる。これにアンモニアを固定してグルタミンを作る。グルタミン合成酵素はATPを消費する。筋での窒素の一時的な固定と肝での尿素合成を区別する。"
+        },
+        {
+          "heading": "タンパク質の摂取不足が浮腫につながる過程を説明しよう。",
+          "text": "肝臓でのアルブミン合成量が減ると血漿の膠質浸透圧が低下し、組織間隙に水分が蓄積しやすくなる。血管内に水を保つ力が弱くなる。浮腫はクワシオルコルで特徴的な所見。"
+        },
+        {
+          "heading": "生物価と正味タンパク質利用率で同じ食品の値が違う理由を説明しよう。",
+          "text": "両指標の分子は体内保留窒素量である。生物価は吸収窒素量を分母とし、正味タンパク質利用率は摂取窒素量を分母とするため、後者には消化吸収率も反映される。吸収前の損失まで含めるのがNPU。生物価に消化吸収率を小数で掛けると得られる。"
+        },
+        {
+          "heading": "米と豆類を組み合わせるとタンパク質の利用効率が上がり得る理由を説明しよう。",
+          "text": "穀類で不足しやすいリシンを豆類が補い、豆類に相対的に少ない含硫アミノ酸を穀類が補う。このような組み合わせによる改善を補足効果という。第一制限アミノ酸の充足率を上げる組み合わせを考える。"
+        },
+        {
+          "heading": "ブドウ糖液とアミノ酸液を二室に分けて保存する理由を説明しよう。",
+          "text": "還元糖のカルボニル基とアミノ基の間でメイラード反応が進むと、メラノイジンなどが生じて褐変し、利用可能なアミノ酸が減る。反応名に加え、外観と栄養価の両方に触れる。タンパク質ではリシンのε-アミノ基も反応しやすい。"
+        },
+        {
+          "heading": "ジャガイモの高温調理で生じる物質について、生成から遺伝毒性まで説明しよう。",
+          "text": "還元糖とアスパラギンの反応で生じたアクリルアミドの一部は、CYP2E1でグリシドアミドに代謝活性化される。これがDNA付加体を形成し、突然変異につながり得る。食品中の生成反応と体内の代謝反応を区別する。DNAへの結合まで書くと有害性の理由を説明できる。"
+        }
+      ]
+    }
+  ]
+}
